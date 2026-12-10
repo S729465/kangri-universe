@@ -82,21 +82,30 @@ async function handleFile(file) {
   try {
     parsed = JSON.parse(await file.text());
   } catch (err) {
-    $('reportHead').textContent = '解析失败：' + err.message;
-    $('reportHead').className = 'gl-report-head is-bad';
-    $('report').hidden = false;
+    fail('解析失败：' + err.message);
     return;
   }
 
+  acceptParsed(parsed, file.name);
+}
+
+/** Shared tail for both the file drop and the paste box. */
+function acceptParsed(parsed, label) {
   if (!Array.isArray(parsed)) {
-    $('reportHead').textContent = '顶层必须是一个数组，收到的是 ' + typeof parsed;
-    $('reportHead').className = 'gl-report-head is-bad';
-    $('report').hidden = false;
+    fail('顶层必须是一个数组，收到的是 ' + typeof parsed);
     return;
   }
-
   uploaded = parsed;
+  $('fileName').textContent = label + ' · ' + parsed.length + ' 条';
   analyze();
+}
+
+function fail(text) {
+  $('reportHead').textContent = text;
+  $('reportHead').className = 'gl-report-head is-bad';
+  $('report').hidden = false;
+  merged = null;
+  syncButtons(false);
 }
 
 /* ── boot ───────────────────────────────────────────────────── */
@@ -289,6 +298,28 @@ $('ghAuth').addEventListener('click', async () => {
 
 $('ghCancel').addEventListener('click', () => {
   if (authAbort) authAbort.abort();
+});
+
+/* ── paste box ─────────────────────────────────────────────── */
+
+const pasteArea = $('pasteArea');
+
+pasteArea.addEventListener('input', () => {
+  $('pasteUse').disabled = !pasteArea.value.trim();
+});
+
+$('pasteUse').addEventListener('click', () => {
+  let parsed;
+  try {
+    parsed = JSON.parse(pasteArea.value);
+  } catch (err) {
+    fail('解析失败：' + err.message);
+    return;
+  }
+  clearReport();
+  merged = null;
+  syncButtons(true);
+  acceptParsed(parsed, '粘贴的 JSON');
 });
 
 boot();

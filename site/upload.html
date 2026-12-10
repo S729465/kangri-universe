@@ -31,6 +31,12 @@
     <span>与现有 <b id="currentInfo">—</b> 合并（同地市 / 同年 / 同势力以新文件为准）</span>
   </label>
 
+  <details class="gl-paste">
+    <summary>或者：直接粘贴 JSON</summary>
+    <textarea id="pasteArea" rows="6" placeholder="把对方发来的 JSON 整段粘在这里"></textarea>
+    <button type="button" class="gl-btn" id="pasteUse" disabled>用这段 JSON</button>
+  </details>
+
   <section class="gl-report" id="report" hidden>
     <div class="gl-report-head" id="reportHead"></div>
     <ul class="gl-report-list" id="reportErrors"></ul>

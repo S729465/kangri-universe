@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>投稿 · 抗日宇宙</title>
+<meta name="description" content="填写一条时间线记录，生成可直接提交的 JSON">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="gl-doc-page">
+
+<div class="gl-doc">
+
+  <header class="gl-doc-head">
+    <a class="gl-back" href="index.html">← 返回地图</a>
+    <h1>投稿一条记录</h1>
+    <p class="gl-doc-lede">
+      填完点「添加到列表」，把生成的 JSON 复制发给管理员即可。
+      <b>不需要 GitHub 账号</b>，也不用手写 JSON。
+    </p>
+  </header>
+
+  <form class="gl-form" id="form" autocapitalize="off" autocomplete="off" spellcheck="false">
+
+    <label class="gl-field">
+      <span class="gl-label">地市 <b>*</b></span>
+      <div class="gl-combo">
+        <input id="cityInput" placeholder="输入城市名，例如 广州" required>
+        <div class="gl-combo-list" id="cityList" hidden></div>
+      </div>
+      <small id="cityHint">从 370 个地市级单元里选，行政区划代码会自动填上</small>
+    </label>
+
+    <label class="gl-field gl-field--narrow">
+      <span class="gl-label">年份 <b>*</b></span>
+      <input id="year" type="number" min="1931" max="1945" step="1" placeholder="1938" required>
+    </label>
+
+    <label class="gl-field">
+      <span class="gl-label">势力 <b>*</b></span>
+      <select id="faction" required>
+        <option value="">— 选择 —</option>
+        <option value="resistance">抗日抵抗</option>
+        <option value="japanese">日军占领</option>
+        <option value="collaborator">伪政权协作</option>
+        <option value="clandestine">地下 / 情报</option>
+        <option value="civilian">平民 · 乡绅</option>
+      </select>
+    </label>
+
+    <label class="gl-field">
+      <span class="gl-label">势力全称 <b>*</b></span>
+      <input id="factionLabel" placeholder="例如 八路军第386旅" required>
+    </label>
+
+    <label class="gl-field">
+      <span class="gl-label">登场人物</span>
+      <input id="characters" placeholder="用逗号分隔，例如 李云龙，赵刚">
+    </label>
+
+    <label class="gl-field">
+      <span class="gl-label">出处剧集</span>
+      <input id="drama" placeholder="例如 《亮剑》">
+    </label>
+
+    <label class="gl-field">
+      <span class="gl-label">标签</span>
+      <input id="tags" placeholder="用逗号分隔，例如 正面战场，谍战">
+    </label>
+
+    <label class="gl-field gl-field--full">
+      <span class="gl-label">这一年在发生什么</span>
+      <textarea id="summary" rows="3" placeholder="一句话，40 字以内最好"></textarea>
+    </label>
+
+    <label class="gl-field gl-field--full gl-check">
+      <input type="checkbox" id="fictional">
+      <span>这是虚构地点（比如剧里编出来的县城）</span>
+    </label>
+
+    <div class="gl-field gl-field--full" id="fictionalBox" hidden>
+      <label class="gl-field">
+        <span class="gl-label">虚构地名 <b>*</b></span>
+        <input id="fictionalName" placeholder="例如 平安县城">
+      </label>
+      <label class="gl-field">
+        <span class="gl-label">锚定到哪个地市 <b>*</b></span>
+        <div class="gl-combo">
+          <input id="anchorInput" placeholder="输入城市名">
+          <div class="gl-combo-list" id="anchorList" hidden></div>
+        </div>
+        <small>地图上这个标记会落在该地市旁边</small>
+      </label>
+    </div>
+
+    <div class="gl-form-actions gl-field--full">
+      <button type="submit" class="gl-btn">添加到列表</button>
+      <span class="gl-form-msg" id="formMsg"></span>
+    </div>
+
+  </form>
+
+  <section class="gl-section">
+    <h2>待提交 <span id="count">0</span> 条</h2>
+    <ul class="gl-items" id="items"></ul>
+  </section>
+
+  <section class="gl-section">
+    <h2>JSON</h2>
+    <pre class="gl-json" id="json">[]</pre>
+    <div class="gl-actions">
+      <button type="button" class="gl-btn" id="copy">复制 JSON</button>
+      <button type="button" class="gl-btn gl-btn--ghost" id="download">下载文件</button>
+      <button type="button" class="gl-btn gl-btn--ghost" id="clear">清空</button>
+    </div>
+    <p class="gl-note">
+      把 JSON 发给管理员就行。管理员会把它拖进<a href="upload.html">导入页</a>，
+      那里的校验和这里用的是同一套规则 —— 字段名、城市代码、年份都会先验一遍。
+    </p>
+  </section>
+
+</div>
+
+<div class="gl-fatal" id="fatal" hidden>
+  <div class="gl-fatal-box">
+    <h2>页面没能加载</h2>
+    <p id="fatalMsg"></p>
+    <p class="gl-fatal-hint">用 <code>node serve.mjs</code> 起本地服务，或直接访问线上站点。</p>
+  </div>
+</div>
+
+<script type="module" src="submit.js"></script>
+</body>
+</html>
