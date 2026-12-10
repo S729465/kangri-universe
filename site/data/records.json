@@ -97,42 +97,5 @@
     "is_fictional": true,
     "fictional_name": "禅达",
     "anchor_city_code": "530500"
-  },
-  {
-    "city_code": "440100",
-    "city_name": "广州市",
-    "year": 1938,
-    "faction": "japanese",
-    "faction_label": "日军第21军",
-    "characters": [
-      "安藤利吉"
-    ],
-    "source_drama": "《义海豪情》",
-    "event_summary": "大亚湾登陆后第十天广州陷落，第21军沿珠江进驻沙面。",
-    "tags": [
-      "沦陷区"
-    ],
-    "is_fictional": false,
-    "fictional_name": null,
-    "anchor_city_code": null
-  },
-  {
-    "city_code": "440100",
-    "city_name": "广州市",
-    "year": 1938,
-    "faction": "resistance",
-    "faction_label": "广州地下抵抗小组",
-    "characters": [
-      "刘醒"
-    ],
-    "source_drama": "《义海豪情》",
-    "event_summary": "纱厂被接管后，夜班女工把零件拆散藏在饭盒里运出城。",
-    "tags": [
-      "沦陷区",
-      "谍战"
-    ],
-    "is_fictional": false,
-    "fictional_name": null,
-    "anchor_city_code": null
   }
 ]
