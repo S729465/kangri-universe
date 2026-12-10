@@ -181,6 +181,24 @@ export async function tenantToken({ appId, appSecret, fetchImpl }) {
   return data.tenant_access_token;
 }
 
+/** Field definitions — row payloads only contain cells that have a value. */
+export async function listFieldNames({ appToken, tableId, token, fetchImpl }) {
+  const names = [];
+  let pageToken = '';
+
+  for (let page = 0; page < 20; page++) {
+    const url = `${BASE}/bitable/v1/apps/${appToken}/tables/${tableId}/fields?page_size=200` +
+      (pageToken ? `&page_token=${encodeURIComponent(pageToken)}` : '');
+    const data = await api(fetchImpl, url, { headers: { authorization: `Bearer ${token}` } });
+
+    for (const item of data.items || []) if (item.field_name) names.push(item.field_name);
+    if (!data.has_more || !data.page_token) break;
+    pageToken = data.page_token;
+  }
+
+  return names;
+}
+
 export async function listRows({ appToken, tableId, token, fetchImpl }) {
   const rows = [];
   let pageToken = '';
@@ -218,9 +236,26 @@ export async function sync(options = {}) {
 
   const { cities, index } = loadCities();
   const token = await tenantToken({ appId, appSecret, fetchImpl });
+
+  // A renamed or missing column would silently yield empty values, so name them.
+  let columns = [];
+  try {
+    columns = await listFieldNames({ appToken, tableId, token, fetchImpl });
+  } catch (err) {
+    columns = [];  // fall back to no column check rather than failing the sync
+  }
+
   const rows = await listRows({ appToken, tableId, token, fetchImpl });
 
-  const report = { rows: rows.length, approved: 0, mapped: 0, skipped: [], incoming: [] };
+  const report = {
+    rows: rows.length, approved: 0, mapped: 0, skipped: [], incoming: [],
+    missingColumns: []
+  };
+
+  if (columns.length) {
+    const required = Object.values(COLUMNS).filter((name) => name !== COLUMNS.yearEnd);
+    report.missingColumns = required.filter((name) => !columns.includes(name));
+  }
 
   for (const fields of rows) {
     if (!isApproved(fields)) continue;
@@ -257,6 +292,17 @@ if (isMain) {
   try {
     const report = await sync({ dryRun });
     console.log(`表格行 ${report.rows} · 已通过 ${report.approved} · 可用 ${report.mapped}`);
+
+    if (!report.rows) {
+      console.log('表里还没有任何一行 —— 先用收集表填一条测试数据看看。');
+    }
+
+    if (report.missingColumns.length) {
+      console.error('✗ 表里找不到这些字段：' + report.missingColumns.join('、'));
+      console.error('  字段名必须和脚本里的 COLUMNS 完全一致（见 site/README.md 的表格）。');
+      process.exit(1);
+    }
+
     if (report.skipped.length) {
       console.log('跳过 ' + report.skipped.length + ' 条：');
       for (const s of report.skipped) console.log('  - ' + s);

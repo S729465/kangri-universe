@@ -29,6 +29,17 @@ export const GITHUB = {
 };
 
 /**
+ * Where contributor submissions should go when there is no working API.
+ *
+ * The import page hands the contributor a JSON blob; this address becomes a
+ * "发送邮件" button on the submit page, so they can send it without signing up
+ * for anything. Leave it empty to hide that button.
+ */
+export const CONTACT = {
+  email: 'kangriuniverse@163.com'
+};
+
+/**
  * One-click authorization (GitHub OAuth Device Flow, through a proxy).
  *
  * GitHub's OAuth endpoints send no CORS headers, so a static page cannot talk to

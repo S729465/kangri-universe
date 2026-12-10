@@ -6,6 +6,7 @@
  * page and the CI use.
  */
 import { buildCodeIndex, validateRecords } from './validate-core.js';
+import { CONTACT } from './config.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -181,6 +182,21 @@ function renderOutput() {
   $('copy').disabled = empty;
   $('download').disabled = empty;
   $('clear').disabled = empty;
+
+  // one-click hand-off: mailto with the JSON already in the body
+  const mail = $('mailSend');
+  const body = JSON.stringify(list, null, 2);
+  if (CONTACT.email && !empty) {
+    const tooLong = body.length > 1500;
+    mail.href = 'mailto:' + CONTACT.email +
+      '?subject=' + encodeURIComponent('抗日宇宙投稿（' + list.length + ' 条）') +
+      '&body=' + encodeURIComponent(body);
+    mail.textContent = tooLong ? '发送邮件（内容较长，建议改用下载文件）' : '发送邮件';
+    mail.hidden = false;
+  } else {
+    mail.hidden = true;
+    mail.removeAttribute('href');
+  }
 }
 
 /* ── boot ───────────────────────────────────────────────────── */

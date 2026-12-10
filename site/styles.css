@@ -1172,3 +1172,10 @@ button { font: inherit; color: inherit; }
   color: var(--ink-mute);
   border: 1px dashed var(--line-strong);
 }
+/* an <a> that looks like a button (mail hand-off) */
+a.gl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
