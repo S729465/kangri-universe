@@ -5,7 +5,10 @@
     "year": 1937,
     "faction": "resistance",
     "faction_label": "国民革命军第88师524团",
-    "tags": ["正面战场", "电影"],
+    "tags": [
+      "正面战场",
+      "电影"
+    ],
     "characters": [
       "谢晋元",
       "杨惠敏"
@@ -22,7 +25,10 @@
     "year": 1937,
     "faction": "japanese",
     "faction_label": "日军上海派遣军",
-    "tags": ["正面战场", "沦陷区"],
+    "tags": [
+      "正面战场",
+      "沦陷区"
+    ],
     "characters": [
       "松井石根",
       "长谷川清"
@@ -39,7 +45,10 @@
     "year": 1940,
     "faction": "collaborator",
     "faction_label": "汪伪政权 · 特工总部",
-    "tags": ["沦陷区", "谍战"],
+    "tags": [
+      "沦陷区",
+      "谍战"
+    ],
     "characters": [
       "汪曼春",
       "梁仲春"
@@ -56,7 +65,10 @@
     "year": 1945,
     "faction": "clandestine",
     "faction_label": "军统局 · 南京站",
-    "tags": ["谍战", "刺杀"],
+    "tags": [
+      "谍战",
+      "刺杀"
+    ],
     "characters": [
       "余则成"
     ],
@@ -72,7 +84,10 @@
     "year": 1944,
     "faction": "resistance",
     "faction_label": "中国远征军 · 川军团",
-    "tags": ["正面战场", "虚构改编"],
+    "tags": [
+      "正面战场",
+      "虚构改编"
+    ],
     "characters": [
       "龙文章",
       "孟烦了"
@@ -82,5 +97,42 @@
     "is_fictional": true,
     "fictional_name": "禅达",
     "anchor_city_code": "530500"
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1938,
+    "faction": "japanese",
+    "faction_label": "日军第21军",
+    "characters": [
+      "安藤利吉"
+    ],
+    "source_drama": "《义海豪情》",
+    "event_summary": "大亚湾登陆后第十天广州陷落，第21军沿珠江进驻沙面。",
+    "tags": [
+      "沦陷区"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "广州地下抵抗小组",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《义海豪情》",
+    "event_summary": "纱厂被接管后，夜班女工把零件拆散藏在饭盒里运出城。",
+    "tags": [
+      "沦陷区",
+      "谍战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
