@@ -1179,3 +1179,62 @@ a.gl-btn {
   justify-content: center;
   text-decoration: none;
 }
+/* ── contributor guide (long-form reading page) ────────────── */
+
+.gl-guide h2 {
+  margin: 34px 0 10px;
+  font-size: 16px;
+  letter-spacing: 0.06em;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.gl-guide h2:first-of-type { margin-top: 10px; }
+
+.gl-guide p,
+.gl-guide li { font-size: 13px; line-height: 2; color: var(--ink-dim); }
+
+.gl-guide ul,
+.gl-guide ol { margin: 10px 0 18px; padding-left: 22px; }
+
+.gl-guide li { margin-bottom: 6px; }
+
+.gl-guide b { color: var(--ink-soft); }
+
+.gl-guide .note {
+  margin: 18px 0 6px;
+  padding: 12px 16px;
+  font-size: 12.5px;
+  line-height: 1.95;
+  color: var(--ink-soft);
+  background: var(--panel);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.gl-guide table {
+  width: 100%;
+  margin: 14px 0 22px;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.gl-guide th,
+.gl-guide td {
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.8;
+}
+
+.gl-guide th {
+  background: var(--chip);
+  font-weight: 700;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.gl-guide td { color: var(--ink-dim); }
+
+.gl-guide tr:first-child th { border-top: 1px solid var(--line); }
