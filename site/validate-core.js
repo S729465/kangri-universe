@@ -23,16 +23,60 @@ export function buildCodeIndex(geojson) {
   return { codes, aliases };
 }
 
+/** A record's years: `1938` → [1938]; `[1938, 1941]` → [1938, 1939, 1940, 1941]. */
+export function yearsOf(rec) {
+  const y = rec && rec.year;
+  if (Array.isArray(y)) {
+    const a = Number(y[0]);
+    const b = Number(y[1] === undefined || y[1] === null ? y[0] : y[1]);
+    if (!Number.isInteger(a) || !Number.isInteger(b)) return [];
+    const lo = Math.min(a, b);
+    const hi = Math.max(a, b);
+    const out = [];
+    for (let v = lo; v <= hi && out.length < (YEAR_MAX - YEAR_MIN + 1); v++) out.push(v);
+    return out;
+  }
+  return Number.isInteger(y) ? [y] : [];
+}
+
+/**
+ * Expand `[start, end]` records into one record per year so the map, the card and
+ * the merge keys all deal with plain years. Single-year records pass through
+ * untouched (same object identity), so this is cheap and idempotent.
+ */
+export function expandYears(records) {
+  if (!Array.isArray(records)) return [];
+  const out = [];
+
+  for (const rec of records) {
+    if (!rec || typeof rec !== 'object' || !Array.isArray(rec.year)) {
+      out.push(rec);
+      continue;
+    }
+    const years = yearsOf(rec);
+    if (!years.length) {
+      out.push(rec);
+      continue;
+    }
+    for (const year of years) {
+      out.push({ ...rec, year, span: [years[0], years[years.length - 1]] });
+    }
+  }
+
+  return out;
+}
+
 /**
  * Merge an uploaded set into the current one. The incoming record wins when the
  * place / year / faction key collides, so re-uploading a corrected entry fixes it
- * instead of duplicating it.
+ * instead of duplicating it. Both sides are expanded first, so a submitted range
+ * overwrites the same place+year+faction it covers.
  */
 export function mergeRecords(current, incoming) {
   const keyOf = (r) => `${r.city_code || r.anchor_city_code}|${r.year}|${r.faction}`;
   const map = new Map();
-  for (const r of Array.isArray(current) ? current : []) map.set(keyOf(r), r);
-  for (const r of Array.isArray(incoming) ? incoming : []) map.set(keyOf(r), r);
+  for (const r of expandYears(Array.isArray(current) ? current : [])) map.set(keyOf(r), r);
+  for (const r of expandYears(Array.isArray(incoming) ? incoming : [])) map.set(keyOf(r), r);
   return [...map.values()];
 }
 
@@ -56,7 +100,9 @@ export function validateRecords(records, index) {
 
   records.forEach((rec, i) => {
     const name = (rec && (rec.city_name || rec.fictional_name)) || '?';
-    const yr = rec && rec.year != null ? rec.year : '?';
+    const yr = rec && Array.isArray(rec.year)
+      ? `${rec.year[0]}–${rec.year[1]}`
+      : (rec && rec.year != null ? rec.year : '?');
     const at = `#${i + 1} ${name} ${yr}`;
 
     if (!rec || typeof rec !== 'object' || Array.isArray(rec)) {
@@ -75,10 +121,14 @@ export function validateRecords(records, index) {
       }
     }
 
-    if (!Number.isInteger(rec.year)) {
-      errors.push(`${at}: year 必须是整数`);
-    } else if (rec.year < YEAR_MIN || rec.year > YEAR_MAX) {
-      errors.push(`${at}: year ${rec.year} 超出 ${YEAR_MIN}–${YEAR_MAX}，滑杆够不到`);
+    const span = yearsOf(rec);
+    if (!span.length) {
+      errors.push(`${at}: year 必须是整数，或 [起, 止] 两年份`);
+    } else {
+      const bad = span.find((y) => y < YEAR_MIN || y > YEAR_MAX);
+      if (bad !== undefined) {
+        errors.push(`${at}: 年份 ${bad} 超出 ${YEAR_MIN}–${YEAR_MAX}，滑杆够不到`);
+      }
     }
 
     if (!FACTIONS.includes(rec.faction)) {
@@ -111,9 +161,11 @@ export function validateRecords(records, index) {
     }
   });
 
-  const years = [...new Set(records.filter((r) => r && typeof r === 'object').map((r) => r.year))]
-    .filter((y) => Number.isInteger(y))
-    .sort((a, b) => a - b);
+  const years = [...new Set(
+    records
+      .filter((r) => r && typeof r === 'object')
+      .flatMap((r) => yearsOf(r))
+  )].sort((a, b) => a - b);
   const places = new Set(
     records.map((r) => r && (r.city_code || r.anchor_city_code)).filter(Boolean)
   );

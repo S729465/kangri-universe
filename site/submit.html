@@ -31,10 +31,12 @@
       <small id="cityHint">从 370 个地市级单元里选，行政区划代码会自动填上</small>
     </label>
 
-    <label class="gl-field gl-field--narrow">
+    <div class="gl-field gl-field--narrow">
       <span class="gl-label">年份 <b>*</b></span>
       <input id="year" type="number" min="1931" max="1945" step="1" placeholder="1938" required>
-    </label>
+      <label class="gl-check gl-check--inline"><input type="checkbox" id="span"> 跨多年</label>
+      <input id="yearEnd" type="number" min="1931" max="1945" step="1" placeholder="到 1941" hidden>
+    </div>
 
     <label class="gl-field">
       <span class="gl-label">势力 <b>*</b></span>
@@ -80,16 +82,16 @@
 
     <div class="gl-field gl-field--full" id="fictionalBox" hidden>
       <label class="gl-field">
-        <span class="gl-label">虚构地名 <b>*</b></span>
+        <span class="gl-label">虚构地名</span>
         <input id="fictionalName" placeholder="例如 平安县城">
       </label>
       <label class="gl-field">
-        <span class="gl-label">锚定到哪个地市 <b>*</b></span>
+        <span class="gl-label">锚定到哪个地市</span>
         <div class="gl-combo">
           <input id="anchorInput" placeholder="输入城市名">
           <div class="gl-combo-list" id="anchorList" hidden></div>
         </div>
-        <small>地图上这个标记会落在该地市旁边</small>
+        <small>地图上这个标记会落在该地市旁边；只有勾了「虚构地点」才需要填</small>
       </label>
     </div>
 

@@ -64,6 +64,20 @@ function cityPicker(input, panel) {
 
   return {
     get: () => picked,
+    /** Accept a typed name even when the suggestion list was never clicked. */
+    resolve() {
+      if (picked) return picked;
+      const q = input.value.trim().replace(/市$/, '');
+      if (!q) return null;
+      const hit =
+        CITIES.find((c) => c.name === input.value.trim()) ||
+        CITIES.find((c) => c.name.replace(/市$/, '') === q);
+      if (hit) {
+        picked = hit;
+        input.value = hit.name;
+      }
+      return picked;
+    },
     clear: () => { picked = null; input.value = ''; panel.hidden = true; }
   };
 }
@@ -87,14 +101,20 @@ let cityPick = null;
 let anchorPick = null;
 
 function buildRecord() {
-  const city = cityPick.get();
+  const city = cityPick.resolve();
   const fictional = $('fictional').checked;
-  const anchor = anchorPick.get();
+  const anchor = anchorPick.resolve();
+
+  const start = Number($('year').value);
+  const endRaw = $('yearEnd').value;
+  const useSpan = $('span').checked && endRaw !== '';
+  const end = useSpan ? Number(endRaw) : null;
+  const year = useSpan ? [Math.min(start, end), Math.max(start, end)] : start;
 
   const rec = {
     city_code: fictional ? null : (city ? city.code : null),
     city_name: fictional ? $('fictionalName').value.trim() : (city ? city.name : ''),
-    year: Number($('year').value),
+    year,
     faction: $('faction').value,
     faction_label: $('factionLabel').value.trim(),
     characters: splitList($('characters').value),
@@ -113,6 +133,9 @@ function resetForm() {
   cityPick.clear();
   anchorPick.clear();
   $('year').value = '';
+  $('span').checked = false;
+  $('yearEnd').value = '';
+  $('yearEnd').hidden = true;
   $('faction').value = '';
   $('factionLabel').value = '';
   $('characters').value = '';
@@ -124,6 +147,22 @@ function resetForm() {
   $('fictionalBox').hidden = true;
 }
 
+/** Readable checks before the generic validator gets a chance to be cryptic. */
+function localProblem(rec) {
+  if (!rec.is_fictional && !rec.city_code) {
+    return '「地市」没选上：输入城市名后从下拉建议里点一下，或者把完整名字打对再提交';
+  }
+  if (rec.is_fictional && !rec.anchor_city_code) {
+    return '这是虚构地点，需要选一个「锚定地市」';
+  }
+  if (!Number.isInteger(rec.year) && !Array.isArray(rec.year)) {
+    return '请填年份（1931–1945）';
+  }
+  if (!rec.faction) return '请选择势力';
+  if (!rec.faction_label) return '请填势力全称';
+  return null;
+}
+
 /* ── output ─────────────────────────────────────────────────── */
 
 function renderOutput() {
@@ -131,11 +170,12 @@ function renderOutput() {
   $('json').textContent = json;
   $('count').textContent = String(list.length);
 
-  $('items').innerHTML = list.map((r, i) =>
-    '<li><b>' + (r.city_name || '?') + '</b> ' + r.year + ' · ' +
-    (r.faction_label || r.faction) +
-    '<button type="button" class="gl-mini" data-remove="' + i + '" title="移除">×</button></li>'
-  ).join('');
+  $('items').innerHTML = list.map((r, i) => {
+    const years = Array.isArray(r.year) ? r.year[0] + '–' + r.year[1] : r.year;
+    return '<li><b>' + (r.city_name || '?') + '</b> ' + years + ' · ' +
+      (r.faction_label || r.faction) +
+      '<button type="button" class="gl-mini" data-remove="' + i + '" title="移除">×</button></li>';
+  }).join('');
 
   const empty = list.length === 0;
   $('copy').disabled = empty;
@@ -168,10 +208,22 @@ async function boot() {
     if (!e.target.checked) { $('fictionalName').value = ''; anchorPick.clear(); }
   });
 
+  $('span').addEventListener('change', (e) => {
+    $('yearEnd').hidden = !e.target.checked;
+    if (!e.target.checked) $('yearEnd').value = '';
+  });
+
   $('form').addEventListener('submit', (e) => {
     e.preventDefault();
 
     const rec = buildRecord();
+
+    const local = localProblem(rec);
+    if (local) {
+      setMessage(local, 'bad');
+      return;
+    }
+
     const { errors } = validateRecords([rec], INDEX);
 
     if (errors.length) {

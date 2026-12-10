@@ -9,6 +9,7 @@
  */
 
 import { FILTERS } from './config.js';
+import { expandYears } from './validate-core.js';
 
 const PALETTE = {
   resistance: '#1d3f6c',
@@ -405,7 +406,11 @@ function createEngine(canvas, onView) {
     const pad = 24;
     const bw = map.home.x1 - map.home.x0;
     const bh = map.home.y1 - map.home.y0;
-    const s = Math.min((view.w - pad * 2) / bw, (view.h - pad * 2) / bh);
+    // a degenerate container (e.g. a collapsed grid row during the first paint)
+    // must never produce a zero or negative scale
+    const usableW = Math.max(view.w - pad * 2, 1);
+    const usableH = Math.max(view.h - pad * 2, 1);
+    const s = Math.max(0.05, Math.min(usableW / bw, usableH / bh));
     homeScale = s;
     view.scale = s;
     view.ox = view.w / 2 - ((map.home.x0 + map.home.x1) / 2) * s;
@@ -451,6 +456,8 @@ function createEngine(canvas, onView) {
     const s = view.scale;
     const ox = view.ox;
     const oy = view.oy;
+
+    if (!(s > 0) || !isFinite(s)) return;
 
     g.setTransform(1, 0, 0, 1, 0, 0);
     g.clearRect(0, 0, canvas.width, canvas.height);
@@ -498,12 +505,12 @@ function createEngine(canvas, onView) {
       const cy = sel.center[1];
       g.lineWidth = 1.3 / s;
       g.beginPath();
-      g.arc(cx, cy, 8 / s, 0, Math.PI * 2);
+      g.arc(cx, cy, Math.max(0.6, 8 / s), 0, Math.PI * 2);
       g.stroke();
       g.globalAlpha = 0.3;
       g.lineWidth = 0.8 / s;
       g.beginPath();
-      g.arc(cx, cy, 16 / s, 0, Math.PI * 2);
+      g.arc(cx, cy, Math.max(1, 16 / s), 0, Math.PI * 2);
       g.stroke();
       g.globalAlpha = 1;
     }
@@ -762,6 +769,7 @@ function renderCard(animate) {
         html.push('<article class="gl-rec"><div class="gl-rec-head">',
           '<span class="gl-flabel">' + r.faction_label + '</span>',
           r.is_fictional ? '<span class="gl-badge-fic">虚构</span>' : '',
+          r.span ? '<span class="gl-span">跨 ' + r.span[0] + '–' + r.span[1] + '</span>' : '',
           '</div>');
         if (r.event_summary) html.push('<p class="gl-event">' + r.event_summary + '</p>');
         if (r.characters && r.characters.length) {
@@ -885,7 +893,7 @@ async function main() {
     return;
   }
 
-  RECORDS = payload.records;
+  RECORDS = expandYears(payload.records);
   CITIES = payload.cities;
   indexAll();
   buildMap();
