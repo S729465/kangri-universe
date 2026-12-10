@@ -1,0 +1,55 @@
+name: Sync submissions from Feishu
+
+# Every half hour: read the Bitable, take the rows whose 审核 column is 通过,
+# map them into records.json and commit. The Pages deploy workflow then runs on
+# its own, so an approved submission is live within a minute or two of the sync.
+#
+# Required repository secrets:
+#   FEISHU_APP_ID / FEISHU_APP_SECRET   the 自建应用 credentials
+#   FEISHU_APP_TOKEN                    the base token from the Bitable URL
+#   FEISHU_TABLE_ID                     the table id from the Bitable URL
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-feishu
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Pull approved rows
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
+          FEISHU_TABLE_ID: ${{ secrets.FEISHU_TABLE_ID }}
+        run: node site/scripts/sync-feishu.mjs
+
+      - name: Commit when the data changed
+        shell: bash
+        run: |
+          if git diff --quiet -- site/data/records.json; then
+            echo "没有新数据，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/records.json
+          git commit -m "data: 同步飞书里已通过的投稿"
+          git push
