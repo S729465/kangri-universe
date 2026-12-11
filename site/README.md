@@ -195,10 +195,24 @@ node check-oauth.mjs <Client ID>
 
 ## 飞书投稿（投稿人不需要 GitHub 账号）
 
-对方打开一个飞书收集表链接填写 → 你在一张多维表格里审阅、修改、把「审核」列改成 **通过** →
-GitHub Action 每 30 分钟把通过的记录并进 `data/records.json` 并提交 → Pages 自动部署。
+链路：
 
-**表结构**（字段名必须完全一致，脚本按名字取值）：
+```
+投稿人填飞书收集表
+   → 行进入多维表格（审核 = 待审）
+   → 你在表里审阅、直接改内容、把审核改成「通过」
+   → 飞书自动化发一个 HTTP 请求
+   → GitHub 工作流入库并自行部署
+   → 一分钟后线上更新
+```
+
+**不需要飞书 API 凭证**：记录内容跟着请求体一起推过来（GitHub 的 `repository_dispatch`）。
+飞书 OpenAPI 那条路（`site/scripts/sync-feishu.mjs` 轮询）在这个账号下被平台策略拦了
+（错误码 `21001`），所以脚本保留但不用。
+
+### 表结构
+
+字段名必须完全一致，脚本按名字取值：
 
 | 字段名 | 类型 | 说明 |
 | --- | --- | --- |
@@ -216,19 +230,60 @@ GitHub Action 每 30 分钟把通过的记录并进 `data/records.json` 并提�
 | 锚定地市 | 文本 | 勾了才用 |
 | 审核 | 单选 | 待审 / 通过 / 驳回，默认「待审」 |
 
-**仓库 Secrets**：`FEISHU_APP_ID`、`FEISHU_APP_SECRET`、`FEISHU_APP_TOKEN`、`FEISHU_TABLE_ID`。
+「投稿人」这一列是主字段（飞书不许删），随便用或隐藏，脚本不读它。
 
-想立刻同步：Actions → **Sync submissions from Feishu** → Run workflow。
+### 飞书自动化配置
 
-本地预览（只看不改）：
+触发器 **新增/修改的记录满足条件时**，条件 `审核 等于 通过`。
 
+操作 **发送 HTTP 请求**：
+
+| 项 | 值 |
+| --- | --- |
+| 方法 | `POST` |
+| 地址 | `https://api.github.com/repos/S729465/kangri-universe/dispatches` |
+| 请求头 | `Authorization: Bearer <fine-grained PAT，Contents 读写>` |
+| 请求头 | `Accept: application/vnd.github+json` |
+| 请求头 | `Content-Type: application/json` |
+
+请求体（每个 `""` 用 ⊕ 插入对应字段块，**不能用打字的方式写字段名**）：
+
+```json
+{"event_type":"feishu-submission","client_payload":{"record":{
+  "城市":"","年份":"","结束年":"","势力":"","势力全称":"","人物":"",
+  "剧集":"","事件":"","标签":"","虚构":"","虚构地名":"","锚定地市":"","审核":""
+}}}
 ```
-FEISHU_APP_ID=... FEISHU_APP_SECRET=... FEISHU_APP_TOKEN=... FEISHU_TABLE_ID=... \
-  node site/scripts/sync-feishu.mjs --dry-run
+
+⚠️ 必须包一层 `record`：GitHub 限制 `client_payload` **最多 10 个属性**，
+直接摊平 13 个会返回 `422 No more than 10 properties are allowed`。
+
+### GitHub 侧
+
+`.github/workflows/sync-feishu.yml`：
+
+1. 把 dispatch 的 `client_payload` 写成 `payload.json`
+2. `node site/scripts/apply-push.mjs payload.json` 更新 `data/records.json`
+3. 提交
+4. **自己在同一个工作流里跑一遍 Pages 部署** —— 因为用 `GITHUB_TOKEN` 推送的提交
+   不会触发其它工作流（GitHub 的防递归规则）
+
+### 手动测试
+
+Actions → **Apply Feishu submission** → Run workflow，把一段 payload 粘进去：
+
+```json
+{"client_payload":{"record":{"城市":"武汉","年份":"1939","势力":"日军占领","势力全称":"日军第11军","事件":"测试。","审核":"通过"}}}
 ```
 
-映射规则：城市名 → 坐标代码（不匹配就跳过并报错）、势力单选项 → 五个枚举、逗号拆成数组、
-只取「审核 = 通过」的行、已存在的「同地市同年同势力」会被新行覆盖。
+### 已知限制
+
+- **删除/清空不同步**：删行、清空单元格都不会动 `records.json`（防止误删）。要删记录就改 JSON。
+- **空字段不覆盖**：推过来的某列是空的，沿用仓库里已有的值；你实际改过的照常覆盖。
+- **区间改小不会清理旧年份**：把 1938–1945 改成 1938–1940 后，1941–1945 的记录仍然留着，要手动删。
+
+仓库 Secrets 里的 `FEISHU_APP_ID` / `FEISHU_APP_SECRET` / `FEISHU_APP_TOKEN` / `FEISHU_TABLE_ID`
+是轮询方案留下的，现在这条链路用不到，可以留着也可以删。
 
 ## 加完数据先校验
 
