@@ -1,9 +1,11 @@
 name: Apply Feishu submission
 
 # 飞书多维表格的自动化在「审核」改为「通过」时，POST 到这个仓库的
-# repository_dispatch 接口。这个工作流把请求体变成 records.json 里的一条记录。
+# repository_dispatch 接口。这个工作流把请求体变成 records.json 里的一条记录，
+# 然后自己把站点部署上线。
 #
-# 不需要飞书 API token：记录内容是随请求体一起传过来的。
+# 为什么要自己部署：用 GITHUB_TOKEN 推送的提交不会触发其它工作流
+# （GitHub 的防递归规则），所以推送后必须在这里直接跑一遍 Pages 部署。
 
 on:
   repository_dispatch:
@@ -20,6 +22,8 @@ permissions:
 jobs:
   apply:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
 
@@ -44,10 +48,12 @@ jobs:
         run: node site/scripts/apply-push.mjs payload.json
 
       - name: Commit when changed
+        id: commit
         shell: bash
         run: |
           if git diff --quiet -- site/data/records.json; then
             echo "没有变化（可能已经入过库）"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -55,3 +61,27 @@ jobs:
           git add site/data/records.json
           git commit -m "data: 飞书审核通过的投稿"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: apply
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
