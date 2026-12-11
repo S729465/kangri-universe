@@ -1,55 +1,57 @@
-name: Sync submissions from Feishu
+name: Apply Feishu submission
 
-# Every half hour: read the Bitable, take the rows whose 审核 column is 通过,
-# map them into records.json and commit. The Pages deploy workflow then runs on
-# its own, so an approved submission is live within a minute or two of the sync.
+# 飞书多维表格的自动化在「审核」改为「通过」时，POST 到这个仓库的
+# repository_dispatch 接口。这个工作流把请求体变成 records.json 里的一条记录。
 #
-# Required repository secrets:
-#   FEISHU_APP_ID / FEISHU_APP_SECRET   the 自建应用 credentials
-#   FEISHU_APP_TOKEN                    the base token from the Bitable URL
-#   FEISHU_TABLE_ID                     the table id from the Bitable URL
+# 不需要飞书 API token：记录内容是随请求体一起传过来的。
 
 on:
-  schedule:
-    - cron: '*/30 * * * *'
+  repository_dispatch:
+    types: [feishu-submission]
   workflow_dispatch:
+    inputs:
+      payload:
+        description: '直接把 automation 的请求体粘在这里（JSON）'
+        required: true
 
 permissions:
   contents: write
 
-concurrency:
-  group: sync-feishu
-  cancel-in-progress: false
-
 jobs:
-  sync:
+  apply:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Node
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: Pull approved rows
+      - name: Write payload
+        shell: bash
         env:
-          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
-          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
-          FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
-          FEISHU_TABLE_ID: ${{ secrets.FEISHU_TABLE_ID }}
-        run: node site/scripts/sync-feishu.mjs
+          DISPATCH: ${{ toJSON(github.event.client_payload) }}
+          MANUAL: ${{ inputs.payload }}
+        run: |
+          if [ -n "$MANUAL" ]; then
+            printf '%s' "$MANUAL" > payload.json
+          else
+            printf '%s' "$DISPATCH" > payload.json
+          fi
+          cat payload.json
 
-      - name: Commit when the data changed
+      - name: Apply to records.json
+        run: node site/scripts/apply-push.mjs payload.json
+
+      - name: Commit when changed
         shell: bash
         run: |
           if git diff --quiet -- site/data/records.json; then
-            echo "没有新数据，跳过提交"
+            echo "没有变化（可能已经入过库）"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data/records.json
-          git commit -m "data: 同步飞书里已通过的投稿"
+          git commit -m "data: 飞书审核通过的投稿"
           git push
