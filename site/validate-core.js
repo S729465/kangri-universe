@@ -149,7 +149,7 @@ export function validateRecords(records, index) {
 
     if (!rec.faction_label) warnings.push(`${at}: 缺 faction_label`);
     if (!rec.event_summary) warnings.push(`${at}: 缺 event_summary`);
-    if (!rec.source_drama) warnings.push(`${at}: 缺 source_drama`);
+    // 剧集出处是可选的：史实条目不来自影视，没有 source_drama 是正常的
     if (!Array.isArray(rec.characters)) warnings.push(`${at}: characters 不是数组`);
     else if (!rec.characters.length) warnings.push(`${at}: characters 是空数组`);
 
