@@ -29,6 +29,15 @@ export const GITHUB = {
 };
 
 /**
+ * The public submission form (飞书收集表). Contributors fill it and the row lands
+ * in the review table; approving it there publishes the record automatically.
+ * Leave the url empty to hide that entry point.
+ */
+export const SUBMIT_FORM = {
+  url: 'https://my.feishu.cn/share/base/form/shrc6PVgnEr7EN2QQseSkRS6VGc'
+};
+
+/**
  * Where contributor submissions should go when there is no working API.
  *
  * The import page hands the contributor a JSON blob; this address becomes a

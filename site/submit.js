@@ -6,7 +6,7 @@
  * page and the CI use.
  */
 import { buildCodeIndex, validateRecords } from './validate-core.js';
-import { CONTACT } from './config.js';
+import { CONTACT, SUBMIT_FORM } from './config.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -218,6 +218,10 @@ async function boot() {
 
   cityPick = cityPicker($('cityInput'), $('cityList'));
   anchorPick = cityPicker($('anchorInput'), $('anchorList'));
+
+  const feishu = $('feishuForm');
+  if (SUBMIT_FORM.url) feishu.href = SUBMIT_FORM.url;
+  else feishu.hidden = true;
 
   $('fictional').addEventListener('change', (e) => {
     $('fictionalBox').hidden = !e.target.checked;

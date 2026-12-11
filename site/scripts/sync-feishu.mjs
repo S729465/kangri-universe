@@ -109,11 +109,21 @@ export function mapRow(fields, cities) {
   let anchor = null;
 
   if (fictional) {
-    anchor = resolveCity(cellText(get('anchor')), cities);
-    if (!anchor) problems.push('锚定地市没匹配到底图里的城市');
+    const rawAnchor = cellText(get('anchor'));
+    anchor = resolveCity(rawAnchor, cities);
+    if (!anchor) {
+      problems.push(rawAnchor
+        ? `锚定地市「${rawAnchor}」不在底图里 —— 要填地级市名（如 保山、昆明、哈尔滨），不能填县名或泛称`
+        : '勾了「虚构」就必须填「锚定地市」—— 填一个地级市名（如 保山、昆明），标记会落在它旁边');
+    }
   } else {
-    city = resolveCity(cellText(get('city')), cities);
-    if (!city) problems.push('城市没匹配到底图里的城市');
+    const rawCity = cellText(get('city'));
+    city = resolveCity(rawCity, cities);
+    if (!city) {
+      problems.push(rawCity
+        ? `城市「${rawCity}」不在底图里 —— 要填地级市名（如 广州、南京、哈尔滨），不能填县名或省名`
+        : '没填「城市」');
+    }
   }
 
   const yearRaw = get('year');

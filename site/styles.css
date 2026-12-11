@@ -1240,3 +1240,50 @@ a.gl-btn {
 .gl-guide tr:first-child th { border-top: 1px solid var(--line); }
 /* keep multi-line parse errors readable */
 .gl-report-head { white-space: pre-line; }
+
+/* ── submission channels (飞书表单 vs 本站 JSON) ─────────────── */
+
+.gl-channels {
+  display: grid;
+  gap: 12px;
+  margin: 26px 0 6px;
+}
+
+.gl-channel {
+  display: grid;
+  gap: 5px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  text-decoration: none;
+  color: inherit;
+}
+
+.gl-channel b { font-size: 14px; color: var(--ink-soft); }
+.gl-channel small { font-size: 12px; line-height: 1.85; color: var(--ink-mute); }
+
+.gl-channel--primary {
+  border-color: var(--accent);
+  background: linear-gradient(180deg, #fdf7ea, #fbf3e4);
+  box-shadow: 0 6px 18px rgba(140, 40, 30, 0.07);
+}
+
+.gl-channel--primary b { color: var(--accent); }
+.gl-channel--primary:hover { border-color: var(--accent-deep); }
+
+.gl-channel-tag {
+  justify-self: start;
+  padding: 1px 7px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.gl-channel[hidden] { display: none; }
+
+@media (min-width: 720px) {
+  .gl-channels { grid-template-columns: 1fr 1fr; }
+}
