@@ -6,6 +6,7 @@ import { buildCodeIndex, mergeRecords, validateRecords } from './validate-core.j
 import { submitPullRequest, SubmitError } from './github-submit.js';
 import { requestDeviceCode, pollForToken, OAuthError } from './oauth.js';
 import { GITHUB, OAUTH } from './config.js';
+import { parseRecordsText } from './json-loose.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -57,6 +58,8 @@ function analyze() {
   if (stats.years.length) head.push(`年份 ${stats.years[0]}–${stats.years[stats.years.length - 1]}`);
   head.push(errors.length ? `${errors.length} 个错误` : '校验通过');
 
+  if (parseNotes.length) head.push('已自动修正：' + parseNotes.join('、'));
+
   $('reportHead').textContent = head.join(' · ');
   $('reportHead').className = 'gl-report-head' + (errors.length ? ' is-bad' : ' is-good');
 
@@ -78,15 +81,20 @@ async function handleFile(file) {
   merged = null;
   syncButtons(true);
 
-  let parsed;
-  try {
-    parsed = JSON.parse(await file.text());
-  } catch (err) {
-    fail('解析失败：' + err.message);
+  acceptText(await file.text(), file.name);
+}
+
+/** Parse leniently, then hand the records to the shared tail. */
+let parseNotes = [];
+
+function acceptText(text, label) {
+  const parsed = parseRecordsText(text);
+  if (!parsed.ok) {
+    fail('解析失败：' + parsed.message);
     return;
   }
-
-  acceptParsed(parsed, file.name);
+  parseNotes = parsed.repaired || [];
+  acceptParsed(parsed.records, label);
 }
 
 /** Shared tail for both the file drop and the paste box. */
@@ -309,17 +317,10 @@ pasteArea.addEventListener('input', () => {
 });
 
 $('pasteUse').addEventListener('click', () => {
-  let parsed;
-  try {
-    parsed = JSON.parse(pasteArea.value);
-  } catch (err) {
-    fail('解析失败：' + err.message);
-    return;
-  }
   clearReport();
   merged = null;
   syncButtons(true);
-  acceptParsed(parsed, '粘贴的 JSON');
+  acceptText(pasteArea.value, '粘贴的 JSON');
 });
 
 boot();

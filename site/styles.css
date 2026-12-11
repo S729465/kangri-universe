@@ -1238,3 +1238,5 @@ a.gl-btn {
 .gl-guide td { color: var(--ink-dim); }
 
 .gl-guide tr:first-child th { border-top: 1px solid var(--line); }
+/* keep multi-line parse errors readable */
+.gl-report-head { white-space: pre-line; }
