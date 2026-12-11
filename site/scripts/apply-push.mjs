@@ -69,11 +69,16 @@ export function normaliseFields(raw) {
 }
 
 export function applyPayload(payload, { dryRun = false } = {}) {
+  // GitHub limits client_payload to 10 top-level properties, so the automation
+  // nests the columns under `record`. Accept every shape we might receive.
   const raw = payload && typeof payload === 'object'
-    ? (payload.client_payload || payload)
+    ? (payload.client_payload?.record
+      ?? payload.client_payload
+      ?? payload.record
+      ?? payload)
     : null;
 
-  if (!raw) throw new Error('payload 是空的');
+  if (!raw || typeof raw !== 'object') throw new Error('payload 是空的');
 
   const { cities, index } = loadCities();
   const fields = normaliseFields(raw);
