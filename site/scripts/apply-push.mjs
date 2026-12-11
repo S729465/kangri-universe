@@ -19,6 +19,38 @@ const RECORDS_FILE = path.join(SITE, 'data', 'records.json');
 
 const FALSE_WORDS = new Set(['', '否', 'false', '0', 'no', 'n', '未勾选', '未通过', '没有']);
 
+const TEXT_FIELDS = ['faction_label', 'source_drama', 'event_summary'];
+const LIST_FIELDS = ['characters', 'tags'];
+
+const keyOf = (r) => `${r.city_code || r.anchor_city_code}|${r.year}|${r.faction}`;
+
+/**
+ * A blank cell in the Bitable must not wipe data that is already in the repo:
+ * if the automation sends an empty value for a field the record already has,
+ * keep the stored one. Everything the editor actually typed still wins.
+ */
+export function keepFilled(incoming, existing) {
+  const kept = [];
+
+  for (const field of TEXT_FIELDS) {
+    if (!incoming[field] && existing[field]) {
+      incoming[field] = existing[field];
+      kept.push(field);
+    }
+  }
+
+  for (const field of LIST_FIELDS) {
+    const next = incoming[field] || [];
+    const prev = existing[field] || [];
+    if (!next.length && prev.length) {
+      incoming[field] = prev;
+      kept.push(field);
+    }
+  }
+
+  return kept;
+}
+
 /** Checkbox columns arrive as 是/否, true/false, or 1/0 — normalise to 是 / ''. */
 function normaliseBoolean(value) {
   if (typeof value === 'boolean') return value ? '是' : '';
@@ -52,6 +84,10 @@ export function applyPayload(payload, { dryRun = false } = {}) {
   }
 
   const current = JSON.parse(fs.readFileSync(RECORDS_FILE, 'utf8'));
+
+  const existing = current.find((r) => keyOf(r) === keyOf(record));
+  const kept = existing ? keepFilled(record, existing) : [];
+
   const merged = mergeRecords(current, [record]);
   const check = validateRecords(merged, index);
 
@@ -65,7 +101,7 @@ export function applyPayload(payload, { dryRun = false } = {}) {
     fs.writeFileSync(RECORDS_FILE, JSON.stringify(merged, null, 2) + '\n');
   }
 
-  return { ok: true, problems: [], record, added, total: merged.length };
+  return { ok: true, problems: [], record, kept, added, total: merged.length };
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
@@ -85,6 +121,7 @@ if (isMain) {
     }
 
     console.log(`✓ ${result.record.city_name || result.record.fictional_name} · ${result.record.year} · ${result.record.faction_label}`);
+    if (result.kept.length) console.log('  空字段沿用仓库里已有的内容：' + result.kept.join('、'));
     console.log(`  合并后 ${result.total} 条（新增 ${result.added}）`);
     if (dryRun) console.log('  （--dry-run，没有写文件）');
   } catch (err) {
