@@ -63,6 +63,25 @@
     "anchor_city_code": null
   },
   {
+    "city_code": "420100",
+    "city_name": "武汉市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "中国空军第4大队 · 苏联志愿航空队",
+    "characters": [
+      "陈怀民"
+    ],
+    "source_drama": "",
+    "event_summary": "4·29 武汉空战，中国空军与苏联志愿航空队击落日机 21 架。",
+    "tags": [
+      "正面战场",
+      "空战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
     "city_code": "320100",
     "city_name": "南京市",
     "year": 1940,
@@ -117,20 +136,6 @@
     ],
     "source_drama": "《潜伏》",
     "event_summary": "余则成在南京刺杀汉奸李海峰，这是他最后一次亲自动手。",
-    "is_fictional": false,
-    "fictional_name": null,
-    "anchor_city_code": null
-  },
-  {
-    "city_code": "420100",
-    "city_name": "武汉市",
-    "year": 1941,
-    "faction": "japanese",
-    "faction_label": "日军第11军",
-    "characters": [],
-    "source_drama": "",
-    "event_summary": "武汉大空战",
-    "tags": [],
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
