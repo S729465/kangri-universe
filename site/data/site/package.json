@@ -1,0 +1,6 @@
+{
+  "name": "kangri-universe-site",
+  "private": true,
+  "type": "module",
+  "description": "Standalone static site for the Kangri Universe timeline map. The package.json exists so Node treats the shared modules as ESM; the site itself needs no install."
+}

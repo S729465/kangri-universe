@@ -1,0 +1,124 @@
+[
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "japanese",
+    "faction_label": "日军上海派遣军",
+    "tags": [
+      "正面战场",
+      "沦陷区"
+    ],
+    "characters": [
+      "松井石根",
+      "长谷川清"
+    ],
+    "source_drama": "《八佰》",
+    "event_summary": "以三个师团合围闸北，攻了四天仍未拿下那栋六层混凝土楼。",
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "国民革命军第88师524团",
+    "tags": [
+      "正面战场",
+      "电影"
+    ],
+    "characters": [
+      "谢晋元",
+      "杨惠敏"
+    ],
+    "source_drama": "《八佰》",
+    "event_summary": "淞沪会战尾声，四行仓库孤军死守，苏州河对岸租界的霓虹整夜没熄。",
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "东北抗日联军第六军女子突击队",
+    "characters": [
+      "队长沈桦",
+      "指导员秦天罡",
+      "队员十七",
+      "十九",
+      "瓣儿等"
+    ],
+    "source_drama": "《战火中青春之血染风采》",
+    "event_summary": "对付日本间谍之花川崎良子，盘活北满抗联形势。",
+    "tags": [
+      "敌后战场",
+      "小股游击队"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1940,
+    "faction": "collaborator",
+    "faction_label": "汪伪政权 · 特工总部",
+    "tags": [
+      "沦陷区",
+      "谍战"
+    ],
+    "characters": [
+      "汪曼春",
+      "梁仲春"
+    ],
+    "source_drama": "《伪装者》",
+    "event_summary": "名单上的名字一夜之间全被划掉，只剩一个还留在纸上。",
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "禅达",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "中国远征军 · 川军团",
+    "tags": [
+      "正面战场",
+      "虚构改编"
+    ],
+    "characters": [
+      "龙文章",
+      "孟烦了"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "松山脚下的收容站里，一群溃兵被重新编成了一个团。",
+    "is_fictional": true,
+    "fictional_name": "禅达",
+    "anchor_city_code": "530500"
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1945,
+    "faction": "clandestine",
+    "faction_label": "军统局 · 南京站",
+    "tags": [
+      "谍战",
+      "刺杀"
+    ],
+    "characters": [
+      "余则成"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "余则成在南京刺杀汉奸李海峰，这是他最后一次亲自动手。",
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  }
+]

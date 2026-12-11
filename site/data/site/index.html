@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抗日宇宙 · 时间线地图</title>
+<meta name="description" content="1931–1945 中国地市势力与影像档案的时间线地图">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="gl-app">
+
+  <header class="gl-header">
+    <div class="gl-brand">
+      <span class="gl-kicker">KANGRI UNIVERSE / TIMELINE ATLAS</span>
+      <h1 class="gl-title">抗日宇宙</h1>
+      <p class="gl-sub">1931–1945 · 中国地市势力与影像档案<a class="gl-index-link" href="submit.html">投稿</a><a class="gl-index-link" href="guide.html">指南</a><a class="gl-index-link" href="upload.html">导入数据</a></p>
+    </div>
+    <div class="gl-yearblock">
+      <span class="gl-year" id="year">1937</span>
+      <div class="gl-yearmeta">
+        <b id="cityCount">0</b> 个地市有记录<br>
+        <b id="factionCount">0</b> 个势力在场
+      </div>
+    </div>
+  </header>
+
+  <div class="gl-legend" id="legend"></div>
+
+  <div class="gl-filters" id="filters">
+    <button type="button" class="gl-filter-toggle" id="filterToggle" aria-expanded="false">
+      筛选<span class="gl-filter-count" id="filterCount" hidden>0</span>
+    </button>
+    <div class="gl-filter-active" id="filterActive"></div>
+    <button type="button" class="gl-filter-clear" id="filterClear" hidden>清除</button>
+    <div class="gl-filter-body" id="filterBody" hidden></div>
+  </div>
+
+  <main class="gl-main">
+    <section class="gl-mapwrap" id="mapwrap">
+      <canvas class="gl-canvas" id="canvas"></canvas>
+      <div class="gl-badge">CHINA · 地市级</div>
+      <div class="gl-zoom">
+        <button type="button" id="zoomIn" title="放大" aria-label="放大">+</button>
+        <button type="button" id="zoomOut" title="缩小" aria-label="缩小">−</button>
+        <button type="button" id="reset" title="回到全国视角" aria-label="回到全国视角">⌖</button>
+      </div>
+      <div class="gl-overlays" id="overlays"></div>
+      <div class="gl-tip" id="tip" hidden></div>
+    </section>
+
+    <aside class="gl-panel" id="panel">
+      <div class="gl-empty" id="empty">
+        <span class="gl-empty-mark">◍</span>
+        <p>点击地图上任意地市<br>查看该年势力分组、登场人物与出处剧集</p>
+      </div>
+      <div class="gl-card" id="card"></div>
+    </aside>
+  </main>
+
+  <div class="gl-timeline">
+    <span class="gl-tl-edge">1931</span>
+    <div class="gl-tl-body">
+      <div class="gl-ticks" id="ticks"></div>
+      <input class="gl-range" id="range" type="range" min="1931" max="1945" step="1" value="1937" aria-label="年份">
+    </div>
+    <span class="gl-tl-edge">1945</span>
+  </div>
+
+</div>
+
+<div class="gl-fatal" id="fatal" hidden>
+  <div class="gl-fatal-box">
+    <h2>数据没能加载</h2>
+    <p id="fatalMsg"></p>
+    <p class="gl-fatal-hint">
+      这个页面用 <code>fetch()</code> 读取 <code>data/records.json</code>，
+      浏览器不允许直接双击打开时读取本地文件。请用任意静态服务器：
+    </p>
+    <pre>node serve.mjs</pre>
+  </div>
+</div>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>

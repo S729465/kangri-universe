@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>导入数据 · 抗日宇宙</title>
+<meta name="description" content="校验并预览一份新的事件数据">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="gl-doc-page">
+
+<div class="gl-doc">
+
+  <header class="gl-doc-head">
+    <a class="gl-back" href="index.html">← 返回地图</a>
+    <h1>导入数据</h1>
+    <p class="gl-doc-lede">
+      拖一个 <code>records.json</code> 进来，先校验、再预览。
+      <b>文件不会上传到任何服务器</b> —— 解析和预览都在你的浏览器里完成。
+    </p>
+  </header>
+
+  <label class="gl-drop" id="drop">
+    <input type="file" id="file" accept=".json,application/json" hidden>
+    <span class="gl-drop-title">把 JSON 拖到这里，或点击选择文件</span>
+    <span class="gl-drop-sub" id="fileName">顶层必须是数组；字段定义见 README</span>
+  </label>
+
+  <label class="gl-check">
+    <input type="checkbox" id="merge" checked>
+    <span>与现有 <b id="currentInfo">—</b> 合并（同地市 / 同年 / 同势力以新文件为准）</span>
+  </label>
+
+  <details class="gl-paste">
+    <summary>或者：直接粘贴 JSON</summary>
+    <textarea id="pasteArea" rows="6" placeholder="把对方发来的 JSON 整段粘在这里"></textarea>
+    <button type="button" class="gl-btn" id="pasteUse" disabled>用这段 JSON</button>
+  </details>
+
+  <section class="gl-report" id="report" hidden>
+    <div class="gl-report-head" id="reportHead"></div>
+    <ul class="gl-report-list" id="reportErrors"></ul>
+    <ul class="gl-report-list gl-report-list--warn" id="reportWarnings"></ul>
+  </section>
+
+  <div class="gl-actions">
+    <button type="button" class="gl-btn" id="preview" disabled>在地图上预览</button>
+    <button type="button" class="gl-btn gl-btn--ghost" id="download" disabled>下载 JSON</button>
+  </div>
+
+  <section class="gl-gh">
+    <h2>提交到 GitHub</h2>
+    <p class="gl-gh-lede">
+      填入一个对该仓库有写权限的 token，页面会新建分支、提交合并后的数据并发起 PR。
+      Token 只存在本标签页的 <code>sessionStorage</code>，除了 <code>api.github.com</code> 不会发往任何地方。
+    </p>
+    <p class="gl-gh-target" id="ghRepo">—</p>
+
+    <div class="gl-gh-oneclick" id="ghOneClick" hidden>
+      <button type="button" class="gl-btn" id="ghAuth">用 GitHub 授权</button>
+      <span class="gl-device" id="ghDevice" hidden>
+        在 GitHub 输入 <b id="ghUserCode">—</b>
+        <a id="ghVerify" href="https://github.com/login/device" target="_blank" rel="noreferrer">打开 ↗</a>
+        <button type="button" class="gl-btn gl-btn--ghost" id="ghCancel">取消</button>
+      </span>
+    </div>
+    <div class="gl-gh-row">
+      <input id="ghToken" type="password" placeholder="ghp_… 或 github_pat_…" autocomplete="off" spellcheck="false">
+      <button type="button" class="gl-btn" id="ghSubmit" disabled>创建 PR</button>
+    </div>
+    <p class="gl-gh-help">
+      <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">到 GitHub 创建 token ↗</a>
+      · 选 Fine-grained，只授权本仓库，权限勾 <b>Contents: Read and write</b> 与 <b>Pull requests: Read and write</b>
+    </p>
+    <p class="gl-gh-status" id="ghStatus"></p>
+  </section>
+
+  <p class="gl-note">
+    发布：PR 合并后 GitHub Pages 会自动重新部署；
+    手工改数据则替换 <code>data/records.json</code> 后 push，同样不需要构建。
+  </p>
+
+</div>
+
+<script type="module" src="upload.js"></script>
+</body>
+</html>
