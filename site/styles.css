@@ -1287,3 +1287,10 @@ a.gl-btn {
 @media (min-width: 720px) {
   .gl-channels { grid-template-columns: 1fr 1fr; }
 }
+.gl-channel-url {
+  font-family: var(--mono);
+  font-size: 10.5px !important;
+  color: var(--ink-mute);
+  word-break: break-all;
+  opacity: 0.75;
+}
