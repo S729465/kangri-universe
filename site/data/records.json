@@ -651,5 +651,21 @@
       1938,
       1945
     ]
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "国民革命军第87师522团",
+    "characters": [
+      "周卫国"
+    ],
+    "source_drama": "《雪豹》",
+    "event_summary": "南京沦陷 周卫国突围 没守住南京 也没保护好萧雅",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
