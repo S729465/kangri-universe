@@ -1,10 +1,5 @@
 name: Validate data
 
-# Runs the same validation as `node validate.mjs` on every pull request that
-# touches the dataset, comments the result on the PR, and fails the check when
-# the data is invalid — so a bad record cannot be merged even if someone edits
-# records.json by hand instead of using the import page.
-
 on:
   pull_request:
     paths:
@@ -15,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pull-requests: write
 
 jobs:
@@ -73,3 +68,27 @@ jobs:
         run: |
           echo "数据校验未通过，见上方日志。"
           exit 1
+
+      # 校验通过 + 只改了数据文件 → 自动合并
+      - name: Auto-merge when valid and data-only
+        if: github.event_name == 'pull_request' && steps.validate.outputs.status == '0'
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num="${{ github.event.pull_request.number }}"
+          changed=$(gh pr view "$num" --json files --jq '.files[].path')
+          echo "改动的文件："; echo "$changed"
+
+          others=$(printf '%s\n' "$changed" | grep -v '^site/data/records.json$' || true)
+          if [ -n "$others" ]; then
+            echo "::notice::PR 里有非数据文件的改动，跳过自动合并，等待人工审阅"
+            exit 0
+          fi
+
+          if gh pr merge "$num" --squash; then
+            echo "::notice::校验通过，已自动合并"
+          else
+            echo "::warning::自动合并失败，请手动合并"
+          fi
