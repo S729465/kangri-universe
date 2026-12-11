@@ -139,5 +139,165 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "广州警队",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《巾帼枭雄之义海豪情》",
+    "event_summary": "刑侦队长刘醒，广州沦陷后和东泰公司九姑娘互相扶持，救助猪笼里街坊，对抗日军与汉奸，乱世中坚守大义。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1939,
+    "faction": "resistance",
+    "faction_label": "广州警队",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《巾帼枭雄之义海豪情》",
+    "event_summary": "刑侦队长刘醒，广州沦陷后和东泰公司九姑娘互相扶持，救助猪笼里街坊，对抗日军与汉奸，乱世中坚守大义。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "广州警队",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《巾帼枭雄之义海豪情》",
+    "event_summary": "刑侦队长刘醒，广州沦陷后和东泰公司九姑娘互相扶持，救助猪笼里街坊，对抗日军与汉奸，乱世中坚守大义。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "广州警队",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《巾帼枭雄之义海豪情》",
+    "event_summary": "刑侦队长刘醒，广州沦陷后和东泰公司九姑娘互相扶持，救助猪笼里街坊，对抗日军与汉奸，乱世中坚守大义。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "广州警队",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《巾帼枭雄之义海豪情》",
+    "event_summary": "刑侦队长刘醒，广州沦陷后和东泰公司九姑娘互相扶持，救助猪笼里街坊，对抗日军与汉奸，乱世中坚守大义。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "广州警队",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《巾帼枭雄之义海豪情》",
+    "event_summary": "刑侦队长刘醒，广州沦陷后和东泰公司九姑娘互相扶持，救助猪笼里街坊，对抗日军与汉奸，乱世中坚守大义。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "广州警队",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《巾帼枭雄之义海豪情》",
+    "event_summary": "刑侦队长刘醒，广州沦陷后和东泰公司九姑娘互相扶持，救助猪笼里街坊，对抗日军与汉奸，乱世中坚守大义。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "广州警队",
+    "characters": [
+      "刘醒"
+    ],
+    "source_drama": "《巾帼枭雄之义海豪情》",
+    "event_summary": "刑侦队长刘醒，广州沦陷后和东泰公司九姑娘互相扶持，救助猪笼里街坊，对抗日军与汉奸，乱世中坚守大义。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
   }
 ]
