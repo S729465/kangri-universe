@@ -475,5 +475,181 @@
       1938,
       1945
     ]
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "钱家",
+    "characters": [
+      "钱先生"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "上海陷落，南京陷落，钱先生受刑，被在帮的大哥保释。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1945,
+    "faction": "civilian",
+    "faction_label": "小羊圈祁家",
+    "characters": [
+      "小妞子"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "小妞子死了。祁老人抱着妞子去找一号的日本老太婆。日本老太婆告诉大家：日本投降了。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1938,
+    "faction": "civilian",
+    "faction_label": "小羊圈祁家",
+    "characters": [
+      "富善先生",
+      "祁瑞宣"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "七七一周年，祁瑞宣听到委员长的告全国军民的广播。……他知道富善先生也必定听到这广播，可是还故意的告诉给他。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "collaborator",
+    "faction_label": "汪精卫",
+    "characters": [
+      "汪精卫"
+    ],
+    "source_drama": "",
+    "event_summary": "1939年5月6日，汪精卫乘船从越南河内到达上海，与周佛海、丁默邨、李士群等人接洽，推动汪伪政权筹建及特工活动。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "第九战区",
+    "characters": [
+      "阿南惟几",
+      "薛岳",
+      "李玉堂",
+      "李默庵",
+      "夏楚中",
+      "方先觉",
+      "李天霞",
+      "余程万",
+      "廖龄奇"
+    ],
+    "source_drama": "《长沙保卫战》",
+    "event_summary": "1941年9月，第二次长沙会战",
+    "tags": [
+      "正面战场"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "第九战区",
+    "characters": [
+      "薛岳",
+      "阿南惟几",
+      "王耀武",
+      "李玉堂",
+      "欧震",
+      "王陵基",
+      "杨森",
+      "罗卓英"
+    ],
+    "source_drama": "《长沙保卫战》",
+    "event_summary": "第三次长沙会战",
+    "tags": [
+      "正面战场"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1939,
+    "faction": "resistance",
+    "faction_label": "第九战区",
+    "characters": [
+      "岗村宁次",
+      "陈诚",
+      "薛岳"
+    ],
+    "source_drama": "《长沙保卫战》",
+    "event_summary": "1939年8月，第一次长沙会战",
+    "tags": [
+      "正面战场"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1939,
+    "faction": "civilian",
+    "faction_label": "小羊圈祁家",
+    "characters": [
+      "祁瑞宣"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "长沙陷落是切身之痛。而且，日本人一旦打粤汉路，就会直接运兵到南洋去，而中国整个的被困住。……可是，过了两天，彩牌坊被悄悄的拆掉了。……我们打胜了！……瑞宣仿佛忽然由噩梦中醒过来。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "学生",
+    "characters": [
+      "王佳芝",
+      "易先生",
+      "陈璧君"
+    ],
+    "source_drama": "《色，戒》",
+    "event_summary": "1942年秋，王佳芝化名麦太太接近易先生。萧太太在牌桌上提到汪精卫的老婆陈璧君也在上海。\n1942年10月底，动摇后刺杀失败 （片尾执行枪毙报告上有日期，但看不清楚）。",
+    "tags": [
+      "谍战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
