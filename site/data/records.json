@@ -120,5 +120,19 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "420100",
+    "city_name": "武汉市",
+    "year": 1941,
+    "faction": "japanese",
+    "faction_label": "日军第11军",
+    "characters": [],
+    "source_drama": "",
+    "event_summary": "武汉大空战",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
