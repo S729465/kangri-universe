@@ -119,8 +119,21 @@ function indexAll() {
 
   for (const code in YEARS_BY_CITY) YEARS_BY_CITY[code].sort((a, b) => a - b);
 
+  // one entry per fictional place; a place may have records in several years
+  FICTIONAL.length = 0;
+  const places = new Map();
+
   for (const rec of RECORDS) {
-    if (rec.is_fictional && rec.fictional_name) FICTIONAL.push(rec);
+    if (!rec.is_fictional || !rec.fictional_name || !rec.__code) continue;
+
+    const key = rec.__code + '|' + rec.fictional_name;
+    let place = places.get(key);
+    if (!place) {
+      place = { name: rec.fictional_name, code: rec.__code, records: [] };
+      places.set(key, place);
+      FICTIONAL.push(place);
+    }
+    place.records.push(rec);
   }
 }
 
@@ -575,6 +588,8 @@ function renderLegend() {
     '</span>'
   );
 
+  const fictionalThisYear = FICTIONAL.filter((p) => p.records.some((r) => r.year === year)).length;
+
   parts.push('<i class="gl-legend-sep"></i>',
     '<span class="gl-legend-item">' +
       '<i class="gl-swatch" style="background:' + PALETTE.empty + '"></i>' +
@@ -582,7 +597,7 @@ function renderLegend() {
     '<i class="gl-legend-sep"></i>',
     '<span class="gl-legend-item">' +
       '<i class="gl-swatch gl-swatch--fic"></i>' +
-      '<span>虚构地点</span><b class="gl-legend-count">' + FICTIONAL.length + '</b></span>');
+      '<span>虚构地点</span><b class="gl-legend-count">' + fictionalThisYear + '</b></span>');
 
   if (dataIssues.length) {
     parts.push('<i class="gl-legend-sep"></i>',
@@ -662,21 +677,24 @@ function renderOverlays() {
     overlays.push({ el, mx: node.center[0], my: node.center[1] });
   }
 
-  FICTIONAL.forEach((rec, i) => {
-    const node = MAP.byCode[rec.__code];
+  const visiblePlaces = FICTIONAL.filter((p) => p.records.some((r) => r.year === year));
+
+  visiblePlaces.forEach((place, i) => {
+    const node = MAP.byCode[place.code];
     if (!node) return;
 
+    const rec = place.records.find((r) => r.year === year) || place.records[0];
     const angle = i * 137.5 * RAD;
     const mx = node.center[0] + 1.15 * Math.cos(angle);
     const my = node.center[1] + 0.78 * Math.sin(angle) - 0.3;
 
     const el = document.createElement('div');
-    el.className = 'gl-fmark' + (rec.year === year ? '' : ' is-muted');
+    el.className = 'gl-fmark';
     el.setAttribute('role', 'button');
     el.tabIndex = 0;
     el.title = '虚构地点 · 地理原型约在 ' + node.name;
     el.innerHTML = '<span class="gl-fmark-dot"></span><span class="gl-fmark-text">' +
-      rec.fictional_name + '</span>';
+      place.name + '</span>';
     el.addEventListener('mouseenter', () => {
       const r = el.getBoundingClientRect();
       const box = $('mapwrap').getBoundingClientRect();
@@ -685,14 +703,12 @@ function renderOverlays() {
     });
     el.addEventListener('mouseleave', hideTip);
     el.addEventListener('click', () => {
-      setYear(rec.year);
-      selectCity(rec.__code);
+      selectCity(place.code);
     });
     el.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        setYear(rec.year);
-        selectCity(rec.__code);
+        selectCity(place.code);
       }
     });
 
