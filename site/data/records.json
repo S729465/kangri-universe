@@ -915,5 +915,26 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330200",
+    "city_name": "宁波市",
+    "year": 1942,
+    "faction": "civilian",
+    "faction_label": "舟山渔民",
+    "characters": [
+      "阿根和柳香"
+    ],
+    "source_drama": "绘本《鱼王与沉船》",
+    "event_summary": "日军里斯本丸号被美军潜艇击中，日军关闭舱门意图将1700名英军战俘（主要为英国驻港殖民军成员，后随着英国参战成为反法西斯同盟军成员）沉船灭口，舟山渔民在男孩阿根和女孩柳香的带领下奋勇相救，直接或间接拯救了半数战俘。",
+    "tags": [
+      "里斯本丸",
+      "平民",
+      "儿童",
+      "绘本"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
