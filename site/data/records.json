@@ -843,5 +843,21 @@
       1938,
       1945
     ]
+  },
+  {
+    "city_code": "120000",
+    "city_name": "天津市",
+    "year": 1931,
+    "faction": "civilian",
+    "faction_label": "天津安清会",
+    "characters": [
+      "方天翼"
+    ],
+    "source_drama": "黑狐",
+    "event_summary": "方天翼得知“九一八”事变的消息后，砸了一家日本会馆",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
