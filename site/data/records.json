@@ -859,5 +859,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1937,
+    "faction": "clandestine",
+    "faction_label": "方天翼小队",
+    "characters": [
+      "方天翼",
+      "俞梅等"
+    ],
+    "source_drama": "黑狐",
+    "event_summary": "将照相馆老板偷藏的日本人屠城证据的胶卷送出南京",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
