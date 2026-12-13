@@ -2234,5 +2234,21 @@
     "is_fictional": true,
     "fictional_name": "安邱城",
     "anchor_city_code": "130500"
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "日军第十一军",
+    "characters": [
+      "野尻正川"
+    ],
+    "source_drama": "《地下交通站》",
+    "event_summary": "野尻正川被长沙守城部队击伤右腿，之后被调到安邱城任城防兼司令部长官。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
