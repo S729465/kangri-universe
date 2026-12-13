@@ -894,5 +894,19 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "川军20团",
+    "characters": [],
+    "source_drama": "壮士出川",
+    "event_summary": "川军出川赶往淞沪会战战场",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
