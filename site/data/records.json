@@ -1173,5 +1173,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1934,
+    "faction": "clandestine",
+    "faction_label": "中共地下党",
+    "characters": [
+      "王一民",
+      "关静娴"
+    ],
+    "source_drama": "《夜幕下的哈尔滨》",
+    "event_summary": "哈尔滨市第一中学教师、地下党员王一民和省委联络员关静娴寻找特别市委的叛徒，与日寇展开斗争。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
