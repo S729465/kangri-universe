@@ -685,5 +685,27 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "上海地下党组织",
+    "characters": [
+      "肖途"
+    ],
+    "source_drama": "《隐形守护者》",
+    "event_summary": "肖途回到上海，开始潜伏生涯，随后与地下党组织接头，成为“隐形守护者”，代号“胡蜂”。\n肖途以记者身份接近日本在华高层志雄，获得初步信任，借此铲除了出卖恩师方汉州的叛徒。",
+    "tags": [
+      "互动游戏"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1939
+    ]
   }
 ]
