@@ -882,13 +882,16 @@
     "city_name": "上海市",
     "year": 1937,
     "faction": "clandestine",
-    "faction_label": "军统",
+    "faction_label": "中共地下党领导的五号特工组（上海）",
     "characters": [
-      "吴敬中",
-      "余则成"
+      "欧阳剑平",
+      "李智博",
+      "马云飞",
+      "高寒",
+      "何坚"
     ],
-    "source_drama": "《潜伏》",
-    "event_summary": "1937年10月，吴敬中为青浦特训班讲授情报学。余则成当时为学员。",
+    "source_drama": "《五号特工组》",
+    "event_summary": "“七七事变”后，全面抗战开始，欧阳剑平受党组织指示在上海建立一个特别行动小组，代号“五号”",
     "tags": [
       "谍战"
     ],
