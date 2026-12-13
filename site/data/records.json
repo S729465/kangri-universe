@@ -1299,5 +1299,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "370100",
+    "city_name": "济南市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "普通老百姓",
+    "characters": [
+      "陈寿亭"
+    ],
+    "source_drama": "大染坊",
+    "event_summary": "全面抗战爆发，陈寿亭面临为日军染黄布还是为八路军染灰布的抉择。在合伙人卢家驹被袭击后，他坚定选择支持八路军，设计将本应给藤井的黄布染成了“八爷灰”。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
