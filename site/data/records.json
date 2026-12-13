@@ -2202,5 +2202,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1931,
+    "faction": "resistance",
+    "faction_label": "虞师",
+    "characters": [
+      "虞啸卿"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "九月，虞啸卿坐着吃米线，一个路过的学生在他背上贴了条子：国难当头岂能坐视。他深受刺激。\n*原作未提及此事的时间地点。但1）此事发生时间似乎较为久远，跟随他十年的张立宪一开始并不知道。因此此事有可能是十年前，即1934年前发生；2）湖南米粉很有名，结合上下文虞啸卿述自己再也没回过湖南，此事似乎应该发生在湖南；3）根据“国难”“学生”关键词，推测为九一八事变之后的长沙抗日游行，当时虞啸卿23岁。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
