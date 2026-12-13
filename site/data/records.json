@@ -761,5 +761,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1937,
+    "faction": "collaborator",
+    "faction_label": "芦家",
+    "characters": [
+      "芦之苇",
+      "薛小家"
+    ],
+    "source_drama": "《好家伙》",
+    "event_summary": "1937年秋冬，芦之苇安顿好薛小家的母亲，将薛小家接到上海。\n*芦之苇提到刚安顿好小家的母亲就与她失去联系，则薛小家很有可能在南京沦陷之前刚刚离开。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
