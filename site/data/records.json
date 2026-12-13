@@ -933,5 +933,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230500",
+    "city_name": "双鸭山市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "东北抗日建军第六被服厂与伤兵医院人员组成的留守团",
+    "characters": [
+      "李童"
+    ],
+    "source_drama": "《生还》",
+    "event_summary": "1938年冬，日军围袭密营，李童与战友拼死突围，期间李童目睹了战友的惨烈牺牲，如裴大姐被斩首、金道真在雪地产女后死去，最终渡过黑龙江进入苏联境内。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
