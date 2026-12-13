@@ -1315,5 +1315,257 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1943,
+    "faction": "civilian",
+    "faction_label": "国立中央大学",
+    "characters": [
+      "夏小山",
+      "时任道",
+      "卞从周"
+    ],
+    "source_drama": "《蒋公的面子》",
+    "event_summary": "时任中央大学校长邀请中文系三位知名教授（夏小山、时任道、卞从周）吃年夜饭。他们要不要去呢？",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1935,
+    "faction": "civilian",
+    "faction_label": "中央研究院物理所",
+    "characters": [
+      "顾静薇",
+      "瞿健雄"
+    ],
+    "source_drama": "话剧《春逝》",
+    "event_summary": "1935年暮春初夏，中央研究院物理所里，唯一的女研究员顾静薇迎来脾气硬朗的助理瞿健雄。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1935,
+      1936
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1936,
+    "faction": "civilian",
+    "faction_label": "中央研究院物理所",
+    "characters": [
+      "顾静薇",
+      "瞿健雄"
+    ],
+    "source_drama": "话剧《春逝》",
+    "event_summary": "1935年暮春初夏，中央研究院物理所里，唯一的女研究员顾静薇迎来脾气硬朗的助理瞿健雄。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1935,
+      1936
+    ]
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1945,
+    "faction": "civilian",
+    "faction_label": "空军十一大队",
+    "characters": [
+      "朱青",
+      "郭轸",
+      "师娘"
+    ],
+    "source_drama": "《一把青》",
+    "event_summary": "朱青由浙江前往南京。郭轸从四川灌县航校赴美受训归来，去南京大方巷仁爱东村拜访父亲同事兼老师江伟成一家。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "331000",
+    "city_name": "台州市",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "朱家",
+    "characters": [
+      "朱青",
+      "江伟成"
+    ],
+    "source_drama": "《一把青》",
+    "event_summary": "抗战接近尾声，朱青父亲运送民国银行三百万银元至后方，运船在灵江上被江伟成误判为敌船炸沉。朱父无法解释沉船原因，后自尽。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "230300",
+    "city_name": "鸡西市",
+    "year": 1945,
+    "faction": "civilian",
+    "faction_label": "日本开拓团",
+    "characters": [
+      "竹内多鹤"
+    ],
+    "source_drama": "《小姨多鹤》",
+    "event_summary": "竹内多鹤濒死之际被张石匠夫妇救下并带回家中。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "210100",
+    "city_name": "沈阳市",
+    "year": 1931,
+    "faction": "civilian",
+    "faction_label": "白家",
+    "characters": [
+      "杨九红"
+    ],
+    "source_drama": "《大宅门》",
+    "event_summary": "东三省交通己断，十几万银子的药材运不出关，杨九红闯关东运药。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "370100",
+    "city_name": "济南市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "陈家",
+    "characters": [
+      "陈寿亭"
+    ],
+    "source_drama": "《大染坊》",
+    "event_summary": "1937年12月24日前后济南沦陷，宏巨印染厂创办人陈寿亭离世。",
+    "tags": [
+      "民族工业"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1945,
+    "faction": "civilian",
+    "faction_label": "平民",
+    "characters": [
+      "朱四奶奶",
+      "范宝华"
+    ],
+    "source_drama": "《纸醉金迷》",
+    "event_summary": "1945年7月30日，已到期的黄金存款及黄金储备券一律“六折还本”。倒卖黄金储备券的朱四奶奶、范宝华等投机商人全都破了产。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1931,
+    "faction": "civilian",
+    "faction_label": "东北军",
+    "characters": [
+      "陆振华",
+      "王雪琴",
+      "陆依萍",
+      "傅文佩"
+    ],
+    "source_drama": "《情深深雨濛濛》",
+    "event_summary": "“九一八”事变后，陆振华一家迁居上海法租界；王雪琴将文佩、依萍母女及李副官一家赶出陆家。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "810000",
+    "city_name": "香港特别行政区",
+    "year": 1941,
+    "faction": "japanese",
+    "faction_label": "日本陆军第23军第38师团、日本陆军飞行战队",
+    "characters": [
+      "范柳原",
+      "白流苏"
+    ],
+    "source_drama": "《倾城之恋》",
+    "event_summary": "1941年12月8日，日军进攻香港。范柳原无法前往英国，回到香港和白流苏生活并结婚。",
+    "tags": [
+      "正面战场",
+      "平民"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "810000",
+    "city_name": "香港特别行政区",
+    "year": 1941,
+    "faction": "civilian",
+    "faction_label": "日本陆军第23军第38师团、日本陆军飞行战队、英军、加拿大援军",
+    "characters": [
+      "盛九莉"
+    ],
+    "source_drama": "《小团圆》",
+    "event_summary": "盛九莉祈祷不要有期末考试，日军进攻香港，考试取消。资助九莉的老师安竹斯应征入伍，战死。",
+    "tags": [
+      "平民"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "321000",
+    "city_name": "扬州市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "高家",
+    "characters": [
+      "高雪"
+    ],
+    "source_drama": "《徙》",
+    "event_summary": "抗日战争爆发，高雪所向往的大学全部内迁。她想冒险穿过敌占区，去云南、四川，全家人强烈反对。\n*出自汪曾祺小说集《受戒》中《徙》。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "530100",
+    "city_name": "昆明市",
+    "year": 1943,
+    "faction": "civilian",
+    "faction_label": "西南联大",
+    "characters": [
+      "文嫂",
+      "金昌焕"
+    ],
+    "source_drama": "《鸡毛》",
+    "event_summary": "西南联大的文嫂发现丢了三只鸡，女儿又戴了一头重孝：女婿死了。\n文嫂撑着，直到发现被偷的鸡的鸡毛，大哭起来。\n*出自汪曾祺小说集《邂逅》中《鸡毛》。文中未提到具体时间，但是西南联大新校舍于1939年投入使用，偷鸡人金昌焕读完四年大学毕业，则此事发生在1943年及之后。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
