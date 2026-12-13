@@ -966,5 +966,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1931,
+    "faction": "clandestine",
+    "faction_label": "复兴社特务处",
+    "characters": [
+      "吴敬中"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "复兴社特务处成立。吴敬中于1931年力行社（复兴社核心）初创时，吴敬中就是成员之一",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
