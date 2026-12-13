@@ -1567,5 +1567,566 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "国民革命军第七集团军",
+    "characters": [
+      "王英光"
+    ],
+    "source_drama": "《特赦1959》",
+    "event_summary": "燕京大学土木系学生王英光在长城抗战期间（自发）前往南口作战。\n*长城抗战发生在1933年，但剧中提到南口和傅作义命令他们撤退，故推测为发生在1937年7-8月的南口战役。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1935,
+    "faction": "clandestine",
+    "faction_label": "北平学联",
+    "characters": [
+      "赵刚"
+    ],
+    "source_drama": "《亮剑》",
+    "event_summary": "1935-1936年，燕京大学学生赵刚在北平从事学生运动，参与组织1935年12月9日“一二·九”运动。后肄业。\n*赵刚最迟可能于1938年4月（抗大第四期开学）前离开北平。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1935,
+      1936
+    ]
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1936,
+    "faction": "clandestine",
+    "faction_label": "北平学联",
+    "characters": [
+      "赵刚"
+    ],
+    "source_drama": "《亮剑》",
+    "event_summary": "1935-1936年，燕京大学学生赵刚在北平从事学生运动，参与组织1935年12月9日“一二·九”运动。后肄业。\n*赵刚最迟可能于1938年4月（抗大第四期开学）前离开北平。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1935,
+      1936
+    ]
+  },
+  {
+    "city_code": "610600",
+    "city_name": "延安市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "抗大",
+    "characters": [
+      "赵刚"
+    ],
+    "source_drama": "《亮剑》",
+    "event_summary": "1938年12月，赵刚毕业于抗大四期。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "530100",
+    "city_name": "昆明市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "中美空军混合联队",
+    "characters": [
+      "方孟敖"
+    ],
+    "source_drama": "《北平无战事》",
+    "event_summary": "1942年日军切断滇缅公路，中美开辟空中运输通道（“驼峰航线”）。方孟敖多次飞越驼峰航线。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1942,
+      1945
+    ]
+  },
+  {
+    "city_code": "530100",
+    "city_name": "昆明市",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "中美空军混合联队",
+    "characters": [
+      "方孟敖"
+    ],
+    "source_drama": "《北平无战事》",
+    "event_summary": "1942年日军切断滇缅公路，中美开辟空中运输通道（“驼峰航线”）。方孟敖多次飞越驼峰航线。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1942,
+      1945
+    ]
+  },
+  {
+    "city_code": "530100",
+    "city_name": "昆明市",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "中美空军混合联队",
+    "characters": [
+      "方孟敖"
+    ],
+    "source_drama": "《北平无战事》",
+    "event_summary": "1942年日军切断滇缅公路，中美开辟空中运输通道（“驼峰航线”）。方孟敖多次飞越驼峰航线。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1942,
+      1945
+    ]
+  },
+  {
+    "city_code": "530100",
+    "city_name": "昆明市",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "中美空军混合联队",
+    "characters": [
+      "方孟敖"
+    ],
+    "source_drama": "《北平无战事》",
+    "event_summary": "1942年日军切断滇缅公路，中美开辟空中运输通道（“驼峰航线”）。方孟敖多次飞越驼峰航线。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1942,
+      1945
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "方家",
+    "characters": [
+      "方步亭"
+    ],
+    "source_drama": "《北平无战事》",
+    "event_summary": "“八一三”上海沦陷前，方步亭受命将中央银行金库运往后方，妻子女儿留在上海，被日军炸死。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "320300",
+    "city_name": "徐州市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "粤军",
+    "characters": [
+      "蛇屁股"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "1938年1-5月，蛇屁股（原名马大志）随粤军步兵三十五师参加徐州会战。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "210100",
+    "city_name": "沈阳市",
+    "year": 1940,
+    "faction": "civilian",
+    "faction_label": "宫家",
+    "characters": [
+      "宫二",
+      "马三"
+    ],
+    "source_drama": "《一代宗师》",
+    "event_summary": "1940年大年夜，宫二与投靠日本人的马三在火车站月台展开生死对决、收回宫家六十四手。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "白家",
+    "characters": [
+      "白颖宇",
+      "白景琦"
+    ],
+    "source_drama": "《大宅门》",
+    "event_summary": "三爷白颖宇在日伪医药协会就职典礼上痛斥日寇与汉奸，吞烟膏自尽。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "320500",
+    "city_name": "苏州市",
+    "year": 1939,
+    "faction": "resistance",
+    "faction_label": "新四军六团",
+    "characters": [
+      "阿庆嫂"
+    ],
+    "source_drama": "《沙家浜》",
+    "event_summary": "1939年秋（剧中未点明时间），阿庆嫂和群众掩护新四军伤病员，和投靠日本人的胡传魁、刁德一斗智斗勇。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "平民",
+    "characters": [
+      "玉墨",
+      "书娟"
+    ],
+    "source_drama": "《金陵十三钗》",
+    "event_summary": "1937年12月，南京沦陷。以书娟为首的教会女生、以玉墨为首的歌女、乔治、美国人约翰米勒、教导总队的李教官和浦生进入教堂躲避日军。日军强征女生去庆功会，仅约翰和教会女生逃脱。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1942,
+    "faction": "collaborator",
+    "faction_label": "伪军剿匪司令部",
+    "characters": [
+      "顾晓梦",
+      "李宁玉",
+      "吴志国",
+      "金生火",
+      "白小年"
+    ],
+    "source_drama": "《风声》",
+    "event_summary": "1942年10月10日，汪伪要员叶剑波被杀。日军特务机关试图找出“剿匪司令部”的地下工作者“老鬼”，把嫌疑人集中到杭州裘庄。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1944,
+    "faction": "clandestine",
+    "faction_label": "新四军",
+    "characters": [
+      "梁宏"
+    ],
+    "source_drama": "《51号兵站》",
+    "event_summary": "新四军作战科长梁宏以青帮“小老大”身份重建被破坏的上海51号地下兵站，恢复苏中新四军后勤供给（盘尼西林、无缝钢管、机枪和子弹）",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "新四军",
+    "characters": [
+      "芦焱",
+      "门闩",
+      "岳胜",
+      "芦之苇"
+    ],
+    "source_drama": "《好家伙》",
+    "event_summary": "芦焱、门闩、岳胜想办法从叶尔孤白手中拿到了芦淼经营所得的五十万银元，换成五千人份的武器送到前线（门闩似乎留下了一支步枪）。芦之苇帮助威胁叶尔孤白交钱。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "新四军",
+    "characters": [
+      "岳胜",
+      "芦淼"
+    ],
+    "source_drama": "《好家伙》",
+    "event_summary": "1941年1月，岳胜因在上海执行任务成为仅存的幸存者。",
+    "tags": [
+      "国共摩擦"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1943,
+    "faction": "civilian",
+    "faction_label": "英国领事馆",
+    "characters": [
+      "富善先生"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "富善先生被日本人抓了，祁瑞宣失业。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1939,
+    "faction": "collaborator",
+    "faction_label": "冠家",
+    "characters": [
+      "大赤包",
+      "冠招弟"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "大赤包入狱，发疯病死。冠家被抄了家。冠招弟当了日本特务。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "钱家",
+    "characters": [
+      "钱先生",
+      "冠高第"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "冠高第和钱先生一起，对抗日本特务机关。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "330200",
+    "city_name": "宁波市",
+    "year": 1936,
+    "faction": "civilian",
+    "faction_label": "时家",
+    "characters": [
+      "克虏伯"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "克虏伯（真名时小毛）父亲想送克虏伯去德国留学，学机械。*局中未提及时间和克虏伯籍贯，但推测为全面抗战爆发前。克虏伯口音似接近宁波话。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "国民革命军",
+    "characters": [
+      "李涯",
+      "余乐醒"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "1937年11月5至10日，日军第10军于5日在金山卫登陆突袭，国民革命军援军第67军及第11预备师迎敌。李涯作为军统青浦特训班行动班学员随班主任余乐醒上战场。",
+    "tags": [
+      "正面战场"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "360100",
+    "city_name": "南昌市",
+    "year": 1933,
+    "faction": "clandestine",
+    "faction_label": "国民政府军事委员会南昌行营调查科",
+    "characters": [
+      "陆桥山",
+      "郑介民"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "南昌调查科成立，戴笠（郑介民）任处长（副处长），陆桥山应在此时加入特务组织。",
+    "tags": [
+      "谍战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "820000",
+    "city_name": "澳门特别行政区",
+    "year": 1941,
+    "faction": "civilian",
+    "faction_label": "日本陆军驻澳门特务机关",
+    "characters": [
+      "何贤"
+    ],
+    "source_drama": "《风与潮》",
+    "event_summary": "1941年12月，香港沦陷，汇隆银号经理何贤迁往澳门并办理金融相关事务。",
+    "tags": [
+      "平民"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "120000",
+    "city_name": "天津市",
+    "year": 1936,
+    "faction": "clandestine",
+    "faction_label": "伪满洲国",
+    "characters": [
+      "川岛芳子"
+    ],
+    "source_drama": "",
+    "event_summary": "1936年，川岛芳子回到天津，并在1937年经营“东兴楼饭庄”进行情报工作。",
+    "tags": [
+      "谍战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1936,
+      1937
+    ]
+  },
+  {
+    "city_code": "120000",
+    "city_name": "天津市",
+    "year": 1937,
+    "faction": "clandestine",
+    "faction_label": "伪满洲国",
+    "characters": [
+      "川岛芳子"
+    ],
+    "source_drama": "",
+    "event_summary": "1936年，川岛芳子回到天津，并在1937年经营“东兴楼饭庄”进行情报工作。",
+    "tags": [
+      "谍战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1936,
+      1937
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1932,
+    "faction": "clandestine",
+    "faction_label": "日本关东军",
+    "characters": [
+      "川岛芳子"
+    ],
+    "source_drama": "《满洲国妖艳：川岛芳子》",
+    "event_summary": "约1930至1931年间，川岛芳子来到上海.\n1932年1月18日，日本关东军高级参谋板垣征四郎授意川岛芳子收买流氓混充为三友实业社工人攻击日僧，以便日军有理由在上海采取军事行动。",
+    "tags": [
+      "谍战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "日本中国驻屯军",
+    "characters": [
+      "段小楼",
+      "程蝶衣",
+      "菊仙",
+      "袁四爷"
+    ],
+    "source_drama": "《霸王别姬》",
+    "event_summary": "1937年8月4日，段小楼与菊仙拜堂，程蝶衣从袁四爷处取回鲨鱼皮鞘宝剑相赠，当夜日军进城。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1945,
+    "faction": "civilian",
+    "faction_label": "国民革命军",
+    "characters": [
+      "段小楼",
+      "程蝶衣"
+    ],
+    "source_drama": "《霸王别姬》",
+    "event_summary": "段小楼和程蝶衣多年以来首次合作《樊江关》，两人饰薛丁山与樊梨花，这时传来消息：日本投降了！",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "810000",
+    "city_name": "香港特别行政区",
+    "year": 1938,
+    "faction": "civilian",
+    "faction_label": "日军",
+    "characters": [
+      "王佳芝"
+    ],
+    "source_drama": "《色，戒》",
+    "event_summary": "1938年10月21日-22日，广州沦陷。岭南大学王佳芝随学校迁至香港，开始接近易默成寻找刺杀机会。王父只带她弟弟前往英国。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
