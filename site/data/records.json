@@ -2185,5 +2185,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "clandestine",
+    "faction_label": "军统上海站",
+    "characters": [
+      "蓝胭脂",
+      "冯曼娜"
+    ],
+    "source_drama": "",
+    "event_summary": "淞沪会战即将爆发，上海女孩蓝胭脂和好友冯曼娜出游时意外卷入情报斗争，胭脂意外拿到藏情报的胭脂盒，正式被拖入谍战线",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
