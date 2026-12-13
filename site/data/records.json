@@ -1245,5 +1245,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "富商程家",
+    "characters": [
+      "察察儿"
+    ],
+    "source_drama": "《鬓边不是海棠红》",
+    "event_summary": "察察儿怀疑哥哥程凤台与日本人勾结，选择和哥哥断绝兄妹关系，后在曹贵修的帮助下离开北平前往延安进修。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
