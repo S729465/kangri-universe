@@ -96,6 +96,30 @@ async function fetchJson(url) {
   return res.json();
 }
 
+/** GitHub Pages 在部分网络下连不上，失败就换 jsDelivr 镜像再试一次。 */
+const MIRROR_BASE = 'https://cdn.jsdelivr.net/gh/S729465/kangri-universe@main/site/';
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function fetchJsonResilient(path) {
+  const absolute = /^https?:|^\//.test(path);
+  const candidates = absolute ? [path] : [path, MIRROR_BASE + path];
+  let lastError = null;
+
+  for (const url of candidates) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        return await fetchJson(url);
+      } catch (err) {
+        lastError = err;
+        await sleep(350 * (attempt + 1));
+      }
+    }
+  }
+
+  throw lastError || new Error('加载失败');
+}
+
 function indexAll() {
   for (const feature of CITIES.features || []) {
     const p = feature.properties || {};
@@ -876,6 +900,17 @@ function hideTip() {
 
 function fatal(message) {
   $('fatalMsg').textContent = message;
+
+  const box = document.querySelector('.gl-fatal-box');
+  if (box && !box.querySelector('.gl-fatal-retry')) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'gl-btn gl-fatal-retry';
+    btn.textContent = '重试';
+    btn.addEventListener('click', () => location.reload());
+    box.appendChild(btn);
+  }
+
   $('fatal').hidden = false;
   document.querySelector('.gl-app').style.display = 'none';
 }
@@ -889,18 +924,21 @@ async function main() {
     if (params.get('preview')) {
       const raw = sessionStorage.getItem('ku.preview');
       if (!raw) throw new Error('没有待预览的数据，请先到「导入数据」页选择文件');
-      payload = { records: JSON.parse(raw), cities: await fetchJson(GEOJSON_URL) };
+      payload = { records: JSON.parse(raw), cities: await fetchJsonResilient(GEOJSON_URL) };
     } else {
       const [records, cities] = await Promise.all([
-        fetchJson(dataUrl),
-        fetchJson(GEOJSON_URL)
+        fetchJsonResilient(dataUrl),
+        fetchJsonResilient(GEOJSON_URL)
       ]);
       payload = { records, cities };
     }
   } catch (err) {
-    fatal((location.protocol === 'file:'
+    const network = /Failed to fetch|NetworkError|Load failed/i.test(err.message);
+    fatal(location.protocol === 'file:'
       ? '直接双击打开时浏览器禁止读取本地 JSON。'
-      : '') + '（' + err.message + '）');
+      : (network
+        ? '网络没能连上本站和备用 CDN。GitHub Pages 在部分网络下不稳定 —— 换个网络（比如用手机流量）、或稍后点重试。'
+        : '（' + err.message + '）'));
     return;
   }
 

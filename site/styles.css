@@ -1364,3 +1364,7 @@ a.gl-btn {
   word-break: break-all;
   opacity: 0.75;
 }
+.gl-fatal-retry {
+  margin-top: 18px;
+  padding: 8px 22px;
+}

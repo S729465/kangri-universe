@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mapRow, COLUMNS, cellText, loadCities } from './sync-feishu.mjs';
-import { validateRecords, mergeRecords } from '../validate-core.js';
+import { validateRecords, mergeRecords, recordKey, recordBaseKey } from '../validate-core.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.resolve(HERE, '..');
@@ -22,7 +22,20 @@ const FALSE_WORDS = new Set(['', '否', 'false', '0', 'no', 'n', '未勾选', '�
 const TEXT_FIELDS = ['faction_label', 'source_drama', 'event_summary'];
 const LIST_FIELDS = ['characters', 'tags'];
 
-const keyOf = (r) => `${r.city_code || r.anchor_city_code}|${r.year}|${r.faction}`;
+/**
+ * Which stored record this submission is updating, if any.
+ *
+ * 内容完全一致 → 就是它；否则如果"同城同年同势力"只有一条，也认定是它
+ * （这样你改了措辞再通过，是在改原来那条，而不是留下两份）。
+ */
+function findExisting(record, current) {
+  const exact = current.find((r) => recordKey(r) === recordKey(record));
+  if (exact) return exact;
+
+  const base = recordBaseKey(record);
+  const same = current.filter((r) => recordBaseKey(r) === base);
+  return same.length === 1 ? same[0] : null;
+}
 
 /**
  * A blank cell in the Bitable must not wipe data that is already in the repo:
@@ -90,10 +103,17 @@ export function applyPayload(payload, { dryRun = false } = {}) {
 
   const current = JSON.parse(fs.readFileSync(RECORDS_FILE, 'utf8'));
 
-  const existing = current.find((r) => keyOf(r) === keyOf(record));
+  const existing = findExisting(record, current);
   const kept = existing ? keepFilled(record, existing) : [];
 
-  const merged = mergeRecords(current, [record]);
+  // 命中旧记录时按它的键替换，避免"同城同年同势力只有一条"的兜底规则
+  // 反而把措辞改过的记录插成第二条
+  const merged = mergeRecords(
+    existing && recordKey(existing) !== recordKey(record)
+      ? current.filter((r) => r !== existing)
+      : current,
+    [record]
+  );
   const check = validateRecords(merged, index);
 
   if (check.errors.length) {

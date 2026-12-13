@@ -67,16 +67,33 @@ export function expandYears(records) {
 }
 
 /**
- * Merge an uploaded set into the current one. The incoming record wins when the
- * place / year / faction key collides, so re-uploading a corrected entry fixes it
- * instead of duplicating it. Both sides are expanded first, so a submitted range
- * overwrites the same place+year+faction it covers.
+ * Identity of a record for merging.
+ *
+ * 同一座城市、同一年、同一势力下可以有多条不同的记录（比如抗联在同一年的
+ * 三次战斗），所以键里带上事件文字：内容相同的重投会覆盖，内容不同就并存。
+ *
+ * 如果一条记录带了 `origin_id`（投稿来源那边的行 ID），就直接用它作键 ——
+ * 这样"改了措辞再审核"仍然会更新原来那一条，而不是新增。
+ */
+const baseKeyOf = (r) => `${r.city_code || r.anchor_city_code}|${r.year}|${r.faction}`;
+
+export function recordKey(r) {
+  if (r && r.origin_id) return 'id:' + r.origin_id;
+  return baseKeyOf(r) + '|' + String(r.event_summary || '').trim();
+}
+
+export const recordBaseKey = baseKeyOf;
+
+/**
+ * Merge an uploaded set into the current one.
+ *
+ * 同一条记录（键相同）以新数据为准 → 重投修正会覆盖而不是重复。
+ * 键不同就并存 —— 一座城市同一年同一势力下可以有多条记录。
  */
 export function mergeRecords(current, incoming) {
-  const keyOf = (r) => `${r.city_code || r.anchor_city_code}|${r.year}|${r.faction}`;
   const map = new Map();
-  for (const r of expandYears(Array.isArray(current) ? current : [])) map.set(keyOf(r), r);
-  for (const r of expandYears(Array.isArray(incoming) ? incoming : [])) map.set(keyOf(r), r);
+  for (const r of expandYears(Array.isArray(current) ? current : [])) map.set(recordKey(r), r);
+  for (const r of expandYears(Array.isArray(incoming) ? incoming : [])) map.set(recordKey(r), r);
   return [...map.values()];
 }
 
