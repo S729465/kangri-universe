@@ -739,5 +739,27 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1938,
+    "faction": "clandestine",
+    "faction_label": "中共地下党领导的五号特工组",
+    "characters": [
+      "欧阳剑平",
+      "李智博",
+      "马云飞",
+      "高寒",
+      "何坚"
+    ],
+    "source_drama": "《五号特工组》",
+    "event_summary": "日本间谍潜伏南京，黄浚父子通敌窃密、谋刺蒋介石，五号特工组识破并逮捕竹内云子。",
+    "tags": [
+      "谍战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
