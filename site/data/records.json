@@ -36,26 +36,6 @@
     "anchor_city_code": null
   },
   {
-    "city_code": "310000",
-    "city_name": "上海市",
-    "year": 1937,
-    "faction": "resistance",
-    "faction_label": "国民革命军第88师524团",
-    "tags": [
-      "正面战场",
-      "电影"
-    ],
-    "characters": [
-      "谢晋元",
-      "杨惠敏"
-    ],
-    "source_drama": "《八佰》",
-    "event_summary": "淞沪会战尾声，四行仓库孤军死守，苏州河对岸租界的霓虹整夜没熄。",
-    "is_fictional": false,
-    "fictional_name": null,
-    "anchor_city_code": null
-  },
-  {
     "city_code": "110000",
     "city_name": "北京市",
     "year": 1938,
@@ -665,6 +645,26 @@
     "source_drama": "打狗棍",
     "event_summary": "1933 年热河沦陷前后，戴天理组织抗日义勇军，经历热河抗战、长城会战；后期到 1940 年代，茅山抗日游击队等情节",
     "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "川军20团",
+    "characters": [
+      "谢晋元",
+      "杨惠敏"
+    ],
+    "source_drama": "壮士出川",
+    "event_summary": "川军出川赶往淞沪会战战场",
+    "tags": [
+      "正面战场",
+      "电影"
+    ],
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
