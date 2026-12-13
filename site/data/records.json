@@ -684,5 +684,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "130800",
+    "city_name": "承德市",
+    "year": 1933,
+    "faction": "resistance",
+    "faction_label": "抗日义勇军，茅山抗日游击队",
+    "characters": [
+      "戴天理",
+      "马九斤"
+    ],
+    "source_drama": "打狗棍",
+    "event_summary": "1933 年热河沦陷前后，戴天理组织抗日义勇军，经历热河抗战、长城会战；后期到 1940 年代，茅山抗日游击队等情节",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
