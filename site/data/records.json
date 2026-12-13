@@ -1211,5 +1211,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "clandestine",
+    "faction_label": "军统",
+    "characters": [
+      "吴敬中",
+      "余则成"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "1937年10月，吴敬中为青浦特训班讲授情报学。余则成当时为学员",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
