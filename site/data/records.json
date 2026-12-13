@@ -667,5 +667,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "130600",
+    "city_name": "保定市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "八路军太行山抗日纵队",
+    "characters": [
+      "孟云霄",
+      "火凤凰"
+    ],
+    "source_drama": "独立纵队",
+    "event_summary": "留洋军官落难凤凰山，把女土匪带成一支抗日独立纵队，最终投奔八路军。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
