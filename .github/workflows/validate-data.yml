@@ -12,6 +12,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  pages: write
+  id-token: write
 
 jobs:
   validate:
@@ -71,6 +73,7 @@ jobs:
 
       # 校验通过 + 只改了数据文件 → 自动合并
       - name: Auto-merge when valid and data-only
+        id: automate
         if: github.event_name == 'pull_request' && steps.validate.outputs.status == '0'
         continue-on-error: true
         shell: bash
@@ -88,7 +91,31 @@ jobs:
           fi
 
           if gh pr merge "$num" --squash; then
+            echo "merged=true" >> "$GITHUB_OUTPUT"
             echo "::notice::校验通过，已自动合并"
           else
             echo "::warning::自动合并失败，请手动合并"
+            exit 0
           fi
+
+      # 让合并后的数据立刻上线。bot 的合并提交不会触发 deploy-pages.yml
+      # （GitHub 的防递归规则），所以必须在这里自己部署一次。
+      - name: Deploy the merged data
+        if: steps.automate.outputs.merged == 'true'
+        shell: bash
+        run: |
+          git fetch origin main
+          git checkout main
+          git pull --ff-only
+
+      - uses: actions/configure-pages@v5
+        if: steps.automate.outputs.merged == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.automate.outputs.merged == 'true'
+        with:
+          path: site
+
+      - id: deployment
+        if: steps.automate.outputs.merged == 'true'
+        uses: actions/deploy-pages@v4
