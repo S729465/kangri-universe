@@ -2128,5 +2128,24 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "国民政府（作品非常隐晦没有指明，历史上是由蒋介石下令、长沙警备第二兵团负责主要执行）",
+    "characters": [
+      "小女孩“我”"
+    ],
+    "source_drama": "绘本《火城——1938》",
+    "event_summary": "1938年11月13日凌晨，国民政府以\"焦土抗战\"为名制定了焚城计划。因误传日军已逼近长沙，守军在深夜仓促放火，大火失控蔓延，持续数日，导致长沙90%以上的房屋被焚毁、数万人丧生，千年古城几乎付之一炬，史称\"文夕大火\"，是抗战时期与花园口决堤、重庆防空洞惨案并称的三大惨案之一。“我”在眼见热闹美好的长沙城中出现越来越多的难民与轰炸机后，又和家人在逃难前夕亲身经历了那场家乡于一夕之间付之焦土、万人丧生的悲剧。",
+    "tags": [
+      "儿童视角",
+      "焦土抗战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
