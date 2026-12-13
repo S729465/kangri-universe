@@ -2218,5 +2218,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "安邱城",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "新四军",
+    "characters": [
+      "蔡水根"
+    ],
+    "source_drama": "《地下交通站》",
+    "event_summary": "1942年春，蔡水根（真名赵华）由苏北抗日根据地前往冀中敌占区安邱城，在日军司令部旁边的鼎香楼建立地下交通站。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "安邱城",
+    "anchor_city_code": "130500"
   }
 ]
