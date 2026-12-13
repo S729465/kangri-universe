@@ -2169,5 +2169,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "国民党军统局",
+    "characters": [
+      "蓝胭脂"
+    ],
+    "source_drama": "《胭脂》",
+    "event_summary": "淞沪会战前夕，蓝胭脂发现好友冯曼娜的父亲是日军汉奸并告发，这是她后来加入军统成为特工的关键契机",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
