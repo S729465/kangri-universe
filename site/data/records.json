@@ -993,5 +993,125 @@
     "is_fictional": true,
     "fictional_name": "新阳",
     "anchor_city_code": "220200"
+  },
+  {
+    "city_code": null,
+    "city_name": "关东山",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "散人",
+    "characters": [
+      "燕双鹰"
+    ],
+    "source_drama": "英雄",
+    "event_summary": "作为抗联战士的父亲燕彪为掩护大侠步鹰，全家死于土匪之手，唯独幼子燕双鹰被步鹰救下抚养，但步鹰实为投机商，周旋于地下党、土匪、日军等倒卖军火。步鹰为私利牺牲燕双鹰，害死其意中人理惠。‌燕双鹰悲痛之下除掉步鹰这个败类‌‌‌，于‌‌是五年磨砺‌。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "关东山",
+    "anchor_city_code": "220500",
+    "span": [
+      1940,
+      1945
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "关东山",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "散人",
+    "characters": [
+      "燕双鹰"
+    ],
+    "source_drama": "英雄",
+    "event_summary": "作为抗联战士的父亲燕彪为掩护大侠步鹰，全家死于土匪之手，唯独幼子燕双鹰被步鹰救下抚养，但步鹰实为投机商，周旋于地下党、土匪、日军等倒卖军火。步鹰为私利牺牲燕双鹰，害死其意中人理惠。‌燕双鹰悲痛之下除掉步鹰这个败类‌‌‌，于‌‌是五年磨砺‌。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "关东山",
+    "anchor_city_code": "220500",
+    "span": [
+      1940,
+      1945
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "关东山",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "散人",
+    "characters": [
+      "燕双鹰"
+    ],
+    "source_drama": "英雄",
+    "event_summary": "作为抗联战士的父亲燕彪为掩护大侠步鹰，全家死于土匪之手，唯独幼子燕双鹰被步鹰救下抚养，但步鹰实为投机商，周旋于地下党、土匪、日军等倒卖军火。步鹰为私利牺牲燕双鹰，害死其意中人理惠。‌燕双鹰悲痛之下除掉步鹰这个败类‌‌‌，于‌‌是五年磨砺‌。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "关东山",
+    "anchor_city_code": "220500",
+    "span": [
+      1940,
+      1945
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "关东山",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "散人",
+    "characters": [
+      "燕双鹰"
+    ],
+    "source_drama": "英雄",
+    "event_summary": "作为抗联战士的父亲燕彪为掩护大侠步鹰，全家死于土匪之手，唯独幼子燕双鹰被步鹰救下抚养，但步鹰实为投机商，周旋于地下党、土匪、日军等倒卖军火。步鹰为私利牺牲燕双鹰，害死其意中人理惠。‌燕双鹰悲痛之下除掉步鹰这个败类‌‌‌，于‌‌是五年磨砺‌。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "关东山",
+    "anchor_city_code": "220500",
+    "span": [
+      1940,
+      1945
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "关东山",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "散人",
+    "characters": [
+      "燕双鹰"
+    ],
+    "source_drama": "英雄",
+    "event_summary": "作为抗联战士的父亲燕彪为掩护大侠步鹰，全家死于土匪之手，唯独幼子燕双鹰被步鹰救下抚养，但步鹰实为投机商，周旋于地下党、土匪、日军等倒卖军火。步鹰为私利牺牲燕双鹰，害死其意中人理惠。‌燕双鹰悲痛之下除掉步鹰这个败类‌‌‌，于‌‌是五年磨砺‌。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "关东山",
+    "anchor_city_code": "220500",
+    "span": [
+      1940,
+      1945
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "关东山",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "散人",
+    "characters": [
+      "燕双鹰"
+    ],
+    "source_drama": "英雄",
+    "event_summary": "作为抗联战士的父亲燕彪为掩护大侠步鹰，全家死于土匪之手，唯独幼子燕双鹰被步鹰救下抚养，但步鹰实为投机商，周旋于地下党、土匪、日军等倒卖军火。步鹰为私利牺牲燕双鹰，害死其意中人理惠。‌燕双鹰悲痛之下除掉步鹰这个败类‌‌‌，于‌‌是五年磨砺‌。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "关东山",
+    "anchor_city_code": "220500",
+    "span": [
+      1940,
+      1945
+    ]
   }
 ]
