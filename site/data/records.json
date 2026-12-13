@@ -976,5 +976,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "新阳",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "新四军皖南支队",
+    "characters": [
+      "方天翼",
+      "王文渊"
+    ],
+    "source_drama": "黑狐",
+    "event_summary": "方天翼带领成员加入新四军，成立新四军皖南支队",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "新阳",
+    "anchor_city_code": "220200"
   }
 ]
