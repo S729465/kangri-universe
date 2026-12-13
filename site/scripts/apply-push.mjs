@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mapRow, COLUMNS, cellText, loadCities } from './sync-feishu.mjs';
-import { validateRecords, mergeRecords, recordKey, recordBaseKey } from '../validate-core.js';
+import { validateRecords, mergeRecords, recordKey } from '../validate-core.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.resolve(HERE, '..');
@@ -23,18 +23,14 @@ const TEXT_FIELDS = ['faction_label', 'source_drama', 'event_summary'];
 const LIST_FIELDS = ['characters', 'tags'];
 
 /**
- * Which stored record this submission is updating, if any.
+ * 哪一条已有记录会被这次投稿更新。
  *
- * 内容完全一致 → 就是它；否则如果"同城同年同势力"只有一条，也认定是它
- * （这样你改了措辞再通过，是在改原来那条，而不是留下两份）。
+ * 只有内容完全相同才算同一条（城市 + 年份 + 势力 + 事件文字）。
+ * 不做"同城同年同势力只有一条就当它是"的推测 —— 那会把不同势力全称、
+ * 不同事件的独立记录顶掉。
  */
 function findExisting(record, current) {
-  const exact = current.find((r) => recordKey(r) === recordKey(record));
-  if (exact) return exact;
-
-  const base = recordBaseKey(record);
-  const same = current.filter((r) => recordBaseKey(r) === base);
-  return same.length === 1 ? same[0] : null;
+  return current.find((r) => recordKey(r) === recordKey(record)) || null;
 }
 
 /**
@@ -106,14 +102,7 @@ export function applyPayload(payload, { dryRun = false } = {}) {
   const existing = findExisting(record, current);
   const kept = existing ? keepFilled(record, existing) : [];
 
-  // 命中旧记录时按它的键替换，避免"同城同年同势力只有一条"的兜底规则
-  // 反而把措辞改过的记录插成第二条
-  const merged = mergeRecords(
-    existing && recordKey(existing) !== recordKey(record)
-      ? current.filter((r) => r !== existing)
-      : current,
-    [record]
-  );
+  const merged = mergeRecords(current, [record]);
   const check = validateRecords(merged, index);
 
   if (check.errors.length) {
