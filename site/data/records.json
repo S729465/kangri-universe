@@ -891,5 +891,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1932,
+    "faction": "resistance",
+    "faction_label": "复兴社",
+    "characters": [
+      "方天翼",
+      "顾婷"
+    ],
+    "source_drama": "黑狐",
+    "event_summary": "抓捕叛变的上海区情报站站长丁千木",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
