@@ -2330,5 +2330,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "130600",
+    "city_name": "保定市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "国民革命军",
+    "characters": [
+      "谷小麦"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "十四岁的谷小麦开始当兵。在1941年秋，他自述为新编51师辎重营上等兵。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
