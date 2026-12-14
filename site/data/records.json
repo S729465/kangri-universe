@@ -2468,5 +2468,28 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "320800",
+    "city_name": "淮安市",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "新四军江北第六军分区",
+    "characters": [
+      "陈大雷",
+      "陈二雷（顺溜)"
+    ],
+    "source_drama": "我的兄弟叫顺溜",
+    "event_summary": "抗战后期，猎户出身的狙击天才顺溜因误打司令陈大雷，以此为契机被看中，在翰林与三营长的教育下成长为战斗英雄；但姐姐被日军坂田凌辱自杀，他因任务强忍仇恨，日本投降后，坂田将被遣返，顺溜私逃离队复仇，在码击碎日军骨灰盒而非杀坂田，被国军发现，倒在血泊中......",
+    "tags": [
+      "正面抵抗"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1943,
+      1943
+    ]
   }
 ]
