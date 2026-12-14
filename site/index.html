@@ -84,6 +84,8 @@
 
 <script src="app.js" type="module"></script>
 
+<noscript><style>.gl-cover { display: none !important; }</style></noscript>
+
 <div class="gl-cover" id="cover" role="dialog" aria-label="封面">
   <div class="gl-cover-inner">
     <div class="gl-cover-frame">
@@ -95,26 +97,37 @@
 </div>
 
 <script>
-  /* 封面只弹一次；带参数（?year= / ?city= / ?tags= 等）的链接直接进地图 */
+  /* 封面只弹一次；带参数（?year= / ?city= / ?tags= 等）的链接直接进地图。
+     整块封面都可以点，不依赖按钮精准命中；任何脚本异常都不会把人困住。 */
   (function () {
     var cover = document.getElementById('cover');
     if (!cover) return;
 
-    var params = new URLSearchParams(location.search);
-    var deep = ['year', 'city', 'tags', 'faction', 'data', 'preview']
-      .some(function (k) { return params.has(k); });
-
-    var seen = false;
-    try { seen = localStorage.getItem('ku.cover') === '1'; } catch (e) {}
-
-    if (seen || deep) { cover.remove(); return; }
-
     function enter() {
       try { localStorage.setItem('ku.cover', '1'); } catch (e) {}
-      cover.remove();
+      if (cover.parentNode) cover.parentNode.removeChild(cover);
     }
 
-    document.getElementById('coverEnter').addEventListener('click', enter);
+    try {
+      var params = new URLSearchParams(location.search);
+      var deep = ['year', 'city', 'tags', 'faction', 'data', 'preview']
+        .some(function (k) { return params.has(k); });
+
+      var seen = false;
+      try { seen = localStorage.getItem('ku.cover') === '1'; } catch (e) {}
+
+      if (seen || deep) {
+        if (cover.parentNode) cover.parentNode.removeChild(cover);
+        return;
+      }
+    } catch (e) {
+      /* 老浏览器跑不动这些 API：直接别显示封面 */
+      if (cover.parentNode) cover.parentNode.removeChild(cover);
+      return;
+    }
+
+    cover.addEventListener('click', enter);
+    cover.addEventListener('touchstart', enter, { passive: true });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' || e.key === 'Enter') enter();
     });

@@ -15,8 +15,8 @@
   /* 边缘渐淡底图：图片只在页面四周出现，越往中间越淡到透明。
      换图只要改下面的文件名（图片放在 site/assets/）。 */
   --bg-image: url('assets/1945-edge.jpg');
-  --bg-image-opacity: 0.34;
-  --bg-image-fade: radial-gradient(ellipse 78% 72% at 50% 50%, transparent 38%, #000 100%);
+  --bg-image-opacity: 0.58;
+  --bg-image-fade: radial-gradient(ellipse 92% 84% at 50% 50%, transparent 24%, #000 100%);
   --bg-image-filter: sepia(0.4) saturate(0.72) contrast(0.95);
   /* 只给地图那块换底纹（可选），同样用 url('assets/xxx.jpg') */
   --map-bg-image: none;
@@ -1453,3 +1453,8 @@ a.gl-btn {
 }
 
 .gl-cover-enter:hover { background: rgba(230, 195, 115, 0.12); }
+
+.gl-cover { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+
+/* 没有 JS 时不能把人锁在封面上 */
+noscript .gl-cover { display: none; }
