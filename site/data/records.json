@@ -2398,5 +2398,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "130800",
+    "city_name": "承德市",
+    "year": 1933,
+    "faction": "clandestine",
+    "faction_label": "中共地下党员",
+    "characters": [
+      "索杰"
+    ],
+    "source_drama": "箭在弦上",
+    "event_summary": "为保护伏击辎重的秘密主动牺牲",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
