@@ -2491,5 +2491,26 @@
       1943,
       1943
     ]
+  },
+  {
+    "city_code": "330800",
+    "city_name": "衢州市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "美国陆军航空军杜立特机队（第17轰炸机大队）",
+    "characters": [
+      "詹姆斯·杜立特（Jimmy Doolittle）",
+      "杜立特机队飞行员"
+    ],
+    "source_drama": "《决战中途岛》",
+    "event_summary": "杜立特航空队在轰炸日本东京后在燃油耗尽、准备弃机跳伞时，杜立特对队员们说的告别语就是：“大家小心些，我们在衢州见……”。1942年4月18日杜立特空袭东京后，美军B-25轰炸机燃油耗尽，飞行员跳伞/迫降于浙江衢州及周边（含江山等地）；中国军民冒死营救64名美军飞行员，随后日军发动浙赣战役进行报复。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1942,
+      1942
+    ]
   }
 ]
