@@ -2346,5 +2346,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "贺岭",
+    "year": 1933,
+    "faction": "civilian",
+    "faction_label": "贺岭徐家军",
+    "characters": [
+      "徐一航",
+      "徐二航"
+    ],
+    "source_drama": "箭在弦上",
+    "event_summary": "日军血洗徐家，徐家姐妹出逃",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "贺岭",
+    "anchor_city_code": "130800"
   }
 ]
