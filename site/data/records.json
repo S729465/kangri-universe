@@ -2292,5 +2292,21 @@
       1939,
       1940
     ]
+  },
+  {
+    "city_code": "440600",
+    "city_name": "佛山市",
+    "year": 1938,
+    "faction": "civilian",
+    "faction_label": "叶家",
+    "characters": [
+      "叶问"
+    ],
+    "source_drama": "《一代宗师》",
+    "event_summary": "1938年10月，佛山沦陷，叶家大宅被日本兵征用。为维持家计，叶问卖掉为去东北置办的貂皮外衣，只留下一粒扣子。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
