@@ -2432,5 +2432,25 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1942,
+    "faction": "civilian",
+    "faction_label": "普通货郎和制图师",
+    "characters": [
+      "佟长富",
+      "陈汝平"
+    ],
+    "source_drama": "《反人类暴行》",
+    "event_summary": "1942年元旦，佟长富在觉醒后试图往日军苹果中投毒反抗，但行动未果，在给水部内被迫喝下毒汤身亡。同期陈汝平最终坚定自己是中国人的身份选择和731遇难的同胞在一起，陈汝平死亡。",
+    "tags": [
+      "佟长富",
+      "陈汝平"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
