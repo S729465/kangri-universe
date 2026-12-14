@@ -2250,5 +2250,47 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "530100",
+    "city_name": "昆明市",
+    "year": 1939,
+    "faction": "civilian",
+    "faction_label": "西南联大",
+    "characters": [
+      "罗同学",
+      "郑同学"
+    ],
+    "source_drama": "《跑警报》",
+    "event_summary": "1939-1940年，昆明三天两头有空袭警报。别人跑警报，罗同学不跑：她洗头。没别人在，热水要多少有多少！另一位广东的郑同学就煮冰糖莲子，警报解除了，他的莲子也煮烂了。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1940
+    ]
+  },
+  {
+    "city_code": "530100",
+    "city_name": "昆明市",
+    "year": 1940,
+    "faction": "civilian",
+    "faction_label": "西南联大",
+    "characters": [
+      "罗同学",
+      "郑同学"
+    ],
+    "source_drama": "《跑警报》",
+    "event_summary": "1939-1940年，昆明三天两头有空袭警报。别人跑警报，罗同学不跑：她洗头。没别人在，热水要多少有多少！另一位广东的郑同学就煮冰糖莲子，警报解除了，他的莲子也煮烂了。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1940
+    ]
   }
 ]
