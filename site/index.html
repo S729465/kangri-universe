@@ -83,5 +83,42 @@
 </div>
 
 <script src="app.js" type="module"></script>
+
+<div class="gl-cover" id="cover" role="dialog" aria-label="封面">
+  <div class="gl-cover-inner">
+    <div class="gl-cover-frame">
+      <h2 class="gl-cover-title">让事情是它本来该有的样子</h2>
+    </div>
+    <p class="gl-cover-sub">1931 – 1945 · 中国地市势力与影像档案</p>
+    <button type="button" class="gl-cover-enter" id="coverEnter">进入地图</button>
+  </div>
+</div>
+
+<script>
+  /* 封面只弹一次；带参数（?year= / ?city= / ?tags= 等）的链接直接进地图 */
+  (function () {
+    var cover = document.getElementById('cover');
+    if (!cover) return;
+
+    var params = new URLSearchParams(location.search);
+    var deep = ['year', 'city', 'tags', 'faction', 'data', 'preview']
+      .some(function (k) { return params.has(k); });
+
+    var seen = false;
+    try { seen = localStorage.getItem('ku.cover') === '1'; } catch (e) {}
+
+    if (seen || deep) { cover.remove(); return; }
+
+    function enter() {
+      try { localStorage.setItem('ku.cover', '1'); } catch (e) {}
+      cover.remove();
+    }
+
+    document.getElementById('coverEnter').addEventListener('click', enter);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' || e.key === 'Enter') enter();
+    });
+  })();
+</script>
 </body>
 </html>

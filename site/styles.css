@@ -12,11 +12,12 @@
   --panel: #f5eedd;
   --map-bg: #e3d8bf;
 
-  /* 背景图：把图片放进 site/assets/，再把下面两行改成
-     --bg-image: url('assets/your-bg.jpg');
-     不需要图片时保持 none。 */
-  --bg-image: none;
-  --bg-image-opacity: 1;
+  /* 边缘渐淡底图：图片只在页面四周出现，越往中间越淡到透明。
+     换图只要改下面的文件名（图片放在 site/assets/）。 */
+  --bg-image: url('assets/1945-edge.jpg');
+  --bg-image-opacity: 0.34;
+  --bg-image-fade: radial-gradient(ellipse 78% 72% at 50% 50%, transparent 38%, #000 100%);
+  --bg-image-filter: sepia(0.4) saturate(0.72) contrast(0.95);
   /* 只给地图那块换底纹（可选），同样用 url('assets/xxx.jpg') */
   --map-bg-image: none;
 
@@ -62,7 +63,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* 自定义背景图（默认 none，不渲染任何东西） */
+/* 自定义背景图（图片 + 边缘渐淡遮罩） */
 body::before {
   content: "";
   position: fixed;
@@ -74,7 +75,16 @@ body::before {
   background-position: center;
   background-repeat: no-repeat;
   opacity: var(--bg-image-opacity);
+  filter: var(--bg-image-filter);
+  -webkit-mask-image: var(--bg-image-fade);
+  mask-image: var(--bg-image-fade);
 }
+
+/* 面板稍微透一点，让底图在边缘透出来 */
+.gl-panel,
+.gl-legend,
+.gl-filters,
+.gl-timeline { background-color: rgba(245, 238, 221, 0.9); }
 
 /* paper stock（叠在背景图之上的纸纹，很淡） */
 body::after {
@@ -1368,3 +1378,78 @@ a.gl-btn {
   margin-top: 18px;
   padding: 8px 22px;
 }
+/* ── 首屏封面 ───────────────────────────────────────────────── */
+
+.gl-cover {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  background: #100c08;
+  overflow: hidden;
+}
+
+.gl-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('assets/1945-cover.jpg') center 44% / cover no-repeat;
+  filter: sepia(0.5) saturate(0.62) brightness(0.6) contrast(1.05);
+  opacity: 0.8;
+}
+
+.gl-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 45%, rgba(14, 10, 7, 0.18), rgba(14, 10, 7, 0.88) 78%);
+}
+
+.gl-cover-inner {
+  position: relative;
+  text-align: center;
+  padding: 0 28px;
+}
+
+.gl-cover-frame {
+  border-top: 3px solid #8f2b1c;
+  border-bottom: 3px solid #8f2b1c;
+  padding: 20px 34px;
+}
+
+.gl-cover-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(17px, 2.3vw, 32px);
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-indent: 0.32em;
+  color: #e6c373;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+  white-space: nowrap;
+}
+
+.gl-cover-sub {
+  margin: 20px 0 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  color: rgba(230, 195, 115, 0.58);
+}
+
+.gl-cover-enter {
+  margin-top: 26px;
+  padding: 9px 30px;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.26em;
+  text-indent: 0.26em;
+  color: #e6c373;
+  background: transparent;
+  border: 1px solid rgba(230, 195, 115, 0.6);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.gl-cover-enter:hover { background: rgba(230, 195, 115, 0.12); }
