@@ -2380,5 +2380,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "130800",
+    "city_name": "承德市",
+    "year": 1933,
+    "faction": "resistance",
+    "faction_label": "义勇军",
+    "characters": [
+      "张贺",
+      "徐一航",
+      "徐二航"
+    ],
+    "source_drama": "箭在弦上",
+    "event_summary": "箭在弦上伏击日军辎重运输队",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
