@@ -2507,10 +2507,6 @@
     "tags": [],
     "is_fictional": false,
     "fictional_name": null,
-    "anchor_city_code": null,
-    "span": [
-      1942,
-      1942
-    ]
+    "anchor_city_code": null
   }
 ]
