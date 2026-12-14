@@ -2414,5 +2414,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1940,
+    "faction": "civilian",
+    "faction_label": "普通货郎",
+    "characters": [
+      "佟长富"
+    ],
+    "source_drama": "《反人类暴行》",
+    "event_summary": "1940年冬，赖以生存的马匹“二条”被日军强行带走用于细菌实验，生活由此崩塌",
+    "tags": [
+      "佟长富"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
