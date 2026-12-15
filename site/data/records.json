@@ -2819,5 +2819,24 @@
       1942,
       1942
     ]
+  },
+  {
+    "city_code": "610600",
+    "city_name": "延安市",
+    "year": 1942,
+    "faction": "civilian",
+    "faction_label": "芦家",
+    "characters": [
+      "芦焱",
+      "芦之苇",
+      "卞融",
+      "时光"
+    ],
+    "source_drama": "《好家伙》",
+    "event_summary": "芦焱和芦之苇离开上海，前往西北。芦之苇死于途中。芦焱到达一棵树，继续做老师。时光也来到此处。卞融寄来了教科书和她自己，决心和芦焱一同把无数的地方变成延安。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
