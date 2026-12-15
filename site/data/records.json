@@ -2567,5 +2567,25 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "530100",
+    "city_name": "昆明市",
+    "year": 1939,
+    "faction": "resistance",
+    "faction_label": "中国空军",
+    "characters": [
+      "沈光耀"
+    ],
+    "source_drama": "《无问西东》",
+    "event_summary": "抗战时期，西南联大在昆明办学，沈光耀目睹战乱苦难，放弃安稳前程投笔从戎，成为空军飞行员，一边执行对日作战任务，一边冒险空投物资救助战乱中的孤儿，最终在战斗中壮烈殉国。",
+    "tags": [
+      "抗战空军",
+      "青年报国",
+      "西南联大"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
