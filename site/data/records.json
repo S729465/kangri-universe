@@ -2838,5 +2838,29 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "130800",
+    "city_name": "承德市",
+    "year": 1933,
+    "faction": "resistance",
+    "faction_label": "热河抗日义勇军",
+    "characters": [
+      "霍啸林",
+      "韩亲仁",
+      "梅姑娘",
+      "赵舒城"
+    ],
+    "source_drama": "《勇敢的心》",
+    "event_summary": "1933年热河（今称承德）抗战爆发，霍啸林在共产党人韩亲仁的影响下，放下个人恩怨，组建热河义勇军，联合各路力量抗击日军，带领家乡百姓浴血抵抗侵略者，以平凡之躯坚守家国大义。",
+    "tags": [
+      "敌后抗日",
+      "草根义勇军",
+      "民众抗日",
+      "热河抗战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
