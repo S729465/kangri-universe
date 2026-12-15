@@ -2929,5 +2929,25 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "clandestine",
+    "faction_label": "五号特工组",
+    "characters": [
+      "马云飞",
+      "欧阳剑平",
+      "高寒",
+      "李智博",
+      "何坚"
+    ],
+    "source_drama": "五号特工组",
+    "event_summary": "侦破南京泄密案、保护外籍记者、揭露南京大屠杀、盗取日军长沙作战计划",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
