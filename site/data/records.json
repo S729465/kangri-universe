@@ -2527,5 +2527,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "中共地下党上海交通站",
+    "characters": [
+      "李侠",
+      "何兰芬"
+    ],
+    "source_drama": "",
+    "event_summary": "李侠与何兰芬假扮夫妻，在上海艰难潜伏，依靠秘密电台传送情报。上海解放前夕，李侠为发送重要情报，不幸被捕牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
