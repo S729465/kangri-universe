@@ -2691,5 +2691,38 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "林家",
+    "characters": [
+      "林译"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "林译父亲上班途中被日军击中。林译从军，要为父亲报仇。*剧中未提及此事发生时间，但考虑到林译的年龄（1941年秋25岁），此事应该发生在1937年八·一三事变之后，当时林译21岁。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "中央训练团",
+    "characters": [
+      "林译",
+      "张立宪"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "林译就读军官训练团第十五期。张立宪就读军官训练团第十七期。*此处“军官训练团”猜测为“中央训练团”。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
