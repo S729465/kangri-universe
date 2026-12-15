@@ -2544,5 +2544,28 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "中共上海地下党组织",
+    "characters": [
+      "陈山",
+      "张离",
+      "余小晚",
+      "钱时英"
+    ],
+    "source_drama": "《谍战深海之惊蛰》",
+    "event_summary": "1941 年上海处于沦陷时期，中共地下党员在上海、重庆两地隐蔽战线开展情报工作，陈山在张离等人感召下，摆脱日寇胁迫，逐步成长为坚定的抗日战士，众人和日本特务、汪伪势力周旋，粉碎侵略者的阴谋。",
+    "tags": [
+      "谍战",
+      "地下情报",
+      "抗日潜伏"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
