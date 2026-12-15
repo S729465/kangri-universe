@@ -2636,5 +2636,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1932,
+    "faction": "resistance",
+    "faction_label": "哈尔滨自卫军",
+    "characters": [
+      "朱传武"
+    ],
+    "source_drama": "闯关东",
+    "event_summary": "1932年初，哈尔滨保卫战",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
