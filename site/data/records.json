@@ -2724,5 +2724,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "440600",
+    "city_name": "佛山市",
+    "year": 1938,
+    "faction": "japanese",
+    "faction_label": "日军第21军第5师团等部‌",
+    "characters": [
+      "叶问"
+    ],
+    "source_drama": "《叶问》",
+    "event_summary": "1938年佛山沦陷，叶问的生活也因此发生剧变。同年，叶问为维护民族尊严与日本军官三蒲对决，战后在朋友的帮助下与妻儿离开佛山前往香港。",
+    "tags": [
+      "叶问"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
