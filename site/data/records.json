@@ -2862,5 +2862,27 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "中共南京地下党组织",
+    "characters": [
+      "陈池",
+      "大董",
+      "苏海棠"
+    ],
+    "source_drama": "小说《残雪》",
+    "event_summary": "1942 年，南京处于日伪高压统治之下。地下党员陈池潜伏在汪伪特工总部，和战友大董一同周旋于各方势力之间，执行情报传递、锄奸任务，在家国大义与个人情感之间承受痛苦抉择，在暗流涌动的潜伏战线坚持抗日斗争。",
+    "tags": [
+      "谍战潜伏",
+      "锄奸",
+      "地下情报"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
