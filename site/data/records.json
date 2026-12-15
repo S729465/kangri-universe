@@ -2795,5 +2795,29 @@
     "is_fictional": true,
     "fictional_name": "平安县城",
     "anchor_city_code": "140600"
+  },
+  {
+    "city_code": "330800",
+    "city_name": "衢州市",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "五号特工组",
+    "characters": [
+      "欧阳剑平",
+      "马云飞",
+      "高寒",
+      "李智博",
+      "何坚"
+    ],
+    "source_drama": "五号特工组",
+    "event_summary": "轰炸东京计划，真实历史对应杜立特行动",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1942,
+      1942
+    ]
   }
 ]
