@@ -2774,5 +2774,26 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "平安县城",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "八路军第386旅独立团",
+    "characters": [
+      "李云龙",
+      "秀芹",
+      "和尚",
+      "张大彪",
+      "二营长",
+      "山本一木"
+    ],
+    "source_drama": "《亮剑》",
+    "event_summary": "1942年，为了解救秀芹和为赵家峪的乡亲报仇，独立团攻打晋西北的平安县城，击毙山本特工队队长山本一木，但秀芹在战斗中牺牲。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "平安县城",
+    "anchor_city_code": "140600"
   }
 ]
