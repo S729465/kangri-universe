@@ -2508,5 +2508,24 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "中华民国空军第四大队",
+    "characters": [
+      "高志航"
+    ],
+    "source_drama": "远去的飞鹰",
+    "event_summary": "杭州笕桥中央航校训练、组建“飞鹰队”；八一四空战打出 6:0的战绩，打破日军空军不可战胜的说法，参与淞沪空战、多地转场备战。",
+    "tags": [
+      "正门战场",
+      "空战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
