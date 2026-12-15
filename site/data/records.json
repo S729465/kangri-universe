@@ -2884,5 +2884,29 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "433100",
+    "city_name": "湘西土家族苗族自治州",
+    "year": 1939,
+    "faction": "civilian",
+    "faction_label": "湘西麻溪铺抗日民众，中共地下救亡组织",
+    "characters": [
+      "童莲",
+      "田穗穗",
+      "石三怒",
+      "龙耀武"
+    ],
+    "source_drama": "《血色湘西》",
+    "event_summary": "1939 年抗战进入相持阶段，湖南成为正面战场前沿。中共党员童莲以救亡慈善总会工作人员的身份，开辟湘西秘密物资运输线，发动竿民放下旧怨，一同抵抗日军进犯，湘西百姓用血性守护家园。",
+    "tags": [
+      "敌后救亡",
+      "物资运输",
+      "民众抗日",
+      "湘西抗战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
