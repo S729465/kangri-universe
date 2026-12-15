@@ -2987,5 +2987,25 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "戈止镇",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "戈止镇村民",
+    "characters": [
+      "莫得闲",
+      "肖衍",
+      "夏橙",
+      "梅德福",
+      "麻郭富"
+    ],
+    "source_drama": "《得闲谨制》",
+    "event_summary": "被大部队遗忘的防空炮小队和南京大屠杀幸存者一起拼死守护家园。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "戈止镇",
+    "anchor_city_code": "420500"
   }
 ]
