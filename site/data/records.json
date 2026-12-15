@@ -2742,5 +2742,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "沽宁",
+    "year": 1938,
+    "faction": "civilian",
+    "faction_label": "平民",
+    "characters": [
+      "龙文章"
+    ],
+    "source_drama": "《生死线》",
+    "event_summary": "一个招魂人路过沽宁，看见龙文章在招募士兵保卫沽宁。他很钦佩，决定偷用这个名字。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "沽宁",
+    "anchor_city_code": "120000"
   }
 ]
