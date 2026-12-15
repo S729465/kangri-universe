@@ -2758,5 +2758,21 @@
     "is_fictional": true,
     "fictional_name": "沽宁",
     "anchor_city_code": "120000"
+  },
+  {
+    "city_code": "610600",
+    "city_name": "延安市",
+    "year": 1944,
+    "faction": "clandestine",
+    "faction_label": "军统",
+    "characters": [
+      "李涯"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "李涯化名冯剑在延安潜伏，代号佛龛，任二保小自然课教员。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
