@@ -2604,5 +2604,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "440100",
+    "city_name": "广州市",
+    "year": 1938,
+    "faction": "civilian",
+    "faction_label": "普通人",
+    "characters": [
+      "何先生"
+    ],
+    "source_drama": "《无名》",
+    "event_summary": "侵华日军对广州进行轰炸，何先生躲在防空洞里目睹一条贵妇犬被国民党军人用食物引诱离开防空洞，随后日军投掷了一枚炸弹，贵妇犬被炸死。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
