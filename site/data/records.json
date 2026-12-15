@@ -2587,5 +2587,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1938,
+    "faction": "collaborator",
+    "faction_label": "伪满洲国",
+    "characters": [
+      "周乙",
+      "顾秋妍"
+    ],
+    "source_drama": "悬崖",
+    "event_summary": "周乙和顾秋妍开始假扮夫妻",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
