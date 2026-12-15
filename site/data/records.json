@@ -2908,5 +2908,26 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "上海孟氏军工实业家族",
+    "characters": [
+      "孟文禄"
+    ],
+    "source_drama": "《海上孟府》",
+    "event_summary": "1937年淞沪抗战前夕，上海局势危急。留洋归来的孟文禄接手孟氏家族兵工厂，摒弃家族黑道陋习，坚守实业救国初心。他对抗日方威逼利诱、拒绝投靠日伪，在各方势力混战中艰难守护民族军工产业，最终将核心工业设备内迁，为抗日战争保留了珍贵的军工根基，以商界之力守护家国。",
+    "tags": [
+      "实业救国",
+      "民族军工",
+      "抗日救亡",
+      "乱世守业"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
