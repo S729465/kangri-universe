@@ -2969,5 +2969,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1940,
+    "faction": "civilian",
+    "faction_label": "村民",
+    "characters": [
+      "佟长富",
+      "徐桂芬",
+      "佟玉兰"
+    ],
+    "source_drama": "《反人类暴行》",
+    "event_summary": "佟长富被抓后为“关东军防疫给水部”送物资逐渐发现该部队在用活人做实验",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
