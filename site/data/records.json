@@ -2620,5 +2620,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "汪伪机关高层·中国共产党地下党",
+    "characters": [
+      "何先生"
+    ],
+    "source_drama": "《无名》",
+    "event_summary": "以汉奸身份进入汪伪机关并获日方信任。张先生想叛变投靠国民党找唐部长求情，唐部长让何先生去对接，张先生供出小组人员与地址，而后被何先生处决。以处刑之名放走江小姐（军统）。得到了日本居上海要人录，将消息传给陈小姐杀害了日本的一位公子，成功搞砸了汪伪政府与日本的重庆谈判。何先生设法故意暴露，与叶先生在狭小空间正面火拼，最后被汪伪政府收押。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
