@@ -3157,5 +3157,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "小羊圈祁家",
+    "characters": [
+      "祁瑞全"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "七七事变之后，老三祁瑞全和王排长一起扮成葬礼的杠夫，逃出了沦陷的北平。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
