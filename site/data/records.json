@@ -3007,5 +3007,105 @@
     "is_fictional": true,
     "fictional_name": "戈止镇",
     "anchor_city_code": "420500"
+  },
+  {
+    "city_code": "370100",
+    "city_name": "济南市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "八路军游击队",
+    "characters": [
+      "翠平"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "打日本的时候，在崮头、五峰山，游击队长翠平（真名陈桃花）擅用匣子枪，转着圈打游击打了4年。期间抄了地主王占金的二鬼子妹夫的家。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "370100",
+    "city_name": "济南市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "八路军游击队",
+    "characters": [
+      "翠平"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "打日本的时候，在崮头、五峰山，游击队长翠平（真名陈桃花）擅用匣子枪，转着圈打游击打了4年。期间抄了地主王占金的二鬼子妹夫的家。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "370100",
+    "city_name": "济南市",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "八路军游击队",
+    "characters": [
+      "翠平"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "打日本的时候，在崮头、五峰山，游击队长翠平（真名陈桃花）擅用匣子枪，转着圈打游击打了4年。期间抄了地主王占金的二鬼子妹夫的家。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "370100",
+    "city_name": "济南市",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "八路军游击队",
+    "characters": [
+      "翠平"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "打日本的时候，在崮头、五峰山，游击队长翠平（真名陈桃花）擅用匣子枪，转着圈打游击打了4年。期间抄了地主王占金的二鬼子妹夫的家。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "370100",
+    "city_name": "济南市",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "八路军游击队",
+    "characters": [
+      "翠平"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "打日本的时候，在崮头、五峰山，游击队长翠平（真名陈桃花）擅用匣子枪，转着圈打游击打了4年。期间抄了地主王占金的二鬼子妹夫的家。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
   }
 ]
