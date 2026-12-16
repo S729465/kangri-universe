@@ -3141,5 +3141,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "孟家",
+    "characters": [
+      "孟烦了"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "学生孟烦了不甘心做日占区的顺民，弃学从军。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
