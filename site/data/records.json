@@ -3123,5 +3123,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "祁家",
+    "characters": [
+      "祁瑞全",
+      "祁瑞宣",
+      "刘韵梅"
+    ],
+    "source_drama": "《四世同堂》",
+    "event_summary": "祁瑞宣和韵梅在北平看到了化装成种地人的老三祁瑞全。老三不但没有死在外面，还打回来了！",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
