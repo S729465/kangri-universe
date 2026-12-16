@@ -3173,5 +3173,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "371300",
+    "city_name": "临沂市",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "八路军鲁中军区",
+    "characters": [
+      "许宝凤"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "1944年8月，沂水反击战时许宝凤被日军俘虏叛变，后被换到天津日本特务科。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
