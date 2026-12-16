@@ -3107,5 +3107,21 @@
       1941,
       1945
     ]
+  },
+  {
+    "city_code": "210100",
+    "city_name": "沈阳市",
+    "year": 1931,
+    "faction": "civilian",
+    "faction_label": "张家",
+    "characters": [
+      "迷龙"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "迷龙的儿子六岁，也就活到六岁。二十七岁的迷龙拒绝在日占区生活，流亡入关。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
