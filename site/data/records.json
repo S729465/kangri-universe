@@ -3262,5 +3262,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "civilian",
+    "faction_label": "南洋公学话剧社",
+    "characters": [
+      "胡小菲",
+      "曾贤儿",
+      "唐小悠"
+    ],
+    "source_drama": "《爱情公寓》第二季 第14集《断网，所以穿越》",
+    "event_summary": "策划了炸毁司令部，以及刺杀大汉奸“逸先生”吕小乔的行动，最后同逸先生，卧底张小伟，画家关谷奇迹，交际花秦小墨一起在上海大世界天台上同归于尽。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
