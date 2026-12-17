@@ -3298,5 +3298,21 @@
     "is_fictional": true,
     "fictional_name": "河源县城",
     "anchor_city_code": "140200"
+  },
+  {
+    "city_code": "130200",
+    "city_name": "唐山市",
+    "year": 1933,
+    "faction": "resistance",
+    "faction_label": "国民革命军第二十九军",
+    "characters": [
+      "张大彪"
+    ],
+    "source_drama": "《亮剑》",
+    "event_summary": "1933年3月长城抗战，张大彪在喜峰口一战用砍刀作战。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
