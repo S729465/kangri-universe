@@ -3246,5 +3246,21 @@
     "is_fictional": true,
     "fictional_name": "禅达",
     "anchor_city_code": "530500"
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "国民革命军第七集团军",
+    "characters": [
+      "鲍特派员"
+    ],
+    "source_drama": "《潜伏》",
+    "event_summary": "1937年8月的南口激战中 ，鲍特派员与落英父亲是过命的兄弟（据1948年天津，鲍特派员与落英的对话）。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
