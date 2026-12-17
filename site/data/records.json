@@ -3280,5 +3280,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "河源县城",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "八路军一二九师独立团",
+    "characters": [
+      "李云龙",
+      "楚云飞",
+      "魏大勇"
+    ],
+    "source_drama": "《亮剑》",
+    "event_summary": "十月，李云龙、魏大勇与楚云飞、孙铭于聚仙楼联手刺杀日军宪兵队长平田一郎。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "河源县城",
+    "anchor_city_code": "140200"
   }
 ]
