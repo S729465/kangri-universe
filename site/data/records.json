@@ -3223,5 +3223,28 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "禅达",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "虞师",
+    "characters": [
+      "孟烦了",
+      "迷龙",
+      "李乌拉",
+      "不辣",
+      "要麻",
+      "林译",
+      "虞啸卿",
+      "张立宪"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "1941年秋，虞啸卿来到禅达溃兵收容站征集赴缅作战的士兵。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "禅达",
+    "anchor_city_code": "530500"
   }
 ]
