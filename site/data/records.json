@@ -3802,5 +3802,28 @@
     "is_fictional": true,
     "fictional_name": "江海城",
     "anchor_city_code": "330600"
+  },
+  {
+    "city_code": null,
+    "city_name": "禅达",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "虞师",
+    "characters": [
+      "龙文章",
+      "孟烦了",
+      "林译",
+      "迷龙",
+      "蛇屁股",
+      "不辣",
+      "张立宪",
+      "虞啸卿"
+    ],
+    "source_drama": "《我的团长我的团》",
+    "event_summary": "炮灰精锐们一起攻上南天门，坚守38天后等来了原本计划在4小时内到达的援军。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "禅达",
+    "anchor_city_code": "530500"
   }
 ]
