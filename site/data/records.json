@@ -3674,5 +3674,23 @@
     "is_fictional": true,
     "fictional_name": "华北某村",
     "anchor_city_code": "130600"
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "美国情报机构",
+    "characters": [
+      "于堇"
+    ],
+    "source_drama": "小说《上海之死》",
+    "event_summary": "12月6日于堇牺牲身体套取到日军对美军轰炸地点，为避免中国在反法西斯战争中边缘篡改了情报内容，为掩护情报传递跳楼自杀。",
+    "tags": [
+      "小说"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
