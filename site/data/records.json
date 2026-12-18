@@ -3658,5 +3658,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "华北某村",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "贞子",
+    "characters": [
+      "贞子"
+    ],
+    "source_drama": "《 报告老板·人民的贞子》",
+    "event_summary": "贞子被村民感化，反过来用正义的子弹打死扫荡的鬼子，为牺牲的村民和战士们报仇。*原作未说明时间地点，结合方言与剧情风格，推测为1942-43年大扫荡期间的华北抗日根据地。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "华北某村",
+    "anchor_city_code": "130600"
   }
 ]
