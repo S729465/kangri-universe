@@ -4618,5 +4618,22 @@
       1941,
       1945
     ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "军统特工",
+    "characters": [
+      "汪剑池",
+      "唐凤梧"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "军统特工汪剑池在星华慈善义卖会上，完成对汉奸傅参事的锄奸计划，并与原外交官唐凤梧联手，揪出潜伏在内的日本间谍，完成对情报网的内鬼清洗。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
