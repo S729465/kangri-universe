@@ -4635,5 +4635,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "japanese",
+    "faction_label": "日军军部",
+    "characters": [
+      "汪剑池"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "新世界爆炸案后，日军捣毁军统十几个据点，汪剑池被抓，关押进76号受尽酷刑但宁死不屈，在押往南京途中杀掉押送人员成功逃脱。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
