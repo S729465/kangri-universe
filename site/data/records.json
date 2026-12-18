@@ -3346,5 +3346,27 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "临江城",
+    "year": 1938,
+    "faction": "japanese",
+    "faction_label": "鹤岗大佐部队",
+    "characters": [
+      "团长李孝龙",
+      "副官胡睿",
+      "国民党女子炸弹小队（薛敏",
+      "冷月",
+      "柳如烟",
+      "欧阳兰",
+      "童玲玲）"
+    ],
+    "source_drama": "铁血使命/女子炸弹小队1",
+    "event_summary": "日军攻打临江城，李孝龙率部增援，日军欲炸桥和空投炮弹阻拦；女子炸弹小队协助拆除炸弹并炸飞机，但临江城仍被占，李团长、胡副官被俘。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "临江城",
+    "anchor_city_code": "320300"
   }
 ]
