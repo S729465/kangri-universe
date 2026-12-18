@@ -3825,5 +3825,22 @@
     "is_fictional": true,
     "fictional_name": "禅达",
     "anchor_city_code": "530500"
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "美军情报机构",
+    "characters": [
+      "罗伯特",
+      "夏皮罗"
+    ],
+    "source_drama": "小说《上海之死》",
+    "event_summary": "12月6日晚国际饭店经理犹太人夏皮罗向美军传递出“日本海军轰炸地点Kabuki代表新加坡”情报，7日凌晨美国情报机构上海站头目罗伯特在养女于堇遗书中得知真实地点是“夏威夷”，为时已晚，于旧书店内服药自杀，夏皮罗逃亡中被捕因拒供被活埋。7日日本偷袭美军珍珠港，太平洋战争爆发。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
