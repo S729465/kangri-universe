@@ -3692,5 +3692,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "李庄",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "虚构人物的二次创作",
+    "characters": [
+      "史爱民"
+    ],
+    "source_drama": "《万合天宜·人民的队长》",
+    "event_summary": "史爱民不远万里来华助战，端了鬼子的炮楼。*本剧中骑自行车、端炮楼等情节似乎源于《平原游击队》中的相似情节，因此本事件的时间地点均与《平原游击队》相同。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "李庄",
+    "anchor_city_code": "130600"
   }
 ]
