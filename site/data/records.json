@@ -4518,5 +4518,105 @@
       1941,
       1945
     ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "淞沪警备副司令",
+    "characters": [
+      "席维安"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "日本侵占上海租界后，席维安假意投诚，利用淞沪警备副司令身份，接近日伪高层以获取情报。为不连累妻子易钟灵，提出离婚，背负“汉奸”骂名潜伏至抗战胜利。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "淞沪警备副司令",
+    "characters": [
+      "席维安"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "日本侵占上海租界后，席维安假意投诚，利用淞沪警备副司令身份，接近日伪高层以获取情报。为不连累妻子易钟灵，提出离婚，背负“汉奸”骂名潜伏至抗战胜利。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1943,
+    "faction": "clandestine",
+    "faction_label": "淞沪警备副司令",
+    "characters": [
+      "席维安"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "日本侵占上海租界后，席维安假意投诚，利用淞沪警备副司令身份，接近日伪高层以获取情报。为不连累妻子易钟灵，提出离婚，背负“汉奸”骂名潜伏至抗战胜利。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1944,
+    "faction": "clandestine",
+    "faction_label": "淞沪警备副司令",
+    "characters": [
+      "席维安"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "日本侵占上海租界后，席维安假意投诚，利用淞沪警备副司令身份，接近日伪高层以获取情报。为不连累妻子易钟灵，提出离婚，背负“汉奸”骂名潜伏至抗战胜利。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1945,
+    "faction": "clandestine",
+    "faction_label": "淞沪警备副司令",
+    "characters": [
+      "席维安"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "日本侵占上海租界后，席维安假意投诚，利用淞沪警备副司令身份，接近日伪高层以获取情报。为不连累妻子易钟灵，提出离婚，背负“汉奸”骂名潜伏至抗战胜利。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
   }
 ]
