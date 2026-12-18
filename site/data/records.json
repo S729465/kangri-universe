@@ -3781,5 +3781,26 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "江海城",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "女子炸弹小队",
+    "characters": [
+      "薛敏",
+      "冷月",
+      "柳如烟",
+      "欧阳兰",
+      "童玲玲",
+      "刘成"
+    ],
+    "source_drama": "《铁血使命》",
+    "event_summary": "日军间谍利用国军营长高天宇，将毒气弹运至水厂，企图污染全城水源。女子炸弹小队与教官刘成打入水厂，在净水池、水泵车间、供水加压站等位置拆除毒气弹，并在三十分钟内赶到下游加压站关闭供水，防止毒水流入江海城。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "江海城",
+    "anchor_city_code": "330600"
   }
 ]
