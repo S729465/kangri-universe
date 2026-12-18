@@ -3464,5 +3464,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "军统特工兼中共地下党",
+    "characters": [
+      "明楼"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "明楼协阿诚从巴黎回国，于汪伪经济司任职，与76号情报处处长汪曼春叙旧，并参加老师汪芙蕖聚会。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
