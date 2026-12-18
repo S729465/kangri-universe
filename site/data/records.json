@@ -4147,5 +4147,23 @@
     "is_fictional": true,
     "fictional_name": "临江城",
     "anchor_city_code": "320300"
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "淞沪警备区部队，民族资本家",
+    "characters": [
+      "席维安",
+      "唐凤梧",
+      "易钟玉"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "卢沟桥事变后，淞沪警备副司令席维安奉命奔赴前线。11月上海沦陷，原外交官唐凤梧在安全区为难民安危与日军周旋，二小姐易钟玉冒险掩护撤退的士兵。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
