@@ -4198,5 +4198,45 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "450200",
+    "city_name": "柳州市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "民国第一批飞行员",
+    "characters": [
+      "陆培"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "陆培放弃与易钟秀结婚，去到柳州航校，投身空军，成为战斗机飞行员，奔赴战场，1942年牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
+  },
+  {
+    "city_code": "450200",
+    "city_name": "柳州市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "民国第一批飞行员",
+    "characters": [
+      "陆培"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "陆培放弃与易钟秀结婚，去到柳州航校，投身空军，成为战斗机飞行员，奔赴战场，1942年牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
   }
 ]
