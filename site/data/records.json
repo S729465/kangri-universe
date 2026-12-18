@@ -3972,5 +3972,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "110000",
+    "city_name": "北京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "清华学子",
+    "characters": [
+      "小熊",
+      "叶启荪"
+    ],
+    "source_drama": "话剧《对称性破缺》",
+    "event_summary": "卢沟桥事变后，清华园陷落，三校欲南下组建西南联大，学生小熊（历史原型熊大缜）向叶启荪辞行，投身抗日。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
