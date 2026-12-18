@@ -3560,5 +3560,85 @@
       1937,
       1940
     ]
+  },
+  {
+    "city_code": "810000",
+    "city_name": "香港特别行政区",
+    "year": 1938,
+    "faction": "clandestine",
+    "faction_label": "美国情报机构（盟军阵营）",
+    "characters": [
+      "于堇"
+    ],
+    "source_drama": "小说《上海之死》",
+    "event_summary": "演员于堇被养父罗伯特送到香港进行为期三年秘密情报特训",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1941
+    ]
+  },
+  {
+    "city_code": "810000",
+    "city_name": "香港特别行政区",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "美国情报机构（盟军阵营）",
+    "characters": [
+      "于堇"
+    ],
+    "source_drama": "小说《上海之死》",
+    "event_summary": "演员于堇被养父罗伯特送到香港进行为期三年秘密情报特训",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1941
+    ]
+  },
+  {
+    "city_code": "810000",
+    "city_name": "香港特别行政区",
+    "year": 1940,
+    "faction": "clandestine",
+    "faction_label": "美国情报机构（盟军阵营）",
+    "characters": [
+      "于堇"
+    ],
+    "source_drama": "小说《上海之死》",
+    "event_summary": "演员于堇被养父罗伯特送到香港进行为期三年秘密情报特训",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1941
+    ]
+  },
+  {
+    "city_code": "810000",
+    "city_name": "香港特别行政区",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "美国情报机构（盟军阵营）",
+    "characters": [
+      "于堇"
+    ],
+    "source_drama": "小说《上海之死》",
+    "event_summary": "演员于堇被养父罗伯特送到香港进行为期三年秘密情报特训",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1941
+    ]
   }
 ]
