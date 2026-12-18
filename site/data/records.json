@@ -3908,5 +3908,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1940,
+    "faction": "clandestine",
+    "faction_label": "军统特工，中共地下党",
+    "characters": [
+      "明家四姐弟",
+      "藤田芳政"
+    ],
+    "source_drama": "《伪装者》",
+    "event_summary": "日本特高课长官藤田芳政以护送明镜回老家为诱饵逼明家兄弟现身。藤田向明楼开枪，明镜替他挡下子弹牺牲。明楼明诚枪杀藤田。假死的明台在哥姐掩护下，跳上火车撤离上海，与程锦云一同前往北平继续潜伏。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
