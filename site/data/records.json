@@ -3447,5 +3447,22 @@
       1939,
       1940
     ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1940,
+    "faction": "clandestine",
+    "faction_label": "军统特工",
+    "characters": [
+      "明台",
+      "于曼丽"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "明台、于曼丽除夕夜成功刺杀汪伪政府财政司副司长汪芙蕖",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
