@@ -3842,5 +3842,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "军统间谍",
+    "characters": [
+      "曼曼"
+    ],
+    "source_drama": "音乐剧《蝶变》",
+    "event_summary": "除夕夜曼曼执行“糖果盒”传递任务，亲历目标遇刺（对应历史事件“伪维新政府外交部部长陈箓遇刺”）",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
