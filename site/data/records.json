@@ -4127,5 +4127,25 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "临江城",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "国民党军令部女子炸弹小队",
+    "characters": [
+      "薛敏",
+      "冷月",
+      "柳如烟",
+      "欧阳兰",
+      "童玲玲"
+    ],
+    "source_drama": "《铁血使命》",
+    "event_summary": "欧阳兰坠崖失忆，女子小队潜入敌占区临江城寻人，发现双面间谍小林和野，截获日军将轰炸重庆后方的情报，并刺杀日本特使大江五郎，致日本军部“暴雨计划”失败，鹤岗宪次负罪自尽。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "临江城",
+    "anchor_city_code": "320300"
   }
 ]
