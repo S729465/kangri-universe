@@ -3746,5 +3746,24 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1931,
+    "faction": "clandestine",
+    "faction_label": "中统特工",
+    "characters": [
+      "“青灯”李铭诚",
+      "“老鬼”李宁玉",
+      "金生火",
+      "白小年"
+    ],
+    "source_drama": "剧版《风声》",
+    "event_summary": "兰心剧院行动中“青灯”李铭诚为了救中共地下党妹妹李宁玉，提前开枪放走目标，与当时军统金生火交战中误杀白小年父母。行动失败让失去徐恩曾信任，他假死叛逃，化名潘汉卿与李宁玉假扮夫妻潜伏。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
