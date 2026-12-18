@@ -627,7 +627,7 @@
       "余则成"
     ],
     "source_drama": "《潜伏》",
-    "event_summary": "余则成在南京刺杀汉奸李海峰，这是他最后一次亲自动手。",
+    "event_summary": "余则成在南京刺杀汉奸李海峰，这是他去天津站前最后一次亲自动手。",
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
@@ -4033,22 +4033,6 @@
     ],
     "source_drama": "话剧《对称性破缺》",
     "event_summary": "吴大友（历史原型物理学家吴大猷）执教于西南联大，建立拉曼实验室。",
-    "tags": [],
-    "is_fictional": false,
-    "fictional_name": null,
-    "anchor_city_code": null
-  },
-  {
-    "city_code": "530100",
-    "city_name": "昆明市",
-    "year": 1938,
-    "faction": "civilian",
-    "faction_label": "西南联大",
-    "characters": [
-      "吴大有"
-    ],
-    "source_drama": "话剧《对称性破缺》",
-    "event_summary": "吴大友（历史原型物理学家吴大猷）执教于西南联大，建立拉曼实验室",
     "tags": [],
     "is_fictional": false,
     "fictional_name": null,
