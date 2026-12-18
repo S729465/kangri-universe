@@ -3765,5 +3765,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "军统特工",
+    "characters": [
+      "顾晓梦"
+    ],
+    "source_drama": "剧版《风声》",
+    "event_summary": "顾晓梦从美国普林斯顿大学毕业回国，加入军统接受培训，代号“蝴蝶”。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
