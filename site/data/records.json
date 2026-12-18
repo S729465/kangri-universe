@@ -2951,26 +2951,6 @@
     "anchor_city_code": null
   },
   {
-    "city_code": "310000",
-    "city_name": "上海市",
-    "year": 1937,
-    "faction": "clandestine",
-    "faction_label": "五号特工组",
-    "characters": [
-      "马云飞",
-      "欧阳剑平",
-      "高寒",
-      "李智博",
-      "何坚"
-    ],
-    "source_drama": "五号特工组",
-    "event_summary": "侦破南京泄密案、保护外籍记者、揭露南京大屠杀、盗取日军长沙作战计划。",
-    "tags": [],
-    "is_fictional": false,
-    "fictional_name": null,
-    "anchor_city_code": null
-  },
-  {
     "city_code": "230100",
     "city_name": "哈尔滨市",
     "year": 1940,
@@ -3971,23 +3951,6 @@
     ],
     "source_drama": "话剧《双枰记》",
     "event_summary": "江宁雨夜，有志爱国青年程无右再次入狱，昔日旧友郎世飖为其辩护。",
-    "tags": [],
-    "is_fictional": false,
-    "fictional_name": null,
-    "anchor_city_code": null
-  },
-  {
-    "city_code": "320100",
-    "city_name": "南京市",
-    "year": 1933,
-    "faction": "civilian",
-    "faction_label": "有志爱国青年",
-    "characters": [
-      "程无右",
-      "郎世飖"
-    ],
-    "source_drama": "话剧《双枰记》",
-    "event_summary": "江宁雨夜，有志爱国青年程无右再次入狱，昔日旧友郎世飖为其辩护",
     "tags": [],
     "is_fictional": false,
     "fictional_name": null,
