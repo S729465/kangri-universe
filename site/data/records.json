@@ -3708,5 +3708,23 @@
     "is_fictional": true,
     "fictional_name": "李庄",
     "anchor_city_code": "130600"
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1938,
+    "faction": "clandestine",
+    "faction_label": "军统特工",
+    "characters": [
+      "曼曼"
+    ],
+    "source_drama": "《蝶变》",
+    "event_summary": "这年秋天“绿蝴蝶”曼曼以沪港商陈先生情人身份来到上海，与其偏房中共地下党沈文君相见，同住于愚园路1423弄公园别墅",
+    "tags": [
+      "音乐剧"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
