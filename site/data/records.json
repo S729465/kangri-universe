@@ -3640,5 +3640,23 @@
       1938,
       1941
     ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "美国情报机构",
+    "characters": [
+      "于堇"
+    ],
+    "source_drama": "小说《上海之死》",
+    "event_summary": "11月26日演员于堇抵达上海，入住国际饭店，以《狐步上海》话剧排练为掩护，周旋于盟军情报人员、日本间谍（编剧莫之因、白云裳）、以及汪伪、军统等多方势力之间。",
+    "tags": [
+      "小说"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
