@@ -3891,5 +3891,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "军统特工，中共地下党",
+    "characters": [
+      "明台",
+      "程锦云"
+    ],
+    "source_drama": "《伪装者》",
+    "event_summary": "明台与中共地下党程锦云首次合作，成功炸毁汪伪运送日军高官的“樱花号”专列。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
