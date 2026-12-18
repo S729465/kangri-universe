@@ -4165,5 +4165,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "civilian",
+    "faction_label": "民族资本家",
+    "characters": [
+      "易兴华"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "日军侵占上海，易兴华因拒绝合作被杀害，星华百货遭重创。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
