@@ -3989,5 +3989,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "街头百姓",
+    "characters": [
+      "邵玉筝冯小寒相认"
+    ],
+    "source_drama": "话剧《双枰记》",
+    "event_summary": "邵玉筝与冯小寒于棋摊相认，南京城破。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
