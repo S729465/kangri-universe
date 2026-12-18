@@ -3480,5 +3480,85 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "红色资本家",
+    "characters": [
+      "明镜"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "明镜以红色资本家身份曲线救国，资助共产党抗日直到在火车站被藤田芳政绑架枪击牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1937,
+      1940
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1938,
+    "faction": "civilian",
+    "faction_label": "红色资本家",
+    "characters": [
+      "明镜"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "明镜以红色资本家身份曲线救国，资助共产党抗日直到在火车站被藤田芳政绑架枪击牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1937,
+      1940
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "civilian",
+    "faction_label": "红色资本家",
+    "characters": [
+      "明镜"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "明镜以红色资本家身份曲线救国，资助共产党抗日直到在火车站被藤田芳政绑架枪击牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1937,
+      1940
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1940,
+    "faction": "civilian",
+    "faction_label": "红色资本家",
+    "characters": [
+      "明镜"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "明镜以红色资本家身份曲线救国，资助共产党抗日直到在火车站被藤田芳政绑架枪击牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1937,
+      1940
+    ]
   }
 ]
