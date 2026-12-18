@@ -3858,5 +3858,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "中共地下党，军统间谍",
+    "characters": [
+      "沈文君 曼曼"
+    ],
+    "source_drama": "音乐剧《蝶变》",
+    "event_summary": "军统上级“老木”叛变，5月30日晚日军在领事馆设下舞会圈套，为抓捕接头人“绿蝴蝶”曼曼以获取情报名单，中共地下党“列车长”沈文君识破，利用华尔兹舞步向曼曼传递摩斯密码，为救下曼曼与其互换身份，当场被捕，次日牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
