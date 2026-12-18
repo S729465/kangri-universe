@@ -4053,5 +4053,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1944,
+    "faction": "civilian",
+    "faction_label": "中国第一批执业女律师",
+    "characters": [
+      "尤胜男",
+      "邓奕春"
+    ],
+    "source_drama": "话剧《庭前》",
+    "event_summary": "嘉陵江畔，尤胜男与邓奕春搭乘轮渡时登船时认出郎世飖。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
