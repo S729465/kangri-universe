@@ -3368,5 +3368,22 @@
     "is_fictional": true,
     "fictional_name": "临江城",
     "anchor_city_code": "320300"
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号",
+    "characters": [
+      "南田洋子",
+      "汪曼春"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "汪芙蕖将汪曼春推荐给南田洋子 ，安排到汪伪76号任情报处处长。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
