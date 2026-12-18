@@ -4105,5 +4105,27 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "国民党军令部女子炸弹小队，北洋军阀，中共地下党",
+    "characters": [
+      "陈祚浦",
+      "薛敏",
+      "冷月",
+      "柳如烟",
+      "欧阳兰",
+      "童玲玲",
+      "刘成"
+    ],
+    "source_drama": "《铁血使命》",
+    "event_summary": "女子炸弹小队奉命护送拒绝与日合作的陈祚浦军长全家前往重庆，途中陈军长想借她们掩护收拢山中旧部、割据一方，不料儿子陈子轩已加入中国共产党。日军一路追击，暗中跟随的国共双面特工刘成危急时救援。陈子轩中弹身亡，陈军长遵从其意愿联合抗日，并将部队收编至共产党，抵渝不久后因病去世。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
