@@ -4418,5 +4418,105 @@
       1937,
       1939
     ]
+  },
+  {
+    "city_code": "441300",
+    "city_name": "惠州市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "中国共产党",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰作为我党人士，曾在苏中根据地、香港等地执行任务，担任军医，最终在惠州惠阳附近中弹身亡。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "441300",
+    "city_name": "惠州市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "中国共产党",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰作为我党人士，曾在苏中根据地、香港等地执行任务，担任军医，最终在惠州惠阳附近中弹身亡。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "441300",
+    "city_name": "惠州市",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "中国共产党",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰作为我党人士，曾在苏中根据地、香港等地执行任务，担任军医，最终在惠州惠阳附近中弹身亡。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "441300",
+    "city_name": "惠州市",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "中国共产党",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰作为我党人士，曾在苏中根据地、香港等地执行任务，担任军医，最终在惠州惠阳附近中弹身亡。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
+  },
+  {
+    "city_code": "441300",
+    "city_name": "惠州市",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "中国共产党",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰作为我党人士，曾在苏中根据地、香港等地执行任务，担任军医，最终在惠州惠阳附近中弹身亡。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1945
+    ]
   }
 ]
