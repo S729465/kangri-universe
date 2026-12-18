@@ -4181,5 +4181,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "民族资本家",
+    "characters": [
+      "易钟灵",
+      "易钟玉"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "日军特务头子鹰司伤愈后对易家报复。易家姐妹设下“河豚宴”毒杀鹰司，搏斗中易钟玉刺死鹰司，易钟灵烧毁易家花园。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
