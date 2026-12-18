@@ -3385,5 +3385,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "军统特工",
+    "characters": [
+      "明台"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "明台刺杀南田洋子",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
