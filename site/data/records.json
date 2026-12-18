@@ -4088,5 +4088,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1932,
+    "faction": "civilian",
+    "faction_label": "青帮杜月笙",
+    "characters": [
+      "郎世飖",
+      "尤胜男"
+    ],
+    "source_drama": "话剧《庭前》",
+    "event_summary": "青年律师郎世飖投靠青帮杜月笙，为其拉拢银行买办关崇山，策划关沥海绑架案，同为律师的妻子尤胜男得知后与其决裂。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
