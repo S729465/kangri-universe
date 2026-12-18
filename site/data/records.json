@@ -4087,5 +4087,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1940,
+    "faction": "clandestine",
+    "faction_label": "中共地下党",
+    "characters": [
+      "何剪烛",
+      "李宁玉"
+    ],
+    "source_drama": "剧版《风声》",
+    "event_summary": "二太太何剪烛为保护昔日爱人白小年，与父亲联手在裘庄杀死身为华东剿总司令的丈夫钱虎翼，欲投湖自尽，被双面间谍“老鬼”李宁玉救下，加入中国共产党，代号“老汉”。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
