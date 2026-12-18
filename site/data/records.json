@@ -4005,5 +4005,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "中国第一批执业女律师",
+    "characters": [
+      "尤胜男"
+    ],
+    "source_drama": "话剧《庭前》",
+    "event_summary": "教国会案（历史原型“七君子事件”：全国各界救国联合会的沈钧儒、邹韬奋等七位领导人因主张抗日救国，被国民政府逮捕）发后，前夫郎世飖等数君子下狱，尤胜男担任辩护律师团主辩。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
