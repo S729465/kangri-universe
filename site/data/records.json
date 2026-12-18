@@ -3330,5 +3330,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1940,
+    "faction": "collaborator",
+    "faction_label": "76号情报处处长",
+    "characters": [
+      "汪曼春"
+    ],
+    "source_drama": "伪装者",
+    "event_summary": "汪曼春越狱后在面粉厂被明楼枪杀",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
