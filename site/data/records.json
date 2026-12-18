@@ -4238,5 +4238,125 @@
       1941,
       1942
     ]
+  },
+  {
+    "city_code": null,
+    "city_name": "依兰",
+    "year": 1932,
+    "faction": "resistance",
+    "faction_label": "战地医生",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰因东北战事留下一封家书离开上海，以战地医生的身份投身抗战，持续到抗战全面爆发。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "依兰",
+    "anchor_city_code": "230100",
+    "span": [
+      1932,
+      1937
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "依兰",
+    "year": 1933,
+    "faction": "resistance",
+    "faction_label": "战地医生",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰因东北战事留下一封家书离开上海，以战地医生的身份投身抗战，持续到抗战全面爆发。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "依兰",
+    "anchor_city_code": "230100",
+    "span": [
+      1932,
+      1937
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "依兰",
+    "year": 1934,
+    "faction": "resistance",
+    "faction_label": "战地医生",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰因东北战事留下一封家书离开上海，以战地医生的身份投身抗战，持续到抗战全面爆发。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "依兰",
+    "anchor_city_code": "230100",
+    "span": [
+      1932,
+      1937
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "依兰",
+    "year": 1935,
+    "faction": "resistance",
+    "faction_label": "战地医生",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰因东北战事留下一封家书离开上海，以战地医生的身份投身抗战，持续到抗战全面爆发。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "依兰",
+    "anchor_city_code": "230100",
+    "span": [
+      1932,
+      1937
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "依兰",
+    "year": 1936,
+    "faction": "resistance",
+    "faction_label": "战地医生",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰因东北战事留下一封家书离开上海，以战地医生的身份投身抗战，持续到抗战全面爆发。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "依兰",
+    "anchor_city_code": "230100",
+    "span": [
+      1932,
+      1937
+    ]
+  },
+  {
+    "city_code": null,
+    "city_name": "依兰",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "战地医生",
+    "characters": [
+      "易钟杰"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "易家小少爷易钟杰因东北战事留下一封家书离开上海，以战地医生的身份投身抗战，持续到抗战全面爆发。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "依兰",
+    "anchor_city_code": "230100",
+    "span": [
+      1932,
+      1937
+    ]
   }
 ]
