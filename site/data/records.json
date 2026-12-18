@@ -3726,5 +3726,25 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "中共地下党，军统特工",
+    "characters": [
+      "李宁玉",
+      "顾晓梦",
+      "金生火",
+      "吴志国",
+      "白小年"
+    ],
+    "source_drama": "剧版《风声》",
+    "event_summary": "剿总司令部五人组登上“密码船”，李宁玉破译二代恩尼格码机，顾晓梦刺杀森田大佐，三井寿一为自保放弃释放毒气。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
