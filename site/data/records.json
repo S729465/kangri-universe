@@ -3958,5 +3958,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1933,
+    "faction": "civilian",
+    "faction_label": "有志爱国青年",
+    "characters": [
+      "程无右",
+      "郎世飖"
+    ],
+    "source_drama": "话剧《双枰记》",
+    "event_summary": "江宁雨夜，有志爱国青年程无右再次入狱，昔日旧友郎世飖为其辩护。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
