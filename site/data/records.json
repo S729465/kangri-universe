@@ -3955,5 +3955,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1936,
+    "faction": "civilian",
+    "faction_label": "有志爱国学生",
+    "characters": [
+      "瞿建雄",
+      "顾静薇"
+    ],
+    "source_drama": "话剧《春逝》",
+    "event_summary": "中央研究院物理所研究员瞿建雄选定量子物理为研究方向，在老师顾静薇帮助下赴美留学。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
