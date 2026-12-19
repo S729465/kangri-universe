@@ -4738,5 +4738,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1937,
+    "faction": "collaborator",
+    "faction_label": "汪伪剿匪司令部",
+    "characters": [
+      "李宁玉"
+    ],
+    "source_drama": "剧版《风声》",
+    "event_summary": "中共地下党“老鬼”李宁玉德国留学归来，投奔剿总钱虎翼门下，在机要处军统叛徒金生火处长手下，任职译电科科长。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
