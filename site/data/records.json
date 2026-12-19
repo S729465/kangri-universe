@@ -4754,5 +4754,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "高兰",
+    "year": 1935,
+    "faction": "clandestine",
+    "faction_label": "南铁情报机构，中共地下党，黑瞎子岭土匪",
+    "characters": [
+      "陈佳影",
+      "王大顶"
+    ],
+    "source_drama": "剧版《和平饭店》",
+    "event_summary": "黑瞎子岭土匪二当家王大顶为追查一批鸦片膏意外进入饭店，被迫与南铁情报机构的行为痕迹分析专家的中共地下党员陈佳影假扮夫妻，协助携带日军细菌实验胶卷的文编辑从楼顶逃出。日方做局审讯，试图拆穿陈佳影的身份，王、陈在重压下智取，历经十天煎熬，二人走出和平饭店，日军的细菌实验室阴谋被成功捣毁。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "高兰",
+    "anchor_city_code": "230100"
   }
 ]
