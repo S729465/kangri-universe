@@ -4651,5 +4651,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1937,
+    "faction": "civilian",
+    "faction_label": "民族资本家",
+    "characters": [
+      "易钟玉",
+      "唐凤梧"
+    ],
+    "source_drama": "《传家》",
+    "event_summary": "上海沦陷后，易家二小姐易钟玉与丈夫唐凤梧共同搭建了庇护二十五万难民的安全区，并冒险带撤退的中国士兵躲避日军搜查。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
