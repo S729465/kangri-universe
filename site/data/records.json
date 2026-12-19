@@ -4956,5 +4956,45 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "二龙山土匪",
+    "characters": [
+      "鲜儿"
+    ],
+    "source_drama": "《闯关东》",
+    "event_summary": "918事变前，二龙山土匪二当家鲜儿抢劫日本洋行被判处死刑，朱传武和二龙山弟兄劫法场。918事变后，鲜儿带着二龙山的弟兄们赶到战场支援朱传武，在关键时刻双枪打死日本兵。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "二龙山土匪",
+    "characters": [
+      "鲜儿"
+    ],
+    "source_drama": "《闯关东》",
+    "event_summary": "918事变前，二龙山土匪二当家鲜儿抢劫日本洋行被判处死刑，朱传武和二龙山弟兄劫法场。918事变后，鲜儿带着二龙山的弟兄们赶到战场支援朱传武，在关键时刻双枪打死日本兵。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
   }
 ]
