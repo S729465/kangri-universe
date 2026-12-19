@@ -4705,5 +4705,22 @@
     "is_fictional": true,
     "fictional_name": "龙川",
     "anchor_city_code": "530100"
+  },
+  {
+    "city_code": null,
+    "city_name": "龙川",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "游击队",
+    "characters": [
+      "莫子林",
+      "萧林秀"
+    ],
+    "source_drama": "《守护人》",
+    "event_summary": "莫家大少爷莫子林在金花寨建立抗日武装，收留各地难民，组建 “守护游击队” ，利用弟媳萧林秀送出情报（包括日军武器专家行程等），剿灭日寇、光复龙川，其弟莫子义沦为千夫所指，畏罪自杀。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "龙川",
+    "anchor_city_code": "530100"
   }
 ]
