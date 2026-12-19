@@ -4906,5 +4906,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1937,
+    "faction": "clandestine",
+    "faction_label": "国民政府情报组织，日籍反战人士",
+    "characters": [
+      "石剑峰 江户英子"
+    ],
+    "source_drama": "影版《开罗宣言》",
+    "event_summary": "“七七事变”后不久，早稻田大学毕业的破译专家石剑峰带着日本籍的妻子白滨英子和儿女，历经周折从日本回到中国，加入中统情报组织。他的妻子因此与日本娘家断绝了关系。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
