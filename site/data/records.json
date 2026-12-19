@@ -4689,5 +4689,21 @@
     "is_fictional": true,
     "fictional_name": "临江城",
     "anchor_city_code": "320300"
+  },
+  {
+    "city_code": null,
+    "city_name": "龙川",
+    "year": 1937,
+    "faction": "japanese",
+    "faction_label": "日军部队",
+    "characters": [
+      "莫子义"
+    ],
+    "source_drama": "《守护人》",
+    "event_summary": "日军占领昆明龙川，欲找出莫家宝藏“秘密通道”，直取云南，二少爷莫子义率部队投靠日军板垣一郎。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "龙川",
+    "anchor_city_code": "530100"
   }
 ]
