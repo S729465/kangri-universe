@@ -4831,5 +4831,47 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "中共地下党，日籍反战人士",
+    "characters": [
+      "黄怡青",
+      "江户英子"
+    ],
+    "source_drama": "影版《开罗宣言》",
+    "event_summary": "中途岛事件后日军意识到石剑峰价值与威胁，派出其妻江户英子的哥哥大岛一郎前往重庆刺杀。大岛抵达重庆，将藏有毒药的戒指交给妹妹，用其幼子威胁，企图通过她来实施暗杀。江户英子痛苦挣扎。一直暗中保护石剑峰的中共地下党黄怡青，为保护母子二人，与大岛一郎同归于尽，成功阻止了刺杀。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1942,
+      1943
+    ]
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "中共地下党，日籍反战人士",
+    "characters": [
+      "黄怡青",
+      "江户英子"
+    ],
+    "source_drama": "影版《开罗宣言》",
+    "event_summary": "中途岛事件后日军意识到石剑峰价值与威胁，派出其妻江户英子的哥哥大岛一郎前往重庆刺杀。大岛抵达重庆，将藏有毒药的戒指交给妹妹，用其幼子威胁，企图通过她来实施暗杀。江户英子痛苦挣扎。一直暗中保护石剑峰的中共地下党黄怡青，为保护母子二人，与大岛一郎同归于尽，成功阻止了刺杀。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1942,
+      1943
+    ]
   }
 ]
