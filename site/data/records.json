@@ -4873,5 +4873,22 @@
       1942,
       1943
     ]
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "中国国民政府",
+    "characters": [
+      "蒋介石",
+      "宋美龄"
+    ],
+    "source_drama": "影版版《开罗宣言》",
+    "event_summary": "12月1日，中、美、英三国在重庆、华盛顿、伦敦三地同时发表《开罗宣言》，明确日本必须归还其窃取的中国领土，如东北、台湾、澎湖列岛等。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
