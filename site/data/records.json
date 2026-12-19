@@ -4722,5 +4722,21 @@
     "is_fictional": true,
     "fictional_name": "龙川",
     "anchor_city_code": "530100"
+  },
+  {
+    "city_code": "610100",
+    "city_name": "西安市",
+    "year": 1936,
+    "faction": "clandestine",
+    "faction_label": "中共地下党",
+    "characters": [
+      "李宁玉"
+    ],
+    "source_drama": "剧版《风声》",
+    "event_summary": "西安事变前夕，李宁玉丈夫兼入党介绍人在街头被中统暗杀，李宁玉悲伤过度而流产，后远赴德国留学。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
