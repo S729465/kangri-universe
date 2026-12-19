@@ -4890,5 +4890,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "重庆国民政府",
+    "characters": [
+      "罗斯福"
+    ],
+    "source_drama": "影版《开罗宣言》",
+    "event_summary": "4月罗斯福逝世，重庆降半旗致哀。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
