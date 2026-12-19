@@ -5028,5 +5028,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "抗日百姓",
+    "characters": [
+      "朱开山",
+      "朱传文",
+      "鲜儿"
+    ],
+    "source_drama": "《闯关东》",
+    "event_summary": "哈尔滨沦陷，朱传武的部队牺牲，日军森田带着投靠他的朱传文和日本兵闯入朱家，逼迫朱开山归顺日本。鲜儿双枪打死日本兵，得知弟弟死讯的朱传文醒悟，用传武生前的手枪打伤森田。最后，朱开山用飞镖杀死森田。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
