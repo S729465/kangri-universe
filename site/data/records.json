@@ -4815,5 +4815,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "500000",
+    "city_name": "重庆市",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "国民党军技室（中统）",
+    "characters": [
+      "石剑峰"
+    ],
+    "source_drama": "影版《开罗宣言》",
+    "event_summary": "6月，密码破译专家石剑峰（历史原型池步洲），破译出日军将进攻中途岛的情报，并由蒋介石转送美国，直接影响了反法西斯战局。随后日本对重庆进行大轰炸，其幼女忆樱下学途中被炸身亡。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
