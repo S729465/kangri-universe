@@ -4668,5 +4668,26 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "临江城",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "国民党军令部女子炸弹小队，中共地下党",
+    "characters": [
+      "薛敏",
+      "冷月",
+      "柳如烟",
+      "欧阳兰",
+      "童玲玲",
+      "刘成"
+    ],
+    "source_drama": "《铁血使命》",
+    "event_summary": "中共抗日根据地遭物资封锁，中共地下党刘成与女子炸弹小队联合临江城青洪帮，盗取日军金库黄金送往抗日根据地，转运途中多次遇伏击，刘成为保护众人与野村少佐同归于尽。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "临江城",
+    "anchor_city_code": "320300"
   }
 ]
