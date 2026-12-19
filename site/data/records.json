@@ -4922,5 +4922,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1931,
+    "faction": "japanese",
+    "faction_label": "日本陆军参谋本部",
+    "characters": [
+      "森田",
+      "龟田一郎",
+      "朱开山"
+    ],
+    "source_drama": "《闯关东》",
+    "event_summary": "918事变前，朱开山一家开设山河煤矿，日方森田策划“浪人殴打一郎”苦肉计，骗取朱家信任，同意一郎入股。一郎成为控股股东，立刻将股份转给森田，山河煤矿落入日本人之手。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
