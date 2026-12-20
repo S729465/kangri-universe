@@ -5543,5 +5543,21 @@
       1941,
       1942
     ]
+  },
+  {
+    "city_code": "320100",
+    "city_name": "南京市",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "国民党145师五团三营",
+    "characters": [
+      "杜黄桥"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "营长杜黄桥南京保卫战冲锋，救助战地摄影师陈开来，后南京沦陷，上级放弃转移致其妻女等二十多口亲人死在日军刀下，信念崩塌。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
