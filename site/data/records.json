@@ -5317,5 +5317,27 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1940,
+    "faction": "clandestine",
+    "faction_label": "中共地下党领导的五号特工组",
+    "characters": [
+      "欧阳剑平",
+      "李智博",
+      "马云飞",
+      "高寒",
+      "何坚"
+    ],
+    "source_drama": "《五号特工组》",
+    "event_summary": "何坚假扮围棋高手接近渡边，五特默契配合成功获取日军长沙会战计划，粉碎细菌战阴谋",
+    "tags": [
+      "谍战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
