@@ -5062,5 +5062,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1938,
+    "faction": "collaborator",
+    "faction_label": "伪满特务科特别行动队",
+    "characters": [
+      "周乙"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "周乙获伪满总理大臣嘉奖，荣升特务科特别行动队队长，成为高彬的直接下属。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
