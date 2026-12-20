@@ -5619,5 +5619,105 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1938,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号",
+    "characters": [
+      "杜黄桥"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "原国民军营长杜黄桥投靠汪伪76号李默群，以仙浴来澡堂的盲眼三弦琴师为伪装，负责清剿军统势力，销毁内部贪污账本，1942年被“西湖三景”小组的陈开来射杀。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1942
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1939,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号",
+    "characters": [
+      "杜黄桥"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "原国民军营长杜黄桥投靠汪伪76号李默群，以仙浴来澡堂的盲眼三弦琴师为伪装，负责清剿军统势力，销毁内部贪污账本，1942年被“西湖三景”小组的陈开来射杀。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1942
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1940,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号",
+    "characters": [
+      "杜黄桥"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "原国民军营长杜黄桥投靠汪伪76号李默群，以仙浴来澡堂的盲眼三弦琴师为伪装，负责清剿军统势力，销毁内部贪污账本，1942年被“西湖三景”小组的陈开来射杀。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1942
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号",
+    "characters": [
+      "杜黄桥"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "原国民军营长杜黄桥投靠汪伪76号李默群，以仙浴来澡堂的盲眼三弦琴师为伪装，负责清剿军统势力，销毁内部贪污账本，1942年被“西湖三景”小组的陈开来射杀。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1942
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1942,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号",
+    "characters": [
+      "杜黄桥"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "原国民军营长杜黄桥投靠汪伪76号李默群，以仙浴来澡堂的盲眼三弦琴师为伪装，负责清剿军统势力，销毁内部贪污账本，1942年被“西湖三景”小组的陈开来射杀。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1942
+    ]
   }
 ]
