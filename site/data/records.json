@@ -5283,5 +5283,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "collaborator",
+    "faction_label": "汪伪特工总部76号",
+    "characters": [
+      "苏门",
+      "陈开来",
+      "金宝"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "陈开来在入沪火车上结识军统特工金宝，随后又遇军统飓风队在站台刺杀76号的督查员苏门，影佐下令全面清剿上海军统势力。陈开来以福来照相馆为落脚点，开始在上海潜伏。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
