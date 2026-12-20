@@ -5078,5 +5078,125 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "哈尔滨、新京、奉天三地的中共联络站",
+    "characters": [
+      "孙悦剑"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "伪满特务科科长周乙的真实妻子孙悦剑，作为中共三地联络站负责人以裁缝铺为掩护，独自拉扯儿子家乔长大。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1944
+    ]
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1940,
+    "faction": "clandestine",
+    "faction_label": "哈尔滨、新京、奉天三地的中共联络站",
+    "characters": [
+      "孙悦剑"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "伪满特务科科长周乙的真实妻子孙悦剑，作为中共三地联络站负责人以裁缝铺为掩护，独自拉扯儿子家乔长大。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1944
+    ]
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "哈尔滨、新京、奉天三地的中共联络站",
+    "characters": [
+      "孙悦剑"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "伪满特务科科长周乙的真实妻子孙悦剑，作为中共三地联络站负责人以裁缝铺为掩护，独自拉扯儿子家乔长大。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1944
+    ]
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "哈尔滨、新京、奉天三地的中共联络站",
+    "characters": [
+      "孙悦剑"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "伪满特务科科长周乙的真实妻子孙悦剑，作为中共三地联络站负责人以裁缝铺为掩护，独自拉扯儿子家乔长大。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1944
+    ]
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1943,
+    "faction": "clandestine",
+    "faction_label": "哈尔滨、新京、奉天三地的中共联络站",
+    "characters": [
+      "孙悦剑"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "伪满特务科科长周乙的真实妻子孙悦剑，作为中共三地联络站负责人以裁缝铺为掩护，独自拉扯儿子家乔长大。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1944
+    ]
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1944,
+    "faction": "clandestine",
+    "faction_label": "哈尔滨、新京、奉天三地的中共联络站",
+    "characters": [
+      "孙悦剑"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "伪满特务科科长周乙的真实妻子孙悦剑，作为中共三地联络站负责人以裁缝铺为掩护，独自拉扯儿子家乔长大。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1939,
+      1944
+    ]
   }
 ]
