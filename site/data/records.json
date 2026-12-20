@@ -5410,5 +5410,21 @@
     "is_fictional": true,
     "fictional_name": "同福里",
     "anchor_city_code": "310000"
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "中共上海地下组织",
+    "characters": [
+      "徐天"
+    ],
+    "source_drama": "红色",
+    "event_summary": "徐天炸毁日军军火库，击杀日军军官木内影佐及汉奸王擎汉，摧毁日军特务机关据点。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
