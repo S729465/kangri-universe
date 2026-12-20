@@ -5198,5 +5198,23 @@
       1939,
       1944
     ]
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1945,
+    "faction": "clandestine",
+    "faction_label": "哈尔滨中共联络站",
+    "characters": [
+      "周乙",
+      "顾秋妍",
+      "孙悦剑"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "因叛徒出卖，中共地下党孙悦剑的联络站被高彬锁定，孙悦剑被捕自杀失败，严刑拷打未吐露半字。周乙联合潜伏的陈景瑜囚车劫人，周乙身份被鲁明发现报告给高彬。组织安排周乙撤离，但得罪顾秋妍母女被高彬控制后，放弃撤离机会，返回哈尔滨，以自己为代价换回母女，在雪地里被枪决。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
