@@ -5559,5 +5559,47 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号总务科",
+    "characters": [
+      "赵前",
+      "苏门"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "因“苏堤”被捕，汪伪76号总务科科长“雷峰塔”赵前被督查大员苏门唤醒。后因叛徒陆小光出卖，为保住苏门和整个小组，赵前当众拔枪击毙陆小光，打碎伪装，举枪引敌，为苏门和陈开来争取撤离时间，并将李默群的贪污账本传递给苏门，最终被乱枪扫射，当场牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1942,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号总务科",
+    "characters": [
+      "赵前",
+      "苏门"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "因“苏堤”被捕，汪伪76号总务科科长“雷峰塔”赵前被督查大员苏门唤醒。后因叛徒陆小光出卖，为保住苏门和整个小组，赵前当众拔枪击毙陆小光，打碎伪装，举枪引敌，为苏门和陈开来争取撤离时间，并将李默群的贪污账本传递给苏门，最终被乱枪扫射，当场牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
   }
 ]
