@@ -5216,5 +5216,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "中共地下党哈尔滨联络站",
+    "characters": [
+      "周乙",
+      "顾秋妍",
+      "孙悦剑"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "新年前夕，周乙与顾秋妍、孙悦剑共同应对电台与药品运输危机，利用日本宪兵队向黑帮关大帅施压，并随军进山剿匪，追回物资。同时设计除掉了潜伏在抗联内部的奸细老邱夫妇。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
