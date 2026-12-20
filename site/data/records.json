@@ -5046,5 +5046,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1935,
+    "faction": "collaborator",
+    "faction_label": "伪满哈尔滨警察厅",
+    "characters": [
+      "周乙"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "1月中共地下党周乙进入伪满哈尔滨警察厅工作。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
