@@ -5234,5 +5234,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "230100",
+    "city_name": "哈尔滨市",
+    "year": 1939,
+    "faction": "clandestine",
+    "faction_label": "中国地下党哈尔滨联络站",
+    "characters": [
+      "顾秋妍"
+    ],
+    "source_drama": "《悬崖》",
+    "event_summary": "周乙从日军地图上察觉针对斯大林的暗杀阴谋，与顾秋妍在雪林中冒险向苏联发报。发报时遭遇巡逻兵，她坚持发完电报并将电台埋入雪中，握着手榴弹在雪林里独自躲避追捕，险些丧命。最终成功阻止了“乌苏里虎计划”，对二战局势产生了潜在影响。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
