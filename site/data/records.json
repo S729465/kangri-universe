@@ -5719,5 +5719,22 @@
       1938,
       1942
     ]
+  },
+  {
+    "city_code": "210100",
+    "city_name": "沈阳市",
+    "year": 1934,
+    "faction": "civilian",
+    "faction_label": "外籍反战人士",
+    "characters": [
+      "崔恩熙",
+      "苏门"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "朝鲜人崔恩熙因家乡平壤遭日军轰炸后逃到中国东北，这年深秋16岁的她在沈阳站闷罐车中被中共地下党苏门救下，成为苏门最忠诚的副官与保镖，直至1942年在上海76号为保护苏门而牺牲。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
