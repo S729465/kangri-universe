@@ -5266,5 +5266,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "中共地下组织",
+    "characters": [
+      "李木胜",
+      "陈开来"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "这年冬天，我党获悉日军将启动“沉睡计划”，需唤醒代号“西湖三景”的三名潜伏党员。照相馆老板李木胜赴沪，等待“苏堤”。但联络人暴露，李木胜被捕牺牲前将交卷托付给徒弟陈开来。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
