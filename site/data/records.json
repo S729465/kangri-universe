@@ -5339,5 +5339,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "430700",
+    "city_name": "常德市",
+    "year": 1937,
+    "faction": "clandestine",
+    "faction_label": "军统临澧特训班",
+    "characters": [
+      "于曼丽",
+      "王天风"
+    ],
+    "source_drama": "《伪装者》",
+    "event_summary": "这年冬天王天风从苏州监狱带走于曼丽，将其送往湖南的军统训练班。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
