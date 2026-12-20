@@ -5499,5 +5499,49 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "“西湖三景”情报小组",
+    "characters": [
+      "沈克希",
+      "陈开来",
+      "赵前"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "“苏堤”沈克希与新“断桥”表弟陈开来成功接头后在一次行动中被抓进76号大牢。遭受钉穿脚掌的酷刑，未吐露一字。被“雷峰塔”赵前营救后以新身份潜入日本东京医科大学，后被推荐进入星野实验室，从外围打扫工作做起，逐步接近核心，最终成功除掉星野博士，拿到实验样本，在行动中中枪身亡，成功掐断了“沉睡计划（细菌战）”。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1942,
+    "faction": "clandestine",
+    "faction_label": "“西湖三景”情报小组",
+    "characters": [
+      "沈克希",
+      "陈开来",
+      "赵前"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "“苏堤”沈克希与新“断桥”表弟陈开来成功接头后在一次行动中被抓进76号大牢。遭受钉穿脚掌的酷刑，未吐露一字。被“雷峰塔”赵前营救后以新身份潜入日本东京医科大学，后被推荐进入星野实验室，从外围打扫工作做起，逐步接近核心，最终成功除掉星野博士，拿到实验样本，在行动中中枪身亡，成功掐断了“沉睡计划（细菌战）”。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1941,
+      1942
+    ]
   }
 ]
