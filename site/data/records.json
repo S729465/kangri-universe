@@ -5301,5 +5301,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1941,
+    "faction": "clandestine",
+    "faction_label": "军统特工",
+    "characters": [
+      "金宝"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "12月底，金宝利用舞女身份接近持有“沉睡计划（细菌战）”的日本人铃木，将其杀死，取走装有计划的胶卷。撤离时撞上围捕李木胜的日军，靠伪装惊恐躲过盘查。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
