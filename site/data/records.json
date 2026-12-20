@@ -5378,5 +5378,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "210200",
+    "city_name": "大连市",
+    "year": 1942,
+    "faction": "civilian",
+    "faction_label": "王家",
+    "characters": [
+      "王大花"
+    ],
+    "source_drama": "《王大花的革命生涯》",
+    "event_summary": "1942年，王大花带孩子来到大连开了一家鱼饼子店，试图找到丈夫的死因。她随身携带的电台也是地下党、苏共特工和日伪政权的争夺对象。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
