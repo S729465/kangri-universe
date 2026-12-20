@@ -5394,5 +5394,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "同福里",
+    "year": 1937,
+    "faction": "resistance",
+    "faction_label": "中共上海地下组织",
+    "characters": [
+      "徐天"
+    ],
+    "source_drama": "红色",
+    "event_summary": "淞沪会战结束、上海沦陷，徐天协助地下组织炸毁日军军火船并转运医药物资，田鲁宁等人为保护药品与名单牺牲。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "同福里",
+    "anchor_city_code": "310000"
   }
 ]
