@@ -5601,5 +5601,23 @@
       1941,
       1942
     ]
+  },
+  {
+    "city_code": "310000",
+    "city_name": "上海市",
+    "year": 1942,
+    "faction": "collaborator",
+    "faction_label": "汪伪76号，梅机关",
+    "characters": [
+      "苏门",
+      "李默群",
+      "影佐"
+    ],
+    "source_drama": "《醒来》",
+    "event_summary": "梅机关最核心秘密实验室被捣毁后，汪伪督察大员苏门（西湖三景”的唯一上线“戴安娜”）将李默群借76号名义每月侵吞专项拨款、私通重庆等罪证递交梅机关，迫使影佐毒杀汉奸李默群，打乱76号的人事布局。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
