@@ -5444,5 +5444,22 @@
     "is_fictional": true,
     "fictional_name": "三角地菜场、广慈医院、麦兰捕房",
     "anchor_city_code": "310000"
+  },
+  {
+    "city_code": "610600",
+    "city_name": "延安市",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "中国共产党",
+    "characters": [
+      "徐天",
+      "田丹"
+    ],
+    "source_drama": "红色",
+    "event_summary": "田丹和徐天先后抵达延安，汇入中共抗日根据地力量。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
