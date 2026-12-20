@@ -5426,5 +5426,23 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": null,
+    "city_name": "三角地菜场、广慈医院、麦兰捕房",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "中共上海地下组织",
+    "characters": [
+      "徐天",
+      "田丹",
+      "铁林"
+    ],
+    "source_drama": "红色",
+    "event_summary": "上海孤岛时期，徐天配合地下党保护交通线并掩护抗日物资；田丹利用化学与药剂知识，在日军接管的医院等处布置爆炸；铁林利用法租界巡捕身份牵制日伪与汉奸势力。",
+    "tags": [],
+    "is_fictional": true,
+    "fictional_name": "三角地菜场、广慈医院、麦兰捕房",
+    "anchor_city_code": "310000"
   }
 ]
