@@ -5769,5 +5769,237 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1938,
+    "faction": "resistance",
+    "faction_label": "国军、长沙保安队",
+    "characters": [
+      "顾清明",
+      "胡湘湘",
+      "薛君山",
+      "胡湘君",
+      "胡小满"
+    ],
+    "source_drama": "32",
+    "event_summary": "文夕大火、四次长沙会战、衡阳保卫战",
+    "tags": [
+      "文夕大火",
+      "天炉战法",
+      "长沙会战",
+      "衡阳保卫战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1939,
+    "faction": "resistance",
+    "faction_label": "国军、长沙保安队",
+    "characters": [
+      "顾清明",
+      "胡湘湘",
+      "薛君山",
+      "胡湘君",
+      "胡小满"
+    ],
+    "source_drama": "32",
+    "event_summary": "文夕大火、四次长沙会战、衡阳保卫战",
+    "tags": [
+      "文夕大火",
+      "天炉战法",
+      "长沙会战",
+      "衡阳保卫战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1940,
+    "faction": "resistance",
+    "faction_label": "国军、长沙保安队",
+    "characters": [
+      "顾清明",
+      "胡湘湘",
+      "薛君山",
+      "胡湘君",
+      "胡小满"
+    ],
+    "source_drama": "32",
+    "event_summary": "文夕大火、四次长沙会战、衡阳保卫战",
+    "tags": [
+      "文夕大火",
+      "天炉战法",
+      "长沙会战",
+      "衡阳保卫战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1941,
+    "faction": "resistance",
+    "faction_label": "国军、长沙保安队",
+    "characters": [
+      "顾清明",
+      "胡湘湘",
+      "薛君山",
+      "胡湘君",
+      "胡小满"
+    ],
+    "source_drama": "32",
+    "event_summary": "文夕大火、四次长沙会战、衡阳保卫战",
+    "tags": [
+      "文夕大火",
+      "天炉战法",
+      "长沙会战",
+      "衡阳保卫战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1942,
+    "faction": "resistance",
+    "faction_label": "国军、长沙保安队",
+    "characters": [
+      "顾清明",
+      "胡湘湘",
+      "薛君山",
+      "胡湘君",
+      "胡小满"
+    ],
+    "source_drama": "32",
+    "event_summary": "文夕大火、四次长沙会战、衡阳保卫战",
+    "tags": [
+      "文夕大火",
+      "天炉战法",
+      "长沙会战",
+      "衡阳保卫战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1943,
+    "faction": "resistance",
+    "faction_label": "国军、长沙保安队",
+    "characters": [
+      "顾清明",
+      "胡湘湘",
+      "薛君山",
+      "胡湘君",
+      "胡小满"
+    ],
+    "source_drama": "32",
+    "event_summary": "文夕大火、四次长沙会战、衡阳保卫战",
+    "tags": [
+      "文夕大火",
+      "天炉战法",
+      "长沙会战",
+      "衡阳保卫战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1944,
+    "faction": "resistance",
+    "faction_label": "国军、长沙保安队",
+    "characters": [
+      "顾清明",
+      "胡湘湘",
+      "薛君山",
+      "胡湘君",
+      "胡小满"
+    ],
+    "source_drama": "32",
+    "event_summary": "文夕大火、四次长沙会战、衡阳保卫战",
+    "tags": [
+      "文夕大火",
+      "天炉战法",
+      "长沙会战",
+      "衡阳保卫战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
+  },
+  {
+    "city_code": "430100",
+    "city_name": "长沙市",
+    "year": 1945,
+    "faction": "resistance",
+    "faction_label": "国军、长沙保安队",
+    "characters": [
+      "顾清明",
+      "胡湘湘",
+      "薛君山",
+      "胡湘君",
+      "胡小满"
+    ],
+    "source_drama": "32",
+    "event_summary": "文夕大火、四次长沙会战、衡阳保卫战",
+    "tags": [
+      "文夕大火",
+      "天炉战法",
+      "长沙会战",
+      "衡阳保卫战"
+    ],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null,
+    "span": [
+      1938,
+      1945
+    ]
   }
 ]
