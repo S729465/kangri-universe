@@ -5736,5 +5736,21 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1941,
+    "faction": "collaborator",
+    "faction_label": "汪伪剿总机要处",
+    "characters": [
+      "顾晓梦"
+    ],
+    "source_drama": "剧版《风声》",
+    "event_summary": "6月，军统特工顾晓梦通过剿总司令部特训班考核，以新任科员的身份进入司令部，戴笠交给她的第一个任务是刺杀叛徒金生火。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
