@@ -5752,5 +5752,22 @@
     "is_fictional": false,
     "fictional_name": null,
     "anchor_city_code": null
+  },
+  {
+    "city_code": "330100",
+    "city_name": "杭州市",
+    "year": 1938,
+    "faction": "collaborator",
+    "faction_label": "汪伪政府经济委员会",
+    "characters": [
+      "顾民章",
+      "汪精卫"
+    ],
+    "source_drama": "剧版《风声》",
+    "event_summary": "伪政府筹备期，戴笠让杭州“船王”顾民章（实则为国共伪三面间谍）购买一架飞机赠送给汪精卫博取信任，获取汪伪政府经济委员会副会长的身份，并成为“汪主席的座上宾”，活跃于政商界，暗中协调多方抗日。",
+    "tags": [],
+    "is_fictional": false,
+    "fictional_name": null,
+    "anchor_city_code": null
   }
 ]
